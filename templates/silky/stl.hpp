@@ -588,8 +588,6 @@ using SegtreeSum=ISegtree<ll, MonoidAdd::id,MonoidAdd::op>;
 using SegtreeMin=ISegtree<ll, MonoidMin::id,MonoidMin::op>;
 using SegtreeMax=ISegtree<ll, MonoidMax::id,MonoidMax::op>;
 struct LazySegTree {
-    using ll = ll;
-
     struct Node {
         ll sum = 0;
         ll mn = LLONG_MAX;
@@ -917,7 +915,6 @@ T& chmax(T&v, const T&a){
 
 
 struct RangeContainer{
-    using ll=ll;
     std::map<ll,ll> ranges;
     void add(ll l,ll r){
         auto it=ranges.lower_bound(l);
@@ -944,6 +941,104 @@ struct RangeContainer{
         if(it!=ranges.begin()&&prev(it)->second>=l)return prev(it);
         if(it!=ranges.end()&&it->first<=r)return it;
         return ranges.end();
+    }
+};
+
+template <typename T,auto def=T{}>
+struct TimerArray {
+    int t=1,N;
+    Vec<T>V;
+    Vec<int>V2;
+    TimerArray(int N):N(N),V(N,def),V2(N,0){}
+    int clear() {
+        return ++t;
+    }
+    T& get(int idx){
+        if(V2[idx]!=t)V[idx]=def,V2[idx]=t;
+        return V[idx];
+    }
+    T& operator[](size_t idx) {
+        return get(idx);
+    }
+};
+struct Line {
+    ll a,b;
+    ll operator()(ll v){
+        return a*v+b;
+    }
+    auto operator<=>(const Line&other) const = default;
+};
+struct lichao {
+    Vec<Line>T,lines;
+    lichao(int N):T(4*N){}
+    void add(Line L){
+        lines.push_back(L);
+        add(1,-1e5,1e5,L);
+    }
+    void add(int v,int tl,int tr,Line L){
+        int tm=(tl+tr)/2;
+        bool l=L(l)<T[v](l);
+        bool m=L(tm)<T[v](tm);
+        if(m)std::swap(L,T[v]);
+        if(tl==tr)return;
+        if(l!=m)add(v*2,tl,tm,L);
+        else add(v*2+1,tm+1,tr,L);
+    }
+    ll query(int v,int tl,int tr,ll a){
+        ll res=T[v](a);
+        if(tl==tr)return res;
+        int tm=(tl+tr)/2;
+        if(a<=tm)return std::min(res,query(v*2,tl,tm,a));
+        else return std::min(res,query(v*2+1,tm+1,tr,a));
+    }
+};
+// pointer lichao
+template <auto range_mn=-1e5,auto range_mx=1e5>
+struct plichao {
+    static constexpr ll INF = 4e18;
+    static constexpr int L=range_mn,R=range_mx;
+    struct Node {
+        Line f{0,INF};
+        Node *lc=nullptr, *rc = nullptr;
+    };
+    Node* root = nullptr;
+    Vec<Line> lines;
+    void add(Line f) {
+        lines.push_back(f);
+        add(root, L, R, f);
+    }
+    void add(Node*& v, int tl, int tr, Line f) {
+        if (!v) {
+            v = new Node{f};
+            return;
+        }
+        int tm = tl + (tr-tl)/2;
+        bool l = f(tl) < v->f(tl);
+        bool m = f(tm) < v->f(tm);
+        if (m) std::swap(f, v->f);
+        if (tl == tr) return;
+        if (l != m) add(v->lc, tl, tm, f);
+        else add(v->rc, tm+1, tr, f);
+    }
+    ll query(Node* v, int tl, int tr, ll x) const {
+        if (!v) return INF;
+        ll res = v->f(x);
+        if (tl == tr) return res;
+        int tm = tl + (tr-tl)/2;
+        if (x <= tm)
+            return std::min(res, query(v->lc, tl, tm, x));
+        return std::min(res, query(v->rc, tm+1, tr, x));
+    }
+    ll query(ll x) const {
+        return query(root, L, R, x);
+    }
+    void merge(plichao& other) {
+        if (lines.size() < other.lines.size()) {
+            std::swap(root, other.root);
+            lines.swap(other.lines);
+        }
+        for (auto f : other.lines) add(f);
+        other.lines.clear();
     }
 };
 
@@ -1010,6 +1105,9 @@ inline int POSSIBLE(bool x){
 #define Tmain() _asdfasdf(){} int solve(); signed main() { READ(int,T); FOR(tt,1,T) { int ret=solve(); if(ret)return ret; } } int solve()
 #define debug() if(0)
 #endif//DEBUG
+
+
+#define RTREE(N,g) FOR(i,1,(N)-1){READ(int,u,v);(g)[u].push_back(v);(g)[v].push_back(u);}
 
 
 #endif
