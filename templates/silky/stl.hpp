@@ -1056,16 +1056,15 @@ using PQGT=std::priority_queue<T,std::vector<T>,std::greater<T>>;
 
 #include "./debug.hpp"
 
+#define fastio() std::cin.tie(0)->sync_with_stdio(0)
 #ifdef DEBUG
 #define dprint(...) dbg::println(__VA_ARGS__)
 #define dwrite(v) write(v)
 #define dcheck(v) dbg::println(sYELLOW "{}" sGRAY " = " sRESET "{}",#v,v)
-#define fastio() std::cin.tie(0)->sync_with_stdio(0)
 #else
 #define dprint(...) 
 #define dwrite(v) void()
 #define dcheck(v) 
-#define fastio()
 #endif
 
 #define READ(t,...) t __VA_ARGS__; read(__VA_ARGS__)
