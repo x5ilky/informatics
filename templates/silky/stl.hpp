@@ -353,6 +353,9 @@ struct Graph{
         return ord;
     }
 };
+/**
+ * component number of `u` is `comp[u]`.
+ */
 struct SCC {
     Graph<1>&g;
     Vec<int>tin,tlow,comp,st,root;
@@ -1098,10 +1101,10 @@ inline int POSSIBLE(bool x){
 }
 
 #ifdef DEBUG
-#define Tmain() _asdfasdf(){} int solve(); signed main() { READ(int,T); FOR(tt,1,T) { dprint("[[Testcase {}]]",tt); int ret=solve(); if(ret)return ret; } } int solve()
+#define Tmain() _asdfasdf(){ return 0; } int solve(); signed main() { READ(int,T); FOR(tt,1,T) { dprint("[[Testcase {}]]",tt); int ret=solve(); if(ret)return ret; } } int solve()
 #define debug() if(1)
 #else
-#define Tmain() _asdfasdf(){} int solve(); signed main() { READ(int,T); FOR(tt,1,T) { int ret=solve(); if(ret)return ret; } } int solve()
+#define Tmain() _asdfasdf(){ return 0; } int solve(); signed main() { READ(int,T); FOR(tt,1,T) { int ret=solve(); if(ret)return ret; } } int solve()
 #define debug() if(0)
 #endif//DEBUG
 

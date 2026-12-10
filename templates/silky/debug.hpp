@@ -314,5 +314,28 @@ namespace dbg {
     void println(const std::string& fmt, const Args&... args) {
         println(std::cerr, fmt, args...);
     }
+    template<class... Ts>
+    void check(std::string_view names, const Ts&... values) {
+        size_t i = 0;
+
+        auto print = [&](const auto& value) {
+            auto pos = names.find(',');
+            auto name = names.substr(0, pos);
+
+            while (!name.empty() && name.front() == ' ')
+                name.remove_prefix(1);
+
+            if (i++) dbg::print(", ");
+
+            dbg::print(sYELLOW "{}" sGRAY " = " sRESET "{}",
+                       name, value);
+
+            if (pos != std::string_view::npos)
+                names.remove_prefix(pos + 1);
+        };
+
+        (print(values), ...);
+        dbg::println("");
+    }
 }
 #endif//_SILKY_DEBUG_HPP 
