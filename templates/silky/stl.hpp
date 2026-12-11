@@ -264,13 +264,41 @@ struct DSU {
         return 1;
     }
 };
-using pii=std::pair<ll,ll>;
+struct pii : std::pair<ll,ll> {
+    using std::pair<ll,ll>::pair;
+    pii operator+(const pii&o)const {
+        return {first+o.first,second+o.second};
+    }
+    pii operator-(const pii&o)const {
+        return {first-o.first,second-o.second};
+    }
+    pii operator*(int o)const {
+        return {first*o,second*o};
+    }
+    pii operator/(int o)const {
+        return {first/o,second/o};
+    }
+};
 using ai2=std::array<ll,2>;
 using ai3=std::array<ll,3>;
 using ai4=std::array<ll,4>;
 struct uvw{
     ll u,v,w;
     auto operator<=>(const uvw&o)const=default;
+};
+template<>
+struct Reader<pii> {
+    static void read(pii&v) {
+        Reader<ll>::read(v.first);
+        Reader<ll>::read(v.second);
+    }
+};
+template <>
+struct Writer<pii> {
+    static void write(const pii&v) {
+        Writer<ll>::write(v.first);
+        Writer<ll>::write(v.second);
+    }
 };
 
 template <bool directed = 0>
