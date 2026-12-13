@@ -4,15 +4,45 @@ using namespace std;
 signed main() {
     int N;cin>>N;
     Vec<int>A(N+1);read(A);
-    int ans=0;
-    auto dnc=[&](auto&&dnc,int l,int r,int d)->void{
-        if(r<l)return;
-        pii pos={-1e18,0};
-        FOR(i,l,r)chmax(pos,pii{A[i],i});
-        ans+=d*A[pos.second];
-        dnc(dnc,l,pos.second-1,d+1);
-        dnc(dnc,pos.second+1,r,d+1);
-    };
-    dnc(dnc,1,N,1);
-    cout<<ans<<endl;
+    Vec<int>psA=A.ps();
+    Vec<Vec<int>>dp(N+2,Vec<int>(N+2,0)),opt(N+1,Vec<int>(N+1,1e18));
+    FOR(l,1,N)dp[l][l]=A[l],opt[l][l]=l;
+    FOR(len,2,N){
+        FOR(l,1,N-len+1){
+            int r=l+len-1;
+            pii o={1e18,-1};
+            FOR(m,opt[l][r-1],opt[l+1][r]){
+                int c=dp[l][m-1]+dp[m+1][r];
+                chmin(o,{psA.rsum(l,r)+c,m});
+            }
+            dp[l][r]=o.first;
+            opt[l][r]=o.second;
+        }
+    }
+    cout<<dp[1][N]<<endl;
 }
+
+// begin signature
+// ＋－－－－－－－－－－－－－－－－－－－－＋
+// ｜李労汎允せ火ビ丁丁ミシシミミ丁ビせ允汎汎｜
+// ｜汎允せビミシヘㇵㇵ一ㇸㇸㇸ一ヘシ丁火せせ｜
+// ｜火ビシㇵㇸ・・　・ㇸㇸㇸ・　ㇸㇵシミミミ｜
+// ｜シㇵㇸ・・・ㇸ　・ㇸㇸㇸ・　・・一ㇸ一ㇵ｜
+// ｜ㇸ　・ㇸㇸㇸㇸ　　　　　　・・・・ㇸ・　｜
+// ｜ㇸ一ヘヘ一　・　ㇸ一ㇵㇵㇵㇸ一ㇵㇵヘシヘ｜
+// ｜シシミヘㇵㇸㇸ一ㇵシ丁ビ丁ミヘㇸ　ㇸ・一｜
+// ｜火火火火ビミシミ丁丁せ山山せビミ一　ㇸ　｜
+// ｜允汎汎允山せビせせ山允洪洪汎山ビシㇸ・一｜
+// ｜李李李洪山火允允汎労李耗和労允火ミㇵ　一｜
+// ｜奏李洪せ火允洪李和耗奏群和洪允火ミㇵ　・｜
+// ｜和洪山火允労和奏陽陽陽群耗李汎せ丁ㇵ・　｜
+// ｜李汎せ山汎李奏陽慶義群耗李労汎山ビヘヘㇸ｜
+// ｜和洪山山洪和奏義覇陽奏和洪汎山火ビ丁ㇵ一｜
+// ｜奏李汎山洪和群義慶陽奏李洪山火丁シヘヘシ｜
+// ｜陽和洪山洪和群慶慶陽耗労允せ丁ヘ一・　・｜
+// ｜陽耗労山洪和陽覇義奏和洪山丁ヘㇸ　一ㇵ一｜
+// ｜群和洪允李奏義慶群和洪山丁ヘ・一シミ丁ミ｜
+// ｜奏李汎洪和群義陽耗洪山ビヘ　ㇵミ火せせ丁｜
+// ｜和李洪洪李奏陽奏李汎火ミㇸㇸシ火允洪山丁｜
+// ＋－－－－－－－－－－－－－－－－－－－－＋
+// end signature
