@@ -1,0 +1,84 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ABC484 A"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_a"
+platform = "atcoder"
+external_id = "abc484_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-15
+
+[problems.b]
+source = "b.cpp"
+name = "ABC484 B"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_b"
+platform = "atcoder"
+external_id = "abc484_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-15
+
+[problems.c]
+source = "c.cpp"
+name = "ABC484 C"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_c"
+platform = "atcoder"
+external_id = "abc484_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-15
+
+[problems.d]
+source = "d.cpp"
+name = "ABC484 D"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_d"
+platform = "atcoder"
+external_id = "abc484_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-15
+
+[problems.e]
+source = "e.cpp"
+name = "ABC484 E"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_e"
+platform = "atcoder"
+external_id = "abc484_e"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-15
+
+[problems.f]
+source = "f.cpp"
+name = "ABC484 F"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_f"
+platform = "atcoder"
+external_id = "abc484_f"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-15
+
+[problems.g]
+source = "g.cpp"
+name = "ABC484 G"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_g"
+platform = "atcoder"
+external_id = "abc484_g"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

@@ -1,0 +1,11 @@
+version = 1
+
+[problems.nile]
+source = "nile.cpp"
+name = "IOI 2024 Nile"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-23

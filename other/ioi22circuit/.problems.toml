@@ -1,0 +1,11 @@
+version = 1
+
+[problems.circuit]
+source = "circuit.cpp"
+name = "IOI 2022 Circuit"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-22

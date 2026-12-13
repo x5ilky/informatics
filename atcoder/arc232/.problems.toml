@@ -1,0 +1,13 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ARC232 A"
+url = "https://atcoder.jp/contests/arc232/tasks/arc232_a"
+platform = "atcoder"
+external_id = "arc232_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-11

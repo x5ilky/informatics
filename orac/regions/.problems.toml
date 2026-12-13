@@ -1,0 +1,10 @@
+version = 1
+
+[problems.r]
+source = "r.cpp"
+name = "Regions"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

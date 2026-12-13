@@ -1,0 +1,11 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+name = "Cute numbers"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-06-09

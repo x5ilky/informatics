@@ -1,0 +1,13 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+name = "AGC001 C"
+url = "https://atcoder.jp/contests/agc001/tasks/agc001_c"
+platform = "atcoder"
+external_id = "agc001_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-22

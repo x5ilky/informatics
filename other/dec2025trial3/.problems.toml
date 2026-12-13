@@ -1,0 +1,28 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+name = "Dec2025trial3 C"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.d]
+source = "d.cpp"
+name = "Dec2025trial3 D"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.s]
+source = "s.cpp"
+name = "Dec2025trial3 S"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03

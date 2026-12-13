@@ -1,0 +1,11 @@
+version = 1
+
+[problems.dna]
+source = "dna.cpp"
+name = "IOI 2021 Dna"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-22

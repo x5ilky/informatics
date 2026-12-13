@@ -1,0 +1,10 @@
+version = 1
+
+[problems.overcycle]
+source = "overcycle.cpp"
+name = "Overcycle"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

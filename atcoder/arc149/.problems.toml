@@ -1,0 +1,12 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+name = "ARC149 C"
+url = "https://atcoder.jp/contests/arc149/tasks/arc149_c"
+platform = "atcoder"
+external_id = "arc149_c"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

@@ -1,0 +1,21 @@
+version = 1
+
+[problems.b]
+source = "b.cpp"
+name = "Breadcrumbs"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-04-27
+
+[problems.crumbs]
+source = "crumbs.cpp"
+name = "Breadcrumbs"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-04-27

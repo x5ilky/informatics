@@ -1,0 +1,24 @@
+version = 1
+
+[problems.b]
+source = "b.cpp"
+name = "ARC228 B"
+url = "https://atcoder.jp/contests/arc228/tasks/arc228_b"
+platform = "atcoder"
+external_id = "arc228_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30
+
+[problems.a]
+source = "a.cpp"
+name = "ARC228 A"
+url = "https://atcoder.jp/contests/arc228/tasks/arc228_a"
+platform = "atcoder"
+external_id = "arc228_a"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

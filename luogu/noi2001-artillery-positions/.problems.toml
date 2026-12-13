@@ -1,0 +1,10 @@
+version = 1
+
+[problems.n]
+source = "n.cpp"
+name = "Noi2001 artillery positions"
+platform = "luogu"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

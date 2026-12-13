@@ -1,0 +1,61 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ABC460 A"
+url = "https://atcoder.jp/contests/abc460/tasks/abc460_a"
+platform = "atcoder"
+external_id = "abc460_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-30
+
+[problems.b]
+source = "b.cpp"
+name = "ABC460 B"
+url = "https://atcoder.jp/contests/abc460/tasks/abc460_b"
+platform = "atcoder"
+external_id = "abc460_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-30
+
+[problems.c]
+source = "c.cpp"
+name = "ABC460 C"
+url = "https://atcoder.jp/contests/abc460/tasks/abc460_c"
+platform = "atcoder"
+external_id = "abc460_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-30
+
+[problems.d]
+source = "d.cpp"
+name = "ABC460 D"
+url = "https://atcoder.jp/contests/abc460/tasks/abc460_d"
+platform = "atcoder"
+external_id = "abc460_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-30
+
+[problems.e]
+source = "e.py"
+name = "ABC460 E"
+url = "https://atcoder.jp/contests/abc460/tasks/abc460_e"
+platform = "atcoder"
+external_id = "abc460_e"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-30

@@ -8,4 +8,5 @@
 **/combined.cpp
 
 **/*.e.cpp
+**/.problems.lock
 aio/aio2026r2

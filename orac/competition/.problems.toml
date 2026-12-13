@@ -1,0 +1,10 @@
+version = 1
+
+[problems.potw-competition]
+source = "potw-competition.cpp"
+name = "Competition"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "attempted"

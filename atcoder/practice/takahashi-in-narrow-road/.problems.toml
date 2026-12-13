@@ -1,0 +1,11 @@
+version = 1
+
+[problems.n]
+source = "n.cpp"
+name = "Takahashi in narrow road"
+platform = "atcoder"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-24

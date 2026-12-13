@@ -1,0 +1,10 @@
+version = 1
+
+[problems.d]
+source = "d.cpp"
+name = "Dating site it"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

@@ -1,0 +1,49 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ARC227 A"
+url = "https://atcoder.jp/contests/arc227/tasks/arc227_a"
+platform = "atcoder"
+external_id = "arc227_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-16
+
+[problems.b]
+source = "b.cpp"
+name = "ARC227 B"
+url = "https://atcoder.jp/contests/arc227/tasks/arc227_b"
+platform = "atcoder"
+external_id = "arc227_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-16
+
+[problems.c]
+source = "c.cpp"
+name = "ARC227 C"
+url = "https://atcoder.jp/contests/arc227/tasks/arc227_c"
+platform = "atcoder"
+external_id = "arc227_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-16
+
+[problems.d]
+source = "d.cpp"
+name = "ARC227 D"
+url = "https://atcoder.jp/contests/arc227/tasks/arc227_d"
+platform = "atcoder"
+external_id = "arc227_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-16

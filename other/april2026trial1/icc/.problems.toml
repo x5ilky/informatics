@@ -1,0 +1,10 @@
+version = 1
+
+[problems.icc]
+source = "icc.cpp"
+name = "Icc"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-04-24

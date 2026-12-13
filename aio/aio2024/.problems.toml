@@ -1,0 +1,50 @@
+version = 1
+
+[problems.backpack]
+source = "backpack.cpp"
+name = "AIO2024 Backpack"
+platform = "aio"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.backpack2]
+source = "backpack2.cpp"
+name = "AIO2024 Backpack2"
+platform = "aio"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.shopping]
+source = "shopping.cpp"
+name = "AIO2024 Shopping"
+platform = "aio"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.subbookkeeper]
+source = "subbookkeeper.cpp"
+name = "AIO2024 Subbookkeeper"
+platform = "aio"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.javelin]
+source = "javelin.cpp"
+name = "AIO2024 Javelin"
+platform = "aio"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

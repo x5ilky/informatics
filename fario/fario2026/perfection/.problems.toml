@@ -1,0 +1,31 @@
+version = 1
+
+[problems.p]
+source = "p.cpp"
+name = "Perfection"
+platform = "fario"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-03-06
+
+[problems.p2]
+source = "p2.cpp"
+name = "Perfection"
+platform = "fario"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-03-06
+
+[problems.p3]
+source = "p3.cpp"
+name = "Perfection"
+platform = "fario"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-03-06

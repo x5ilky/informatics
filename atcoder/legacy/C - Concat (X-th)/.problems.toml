@@ -1,0 +1,10 @@
+version = 1
+
+[problems."C___Concat_(X-th)"]
+source = "C___Concat_(X-th).cpp"
+name = "C - Concat (X-th)"
+platform = "atcoder"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

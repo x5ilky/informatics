@@ -1,0 +1,19 @@
+version = 1
+
+[problems.m]
+source = "m.cpp"
+name = "Make square"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false
+
+[problems.m2]
+source = "m2.cpp"
+name = "Make Square (version 2)"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

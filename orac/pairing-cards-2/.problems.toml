@@ -1,0 +1,10 @@
+version = 1
+
+[problems.p]
+source = "p.cpp"
+name = "Pairing cards 2"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

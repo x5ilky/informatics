@@ -1,0 +1,18 @@
+version = 1
+
+[problems.hom]
+source = "hom.cpp"
+name = "April2026meow Hom"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-16
+
+[problems.b]
+source = "b.cpp"
+name = "April2026meow B"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

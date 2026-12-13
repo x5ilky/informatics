@@ -1,0 +1,12 @@
+version = 1
+
+[problems.e]
+source = "e.cpp"
+name = "ABC449 E"
+url = "https://atcoder.jp/contests/abc449/tasks/abc449_e"
+platform = "atcoder"
+external_id = "abc449_e"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

@@ -1,0 +1,59 @@
+version = 1
+
+[problems.1904D1]
+source = "1904D1.cpp"
+name = "Codeforces 1904D1"
+url = "https://codeforces.com/problemset/problem/1904/D1"
+platform = "codeforces"
+external_id = "1904D1"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.2124A]
+source = "2124A.cpp"
+name = "Codeforces 2124A"
+url = "https://codeforces.com/problemset/problem/2124/A"
+platform = "codeforces"
+external_id = "2124A"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.2132D]
+source = "2132D.cpp"
+name = "Codeforces 2132D"
+url = "https://codeforces.com/problemset/problem/2132/D"
+platform = "codeforces"
+external_id = "2132D"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.986A]
+source = "986A.cpp"
+name = "Codeforces 986A"
+url = "https://codeforces.com/problemset/problem/986/A"
+platform = "codeforces"
+external_id = "986A"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.flower]
+source = "flower.cpp"
+name = "Flower"
+platform = "codeforces"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03

@@ -1,0 +1,41 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "AWC5 A"
+platform = "atcoder"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-17
+
+[problems.b]
+source = "b.cpp"
+name = "AWC5 B"
+platform = "atcoder"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-17
+
+[problems.c]
+source = "c.cpp"
+name = "AWC5 C"
+platform = "atcoder"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-17
+
+[problems.d]
+source = "d.cpp"
+name = "AWC5 D"
+platform = "atcoder"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-17

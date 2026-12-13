@@ -1,0 +1,25 @@
+version = 1
+
+[problems.2199H]
+source = "2199H.cpp"
+name = "Sum of MEX"
+url = "https://codeforces.com/problemset/problem/2199/H"
+platform = "codeforces"
+external_id = "2199H"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-04-07
+
+[problems.kotlin]
+source = "kotlin.kt"
+name = "Sum of MEX"
+url = "https://codeforces.com/problemset/problem/2199/H"
+platform = "codeforces"
+external_id = "2199H"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-04-07

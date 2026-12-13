@@ -1,0 +1,85 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ABC468 A"
+url = "https://atcoder.jp/contests/abc468/tasks/abc468_a"
+platform = "atcoder"
+external_id = "abc468_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-26
+
+[problems.b]
+source = "b.cpp"
+name = "ABC468 B"
+url = "https://atcoder.jp/contests/abc468/tasks/abc468_b"
+platform = "atcoder"
+external_id = "abc468_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-26
+
+[problems.c]
+source = "c.cpp"
+name = "ABC468 C"
+url = "https://atcoder.jp/contests/abc468/tasks/abc468_c"
+platform = "atcoder"
+external_id = "abc468_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-26
+
+[problems.d]
+source = "d.cpp"
+name = "ABC468 D"
+url = "https://atcoder.jp/contests/abc468/tasks/abc468_d"
+platform = "atcoder"
+external_id = "abc468_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-26
+
+[problems.e]
+source = "e.cpp"
+name = "ABC468 E"
+url = "https://atcoder.jp/contests/abc468/tasks/abc468_e"
+platform = "atcoder"
+external_id = "abc468_e"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-26
+
+[problems.f]
+source = "f.cpp"
+name = "ABC468 F"
+url = "https://atcoder.jp/contests/abc468/tasks/abc468_f"
+platform = "atcoder"
+external_id = "abc468_f"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-26
+
+[problems.g]
+source = "g.cpp"
+name = "ABC468 G"
+url = "https://atcoder.jp/contests/abc468/tasks/abc468_g"
+platform = "atcoder"
+external_id = "abc468_g"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-26

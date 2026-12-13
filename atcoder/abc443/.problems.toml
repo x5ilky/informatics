@@ -1,0 +1,73 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ABC443 A"
+url = "https://atcoder.jp/contests/abc443/tasks/abc443_a"
+platform = "atcoder"
+external_id = "abc443_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.b]
+source = "b.cpp"
+name = "ABC443 B"
+url = "https://atcoder.jp/contests/abc443/tasks/abc443_b"
+platform = "atcoder"
+external_id = "abc443_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.c]
+source = "c.cpp"
+name = "ABC443 C"
+url = "https://atcoder.jp/contests/abc443/tasks/abc443_c"
+platform = "atcoder"
+external_id = "abc443_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.d]
+source = "d.cpp"
+name = "ABC443 D"
+url = "https://atcoder.jp/contests/abc443/tasks/abc443_d"
+platform = "atcoder"
+external_id = "abc443_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.d2]
+source = "d2.cpp"
+name = "ABC443 D (version 2)"
+url = "https://atcoder.jp/contests/abc443/tasks/abc443_d"
+platform = "atcoder"
+external_id = "abc443_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.e]
+source = "e.cpp"
+name = "ABC443 E"
+url = "https://atcoder.jp/contests/abc443/tasks/abc443_e"
+platform = "atcoder"
+external_id = "abc443_e"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03

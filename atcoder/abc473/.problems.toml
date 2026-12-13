@@ -1,0 +1,85 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ABC473 A"
+url = "https://atcoder.jp/contests/abc473/tasks/abc473_a"
+platform = "atcoder"
+external_id = "abc473_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30
+
+[problems.b]
+source = "b.cpp"
+name = "ABC473 B"
+url = "https://atcoder.jp/contests/abc473/tasks/abc473_b"
+platform = "atcoder"
+external_id = "abc473_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30
+
+[problems.c]
+source = "c.cpp"
+name = "ABC473 C"
+url = "https://atcoder.jp/contests/abc473/tasks/abc473_c"
+platform = "atcoder"
+external_id = "abc473_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30
+
+[problems.d]
+source = "d.cpp"
+name = "ABC473 D"
+url = "https://atcoder.jp/contests/abc473/tasks/abc473_d"
+platform = "atcoder"
+external_id = "abc473_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30
+
+[problems.e]
+source = "e.cpp"
+name = "ABC473 E"
+url = "https://atcoder.jp/contests/abc473/tasks/abc473_e"
+platform = "atcoder"
+external_id = "abc473_e"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30
+
+[problems.f]
+source = "f.cpp"
+name = "ABC473 F"
+url = "https://atcoder.jp/contests/abc473/tasks/abc473_f"
+platform = "atcoder"
+external_id = "abc473_f"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30
+
+[problems.g]
+source = "g.cpp"
+name = "ABC473 G"
+url = "https://atcoder.jp/contests/abc473/tasks/abc473_g"
+platform = "atcoder"
+external_id = "abc473_g"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-30

@@ -1,0 +1,11 @@
+version = 1
+
+[problems.scales]
+source = "scales.cpp"
+name = "IOI 2015 Scales"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-09-01

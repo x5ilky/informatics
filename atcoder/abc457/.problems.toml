@@ -1,0 +1,13 @@
+version = 1
+
+[problems.g]
+source = "g.cpp"
+name = "ABC457 G"
+url = "https://atcoder.jp/contests/abc457/tasks/abc457_g"
+platform = "atcoder"
+external_id = "abc457_g"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-09

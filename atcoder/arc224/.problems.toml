@@ -1,0 +1,61 @@
+version = 1
+
+[problems.a]
+source = "a.py"
+name = "ARC224 A"
+url = "https://atcoder.jp/contests/arc224/tasks/arc224_a"
+platform = "atcoder"
+external_id = "arc224_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14
+
+[problems.b]
+source = "b.py"
+name = "ARC224 B"
+url = "https://atcoder.jp/contests/arc224/tasks/arc224_b"
+platform = "atcoder"
+external_id = "arc224_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14
+
+[problems.c]
+source = "c.cpp"
+name = "ARC224 C"
+url = "https://atcoder.jp/contests/arc224/tasks/arc224_c"
+platform = "atcoder"
+external_id = "arc224_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14
+
+[problems.d]
+source = "d.cpp"
+name = "ARC224 D"
+url = "https://atcoder.jp/contests/arc224/tasks/arc224_d"
+platform = "atcoder"
+external_id = "arc224_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14
+
+[problems.e]
+source = "e.cpp"
+name = "ARC224 E"
+url = "https://atcoder.jp/contests/arc224/tasks/arc224_e"
+platform = "atcoder"
+external_id = "arc224_e"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14

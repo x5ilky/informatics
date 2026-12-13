@@ -1,0 +1,21 @@
+version = 1
+
+[problems.s]
+source = "s.cpp"
+name = "Spaceship shuffle"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.s2]
+source = "s2.cpp"
+name = "Spaceship shuffle"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-06-09

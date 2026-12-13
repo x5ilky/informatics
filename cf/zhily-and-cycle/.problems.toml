@@ -1,0 +1,12 @@
+version = 1
+
+[problems.z]
+source = "z.cpp"
+name = "Zhily and cycle"
+url = "https://codeforces.com/problemset/problem/2223/D"
+platform = "codeforces"
+external_id = "2223D"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

@@ -1,0 +1,12 @@
+version = 1
+
+[problems.p]
+source = "p.cpp"
+name = "Pairs"
+url = "https://codeforces.com/problemset/problem/1463/D"
+platform = "codeforces"
+external_id = "1463D"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

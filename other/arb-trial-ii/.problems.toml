@@ -1,0 +1,37 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "Arb trial ii A"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14
+
+[problems.b]
+source = "b.cpp"
+name = "Arb trial ii B"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14
+
+[problems.c]
+source = "c.cpp"
+name = "Arb trial ii C"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-14
+
+[problems.e]
+source = "e.cpp"
+name = "Arb trial ii E"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-22

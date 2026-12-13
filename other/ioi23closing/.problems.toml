@@ -1,0 +1,11 @@
+version = 1
+
+[problems.closing]
+source = "closing.cpp"
+name = "IOI 2023 Closing"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-08-01

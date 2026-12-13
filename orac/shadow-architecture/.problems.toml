@@ -1,0 +1,10 @@
+version = 1
+
+[problems.s]
+source = "s.cpp"
+name = "Shadow architecture"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

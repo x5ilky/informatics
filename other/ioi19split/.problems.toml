@@ -1,0 +1,11 @@
+version = 1
+
+[problems.split]
+source = "split.cpp"
+name = "IOI 2019 Split"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-02

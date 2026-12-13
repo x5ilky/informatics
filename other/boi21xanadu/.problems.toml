@@ -1,0 +1,10 @@
+version = 1
+
+[problems.x]
+source = "x.cpp"
+name = "BOI 2021 Xanadu"
+platform = "boi"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

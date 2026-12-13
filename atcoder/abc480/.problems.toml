@@ -1,0 +1,73 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "ABC480 A"
+url = "https://atcoder.jp/contests/abc480/tasks/abc480_a"
+platform = "atcoder"
+external_id = "abc480_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-18
+
+[problems.b]
+source = "b.cpp"
+name = "ABC480 B"
+url = "https://atcoder.jp/contests/abc480/tasks/abc480_b"
+platform = "atcoder"
+external_id = "abc480_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-18
+
+[problems.c]
+source = "c.cpp"
+name = "ABC480 C"
+url = "https://atcoder.jp/contests/abc480/tasks/abc480_c"
+platform = "atcoder"
+external_id = "abc480_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-18
+
+[problems.d]
+source = "d.cpp"
+name = "ABC480 D"
+url = "https://atcoder.jp/contests/abc480/tasks/abc480_d"
+platform = "atcoder"
+external_id = "abc480_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-18
+
+[problems.e]
+source = "e.cpp"
+name = "ABC480 E"
+url = "https://atcoder.jp/contests/abc480/tasks/abc480_e"
+platform = "atcoder"
+external_id = "abc480_e"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-18
+
+[problems.g]
+source = "g.cpp"
+name = "ABC480 G"
+url = "https://atcoder.jp/contests/abc480/tasks/abc480_g"
+platform = "atcoder"
+external_id = "abc480_g"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-10-18

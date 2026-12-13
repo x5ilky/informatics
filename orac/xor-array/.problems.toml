@@ -1,0 +1,21 @@
+version = 1
+
+[problems.sqrt]
+source = "sqrt.cpp"
+name = "Xor array"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-04-30
+
+[problems.x]
+source = "x.cpp"
+name = "Xor array"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-24

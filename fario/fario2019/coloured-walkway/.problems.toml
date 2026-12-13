@@ -1,0 +1,10 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+name = "Coloured walkway"
+platform = "fario"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

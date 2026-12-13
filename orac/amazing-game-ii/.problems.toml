@@ -1,0 +1,10 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "Amazing game ii"
+platform = "orac"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

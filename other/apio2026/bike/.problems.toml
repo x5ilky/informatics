@@ -1,0 +1,19 @@
+version = 1
+
+[problems.bike]
+source = "bike.cpp"
+name = "Bike"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-16
+
+[problems.bike2]
+source = "bike2.cpp"
+name = "Bike"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-05-16

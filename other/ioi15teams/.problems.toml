@@ -1,0 +1,10 @@
+version = 1
+
+[problems.teams]
+source = "teams.cpp"
+name = "IOI 2015 Teams"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "attempted"

@@ -1,0 +1,20 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+name = "JOI1617 A"
+platform = "qoj"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-04
+
+[problems.c]
+source = "c.cpp"
+name = "JOI1617 C"
+platform = "qoj"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

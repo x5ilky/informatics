@@ -1,0 +1,21 @@
+version = 1
+
+[problems.o]
+source = "o.cpp"
+name = "Ott3"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03
+
+[problems.roger]
+source = "roger.cpp"
+name = "Ott3"
+platform = "orac"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-02-03

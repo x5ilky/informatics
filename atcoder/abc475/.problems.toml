@@ -1,0 +1,72 @@
+version = 1
+
+[problems.a]
+source = "a.py"
+name = "ABC475 A"
+url = "https://atcoder.jp/contests/abc475/tasks/abc475_a"
+platform = "atcoder"
+external_id = "abc475_a"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-09-16
+
+[problems.b]
+source = "b.cpp"
+name = "ABC475 B"
+url = "https://atcoder.jp/contests/abc475/tasks/abc475_b"
+platform = "atcoder"
+external_id = "abc475_b"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-09-16
+
+[problems.c]
+source = "c.cpp"
+name = "ABC475 C"
+url = "https://atcoder.jp/contests/abc475/tasks/abc475_c"
+platform = "atcoder"
+external_id = "abc475_c"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-09-16
+
+[problems.d]
+source = "d.cpp"
+name = "ABC475 D"
+url = "https://atcoder.jp/contests/abc475/tasks/abc475_d"
+platform = "atcoder"
+external_id = "abc475_d"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-09-16
+
+[problems.g]
+source = "g.cpp"
+name = "ABC475 G"
+url = "https://atcoder.jp/contests/abc475/tasks/abc475_g"
+platform = "atcoder"
+external_id = "abc475_g"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-09-16
+
+[problems.a-2]
+source = "a.cpp"
+name = "ABC475 A (C++ draft)"
+url = "https://atcoder.jp/contests/abc475/tasks/abc475_a"
+platform = "atcoder"
+external_id = "abc475_a"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

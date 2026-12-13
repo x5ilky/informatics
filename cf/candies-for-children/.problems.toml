@@ -1,0 +1,11 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+name = "Candies for children"
+platform = "codeforces"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-12-09

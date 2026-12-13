@@ -1,0 +1,10 @@
+version = 1
+
+[problems.paint]
+source = "paint.cpp"
+name = "IOI 2016 Paint"
+platform = "ioi"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "attempted"

@@ -1,0 +1,10 @@
+version = 1
+
+[problems.b]
+source = "b.cpp"
+name = "Bus routes"
+platform = "codeforces"
+tags = []
+status = "attempted"
+registered_at = 2026-12-13
+review = false

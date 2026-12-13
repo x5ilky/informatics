@@ -1,0 +1,13 @@
+version = 1
+
+[problems.g]
+source = "g.cpp"
+name = "Graph Paths II"
+url = "https://cses.fi/problemset/task/1724"
+platform = "cses"
+external_id = "1724"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-07-22

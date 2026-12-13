@@ -1,0 +1,13 @@
+version = 1
+
+[problems.y]
+source = "y.cpp"
+name = "Yet another minimization problem"
+url = "https://codeforces.com/problemset/problem/868/F"
+platform = "codeforces"
+external_id = "868F"
+tags = []
+registered_at = 2026-12-13
+review = false
+status = "solved"
+solved_at = 2026-11-23
