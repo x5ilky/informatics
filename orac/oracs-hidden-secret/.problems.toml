@@ -4,8 +4,13 @@ version = 1
 source = "levi.cpp"
 name = "Oracs hidden secret"
 platform = "orac"
-tags = []
+tags = ["interactive", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-08
+uuid = "ca2cfb8d-ed69-4f73-9df9-5b353a645bbd"
+
+[problems.levi.difficulty]
+initial = 1950
+source = "manual"

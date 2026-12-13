@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cards partition"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/simulation", "intervals", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "bcea28e1-7b1f-462d-a285-b229898c293e"
+
+[problems.c.difficulty]
+initial = 1100
+source = "manual"

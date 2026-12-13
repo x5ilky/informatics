@@ -4,8 +4,13 @@ version = 1
 source = "game.cpp"
 name = "IOI 2013 Game"
 platform = "ioi"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/2d", "math", "math/number-theory", "math/number-theory/gcd"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-05
+uuid = "5ce4afd8-01bc-48b3-bd6a-029997511cdc"
+
+[problems.game.difficulty]
+initial = 2450
+source = "manual"

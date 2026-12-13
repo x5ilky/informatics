@@ -4,7 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Amazing game ii"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bfs", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "ba8e3eaf-c268-43c3-8877-6aafda1b17b1"
+
+[problems.a.difficulty]
+initial = 1400
+source = "manual"
+initial_deviation = 450

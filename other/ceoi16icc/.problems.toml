@@ -3,8 +3,13 @@ version = 1
 [problems.icc]
 source = "icc.cpp"
 name = "Ceoi16icc"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "data-structures/fenwick-tree", "interactive", "search", "search/binary-search"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-09
+uuid = "9499dd8a-df26-412e-8149-803b4dc9aa06"
+
+[problems.icc.difficulty]
+initial = 2550
+source = "manual"

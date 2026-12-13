@@ -4,8 +4,13 @@ version = 1
 source = "t.cpp"
 name = "Torusia"
 platform = "orac"
-tags = []
+tags = ["interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-26
+uuid = "3cc19f7f-c62a-4f89-8d68-e5b6ed13f669"
+
+[problems.t.difficulty]
+initial = 1950
+source = "manual"

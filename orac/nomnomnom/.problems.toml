@@ -4,8 +4,13 @@ version = 1
 source = "n.cpp"
 name = "Nomnomnom"
 platform = "orac"
-tags = []
+tags = ["arrays", "implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-17
+uuid = "369d23ee-7ed8-4ced-bb3b-f8d8f88b04f4"
+
+[problems.n.difficulty]
+initial = 800
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "Going home"
 platform = "orac"
-tags = []
+tags = ["dp", "math", "math/combinatorics", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-03
+uuid = "4abb229d-d22f-4f57-8b20-86bc62fa996d"
+
+[problems.g.difficulty]
+initial = 1750
+source = "manual"

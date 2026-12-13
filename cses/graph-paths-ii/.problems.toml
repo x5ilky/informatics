@@ -6,8 +6,13 @@ name = "Graph Paths II"
 url = "https://cses.fi/problemset/task/1724"
 platform = "cses"
 external_id = "1724"
-tags = []
+tags = ["graph", "graph/shortest-path", "graph/shortest-path/min-plus", "math", "math/matrix-exponentiation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "0731d3f2-7504-416f-9076-856837379a68"
+
+[problems.g.difficulty]
+initial = 1850
+source = "manual"

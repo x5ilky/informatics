@@ -4,8 +4,13 @@ version = 1
 source = "n.cpp"
 name = "Negotiations"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "arrays/two-pointers", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "22e8e2c0-191a-4b36-a946-8d59609b2963"
+
+[problems.n.difficulty]
+initial = 1500
+source = "manual"

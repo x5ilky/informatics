@@ -6,8 +6,13 @@ name = "ABC461 D"
 url = "https://atcoder.jp/contests/abc461/tasks/abc461_d"
 platform = "atcoder"
 external_id = "abc461_d"
-tags = []
+tags = ["arrays", "arrays/prefix-sums"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "5e217315-914b-4b4b-bbf2-ff23a1a9438f"
+
+[problems.d.difficulty]
+initial = 1250
+source = "manual"

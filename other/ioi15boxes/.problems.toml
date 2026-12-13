@@ -4,8 +4,13 @@ version = 1
 source = "boxes.cpp"
 name = "IOI 2015 Boxes"
 platform = "ioi"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "arrays/two-pointers", "dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-01
+uuid = "63178db4-db21-46fd-9985-2fcf3dfc5f77"
+
+[problems.boxes.difficulty]
+initial = 1850
+source = "manual"

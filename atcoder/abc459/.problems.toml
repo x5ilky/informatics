@@ -6,11 +6,16 @@ name = "ABC459 A"
 url = "https://atcoder.jp/contests/abc459/tasks/abc459_a"
 platform = "atcoder"
 external_id = "abc459_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "19e3cdfb-5c53-447d-a2e2-7f6c68c0d32e"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC459 B"
 url = "https://atcoder.jp/contests/abc459/tasks/abc459_b"
 platform = "atcoder"
 external_id = "abc459_b"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "13e9a646-4863-4f1d-ac72-b90fcdcb1242"
+
+[problems.b.difficulty]
+initial = 800
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC459 C"
 url = "https://atcoder.jp/contests/abc459/tasks/abc459_c"
 platform = "atcoder"
 external_id = "abc459_c"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "sorting", "sorting/order-statistics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "4cbf338d-41b0-47fc-afc3-91aa26e65b01"
+
+[problems.c.difficulty]
+initial = 1300
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC459 D"
 url = "https://atcoder.jp/contests/abc459/tasks/abc459_d"
 platform = "atcoder"
 external_id = "abc459_d"
-tags = []
+tags = ["counting", "counting/frequencies", "data-structures", "data-structures/heap", "greedy", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "85389d0e-13c4-4f79-9290-7d646b2f2f4f"
+
+[problems.d.difficulty]
+initial = 1650
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC459 E"
 url = "https://atcoder.jp/contests/abc459/tasks/abc459_e"
 platform = "atcoder"
 external_id = "abc459_e"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "math", "math/combinatorics", "math/modular-arithmetic", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "02ad6767-3b35-4540-97cb-db8cc7c5a7a7"
+
+[problems.e.difficulty]
+initial = 2000
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -66,8 +91,13 @@ name = "ABC459 G"
 url = "https://atcoder.jp/contests/abc459/tasks/abc459_g"
 platform = "atcoder"
 external_id = "abc459_g"
-tags = []
+tags = ["math", "math/geometry", "math/geometry/linear-algebra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "bf5820fb-6bba-47a2-9e96-c75c0db61130"
+
+[problems.g.difficulty]
+initial = 2500
+source = "manual"

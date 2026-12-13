@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Buildings"
 platform = "orac"
-tags = []
+tags = ["arrays", "math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-08
+uuid = "f32ce7a1-7b98-4921-a8ff-1677142d4eb7"
+
+[problems.b.difficulty]
+initial = 800
+source = "manual"

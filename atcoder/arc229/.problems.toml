@@ -6,11 +6,16 @@ name = "ARC229 A"
 url = "https://atcoder.jp/contests/arc229/tasks/arc229_a"
 platform = "atcoder"
 external_id = "arc229_a"
-tags = []
+tags = ["greedy", "implementation", "implementation/construction", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-06
+uuid = "020a3500-27c1-451d-9a7b-1139c69b6248"
+
+[problems.a.difficulty]
+initial = 1250
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ARC229 B"
 url = "https://atcoder.jp/contests/arc229/tasks/arc229_b"
 platform = "atcoder"
 external_id = "arc229_b"
-tags = []
+tags = ["implementation", "implementation/ad-hoc", "math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-06
+uuid = "14354cf1-b03f-4195-8b74-8b1d2473275a"
+
+[problems.b.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ARC229 C"
 url = "https://atcoder.jp/contests/arc229/tasks/arc229_c"
 platform = "atcoder"
 external_id = "arc229_c"
-tags = []
+tags = ["implementation", "implementation/construction", "math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-06
+uuid = "d982da75-1f2e-4f30-8a53-da2e5589e279"
+
+[problems.c.difficulty]
+initial = 1950
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,8 +57,13 @@ name = "ARC229 D"
 url = "https://atcoder.jp/contests/arc229/tasks/arc229_d"
 platform = "atcoder"
 external_id = "arc229_d"
-tags = []
+tags = ["math", "math/game-theory", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-06
+uuid = "c98e67e7-b9c9-4c2f-a21e-48709058b80b"
+
+[problems.d.difficulty]
+initial = 2300
+source = "manual"

@@ -6,8 +6,13 @@ name = "ARC232 A"
 url = "https://atcoder.jp/contests/arc232/tasks/arc232_a"
 platform = "atcoder"
 external_id = "arc232_a"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation", "intervals", "intervals/sweep-line", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-11
+uuid = "390f07ca-2008-4f6c-b75a-d96df727d8e6"
+
+[problems.a.difficulty]
+initial = 1900
+source = "manual"

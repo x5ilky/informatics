@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Memes"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "d7fca1d7-09dc-41a7-a9cb-2872f27d75eb"
+
+[problems.m.difficulty]
+initial = 2050
+source = "manual"

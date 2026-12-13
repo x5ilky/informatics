@@ -3,8 +3,13 @@ version = 1
 [problems.b]
 source = "b.cpp"
 name = "OIO P2"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "67cd0738-709f-4821-8160-9c758600af01"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"

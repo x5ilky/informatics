@@ -4,8 +4,13 @@ version = 1
 source = "l.cpp"
 name = "Logs"
 platform = "orac"
-tags = []
+tags = ["search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-08
+uuid = "185b2eca-4c5a-4b02-a232-d276940d2ca1"
+
+[problems.l.difficulty]
+initial = 1500
+source = "manual"

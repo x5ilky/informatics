@@ -6,11 +6,16 @@ name = "ABC463 A"
 url = "https://atcoder.jp/contests/abc463/tasks/abc463_a"
 platform = "atcoder"
 external_id = "abc463_a"
-tags = []
+tags = ["arrays", "math", "math/number-theory", "math/number-theory/gcd"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-20
+uuid = "934e5dbf-e841-448f-9012-7b408f8f382d"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC463 B"
 url = "https://atcoder.jp/contests/abc463/tasks/abc463_b"
 platform = "atcoder"
 external_id = "abc463_b"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-20
+uuid = "ab2ee002-d3fb-4e87-8259-7b9c595b6230"
+
+[problems.b.difficulty]
+initial = 800
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC463 C"
 url = "https://atcoder.jp/contests/abc463/tasks/abc463_c"
 platform = "atcoder"
 external_id = "abc463_c"
-tags = []
+tags = ["data-structures", "data-structures/heap", "data-structures/ordered-set", "implementation", "implementation/simulation", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-20
+uuid = "29329bf6-1788-470c-bc42-0229256f059d"
+
+[problems.c.difficulty]
+initial = 1300
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC463 D"
 url = "https://atcoder.jp/contests/abc463/tasks/abc463_d"
 platform = "atcoder"
 external_id = "abc463_d"
-tags = []
+tags = ["dp", "dp/longest-increasing-subsequence", "search", "search/binary-search", "search/binary-search/answer", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-20
+uuid = "565ed4fc-dc34-4e28-9a29-de5d8e9df50e"
+
+[problems.d.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,8 +74,13 @@ name = "ABC463 E"
 url = "https://atcoder.jp/contests/abc463/tasks/abc463_e"
 platform = "atcoder"
 external_id = "abc463_e"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-20
+uuid = "2e954ce6-df63-47c7-b875-bca748f5d849"
+
+[problems.e.difficulty]
+initial = 1900
+source = "manual"

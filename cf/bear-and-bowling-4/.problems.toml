@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Bear and bowling 4"
 platform = "codeforces"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-15
+uuid = "9fa34836-df85-47f1-8549-63db5906d8ac"
+
+[problems.b.difficulty]
+initial = 2400
+source = "manual"

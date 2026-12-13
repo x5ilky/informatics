@@ -6,11 +6,16 @@ name = "ARC231 B"
 url = "https://atcoder.jp/contests/arc231/tasks/arc231_b"
 platform = "atcoder"
 external_id = "arc231_b"
-tags = []
+tags = ["implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-04
+uuid = "b52a5ed0-eb3d-4f31-bb3d-a7034b5e5752"
+
+[problems.b.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -18,11 +23,16 @@ name = "ARC231 C"
 url = "https://atcoder.jp/contests/arc231/tasks/arc231_c"
 platform = "atcoder"
 external_id = "arc231_c"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-04
+uuid = "dc6d3f31-701f-444d-bed6-68883d74e9d0"
+
+[problems.c.difficulty]
+initial = 2100
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -30,11 +40,16 @@ name = "ARC231 D"
 url = "https://atcoder.jp/contests/arc231/tasks/arc231_d"
 platform = "atcoder"
 external_id = "arc231_d"
-tags = []
+tags = ["interactive", "math", "math/game-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-04
+uuid = "e7bdbfec-3b8b-4792-8d50-0d1fc480cba3"
+
+[problems.d.difficulty]
+initial = 2500
+source = "manual"
 
 [problems.a]
 source = "a.cpp"
@@ -42,7 +57,13 @@ name = "ARC231 A"
 url = "https://atcoder.jp/contests/arc231/tasks/arc231_a"
 platform = "atcoder"
 external_id = "arc231_a"
-tags = []
+tags = ["dp", "dp/convex-hull-trick", "dp/convex-hull-trick/li-chao-tree", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "8f7059ae-bc2d-490c-955d-dc1d7e336dab"
+
+[problems.a.difficulty]
+initial = 1800
+source = "manual"
+initial_deviation = 450

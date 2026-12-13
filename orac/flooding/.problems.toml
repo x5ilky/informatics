@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Flooding"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/ordered-set", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-02
+uuid = "c03563cc-a880-421e-a78e-cb323125f4b6"
+
+[problems.f.difficulty]
+initial = 2050
+source = "manual"

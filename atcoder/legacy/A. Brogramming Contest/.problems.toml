@@ -4,8 +4,13 @@ version = 1
 source = "A__Brogramming_Contest.cpp"
 name = "A. Brogramming Contest"
 platform = "codeforces"
-tags = []
+tags = ["counting", "counting/frequencies", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "c7e9b494-6f93-4fdf-bfc6-5d7cee2a7c2d"
+
+[problems.A__Brogramming_Contest.difficulty]
+initial = 800
+source = "manual"

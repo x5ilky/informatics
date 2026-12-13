@@ -4,17 +4,28 @@ version = 1
 source = "a.cpp"
 name = "JOI1617 A"
 platform = "qoj"
-tags = []
+tags = ["arrays", "arrays/difference-array", "data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-04
+uuid = "7d11f3f5-5781-404b-bd2a-bc0313638f24"
+
+[problems.a.difficulty]
+initial = 1900
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
 name = "JOI1617 C"
 platform = "qoj"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "25451249-958f-408f-8ce4-9392ddeed744"
+
+[problems.c.difficulty]
+initial = 1500
+source = "manual"
+initial_deviation = 450

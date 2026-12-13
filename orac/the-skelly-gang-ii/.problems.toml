@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "The skelly gang ii"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bridges", "graph/dfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-01
+uuid = "389a6656-f8af-4908-8de6-14ea2c599e7b"
+
+[problems.s.difficulty]
+initial = 1950
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "Greed"
 platform = "orac"
-tags = []
+tags = ["dp", "search", "search/binary-search", "search/binary-search/answer", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-05
+uuid = "9ff47478-7e69-4c7d-a43d-5f6797558f39"
+
+[problems.g.difficulty]
+initial = 1750
+source = "manual"

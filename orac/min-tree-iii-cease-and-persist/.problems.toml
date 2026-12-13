@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Min tree iii cease and persist"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/persistent", "sorting", "sorting/order-statistics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-24
+uuid = "57d4037c-5b23-4afa-94be-a5155a58d55c"
+
+[problems.m.difficulty]
+initial = 2100
+source = "manual"

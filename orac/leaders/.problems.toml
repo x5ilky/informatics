@@ -4,8 +4,13 @@ version = 1
 source = "l.cpp"
 name = "Leaders"
 platform = "orac"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-17
+uuid = "4f79c8ca-a124-4b1d-ab91-fce222d94c1f"
+
+[problems.l.difficulty]
+initial = 950
+source = "manual"

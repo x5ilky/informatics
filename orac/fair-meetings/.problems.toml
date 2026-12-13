@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Fair meetings"
 platform = "orac"
-tags = []
+tags = ["counting", "counting/frequencies", "data-structures", "data-structures/heap", "greedy", "intervals", "intervals/sweep-line", "search", "search/binary-search", "search/binary-search/answer", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-08
+uuid = "cd9a5562-aca6-420b-ad97-c269e500aaa6"
+
+[problems.f.difficulty]
+initial = 1950
+source = "manual"

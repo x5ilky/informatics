@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Aioli"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "graph", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-06
+uuid = "898de76c-a3fb-4025-98f4-3c5c594f48bc"
+
+[problems.a.difficulty]
+initial = 1000
+source = "manual"

@@ -6,11 +6,16 @@ name = "ABC437 A"
 url = "https://atcoder.jp/contests/abc437/tasks/abc437_a"
 platform = "atcoder"
 external_id = "abc437_a"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "503bcd8a-6297-4bb3-8e64-b7a5205d638b"
+
+[problems.1.difficulty]
+initial = 800
+source = "manual"
 
 [problems.2]
 source = "2.cpp"
@@ -18,11 +23,16 @@ name = "ABC437 B"
 url = "https://atcoder.jp/contests/abc437/tasks/abc437_b"
 platform = "atcoder"
 external_id = "abc437_b"
-tags = []
+tags = ["arrays"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "3fdf8029-fd1f-4f4a-9969-1e9daedcd0c4"
+
+[problems.2.difficulty]
+initial = 800
+source = "manual"
 
 [problems.3]
 source = "3.cpp"
@@ -30,11 +40,16 @@ name = "ABC437 C"
 url = "https://atcoder.jp/contests/abc437/tasks/abc437_c"
 platform = "atcoder"
 external_id = "abc437_c"
-tags = []
+tags = ["arrays", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "b534273a-f0a8-43e4-9a6b-a06ea431ce49"
+
+[problems.3.difficulty]
+initial = 1000
+source = "manual"
 
 [problems.4]
 source = "4.cpp"
@@ -42,11 +57,16 @@ name = "ABC437 D"
 url = "https://atcoder.jp/contests/abc437/tasks/abc437_d"
 platform = "atcoder"
 external_id = "abc437_d"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "math", "math/modular-arithmetic", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "0e4116ca-0487-4ee7-bf73-978015f89a8c"
+
+[problems.4.difficulty]
+initial = 1300
+source = "manual"
 
 [problems.6]
 source = "6.cpp"
@@ -54,8 +74,13 @@ name = "ABC437 F"
 url = "https://atcoder.jp/contests/abc437/tasks/abc437_f"
 platform = "atcoder"
 external_id = "abc437_f"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "5dae6c3f-9403-41e7-8d08-bde92ae34392"
+
+[problems.6.difficulty]
+initial = 2050
+source = "manual"

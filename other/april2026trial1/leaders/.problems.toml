@@ -3,35 +3,55 @@ version = 1
 [problems.l]
 source = "l.cpp"
 name = "Leaders"
-tags = []
+tags = ["dp", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-24
+uuid = "28c42ddc-fc93-42a1-9f0f-f59626077714"
+
+[problems.l.difficulty]
+initial = 1750
+source = "manual"
 
 [problems.l2]
 source = "l2.cpp"
 name = "Leaders"
-tags = []
+tags = ["greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-24
+uuid = "d9823b7b-870e-459e-ae0c-b607abd4157c"
+
+[problems.l2.difficulty]
+initial = 1750
+source = "manual"
 
 [problems.l3]
 source = "l3.cpp"
 name = "Leaders"
-tags = []
+tags = ["greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-24
+uuid = "a059f012-2c32-4fa5-8523-db1890e92156"
+
+[problems.l3.difficulty]
+initial = 1750
+source = "manual"
 
 [problems.l4]
 source = "l4.cpp"
 name = "Leaders"
-tags = []
+tags = ["greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-24
+uuid = "9d2fa642-42f3-41b1-932b-4e36bda6e124"
+
+[problems.l4.difficulty]
+initial = 1750
+source = "manual"

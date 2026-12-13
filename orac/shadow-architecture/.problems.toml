@@ -4,7 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Shadow architecture"
 platform = "orac"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "2b13bdce-66c1-42eb-a4ae-4fbc48c4c2df"
+
+[problems.s.difficulty]
+initial = 1750
+source = "manual"
+initial_deviation = 450

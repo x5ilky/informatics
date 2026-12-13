@@ -4,8 +4,13 @@ version = 1
 source = "ladybug.cpp"
 name = "AIO2020 Ladybug"
 platform = "aio"
-tags = []
+tags = ["arrays", "arrays/sliding-window", "arrays/two-pointers", "intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "86ecd1fb-6d54-47c8-9c09-5099f32d7094"
+
+[problems.ladybug.difficulty]
+initial = 1250
+source = "manual"

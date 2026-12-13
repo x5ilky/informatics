@@ -4,7 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Peanuts"
 platform = "codeforces"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "46ce989b-8aa9-429f-8dae-21e92a637b35"
+
+[problems.p.difficulty]
+initial = 1700
+source = "manual"
+initial_deviation = 450

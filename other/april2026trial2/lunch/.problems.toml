@@ -3,8 +3,13 @@ version = 1
 [problems.lunch]
 source = "lunch.cpp"
 name = "Lunch"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/fenwick-tree", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-26
+uuid = "855e4662-81cd-42ae-b7e8-a50e238c13ad"
+
+[problems.lunch.difficulty]
+initial = 2400
+source = "manual"

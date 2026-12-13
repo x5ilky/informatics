@@ -4,7 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Regions"
 platform = "orac"
-tags = []
+tags = ["tree", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "a7c5522b-89bd-4c05-9237-5229959badd0"
+
+[problems.r.difficulty]
+initial = 2400
+source = "manual"
+initial_deviation = 450

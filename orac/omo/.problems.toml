@@ -4,8 +4,13 @@ version = 1
 source = "o.cpp"
 name = "Omo"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/mo", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-27
+uuid = "2b09b2f7-3ee4-4de1-bae0-0a68939196e9"
+
+[problems.o.difficulty]
+initial = 1850
+source = "manual"

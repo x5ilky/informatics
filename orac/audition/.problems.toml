@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Audition"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "greedy", "intervals", "intervals/sweep-line", "search", "search/binary-search", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "350b03b1-e88b-4742-b24c-b53d0464f04c"
+
+[problems.a.difficulty]
+initial = 1900
+source = "manual"

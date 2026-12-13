@@ -6,11 +6,16 @@ name = "Codeforces 1904D1"
 url = "https://codeforces.com/problemset/problem/1904/D1"
 platform = "codeforces"
 external_id = "1904D1"
-tags = []
+tags = ["arrays", "greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "6ac1fc88-ab93-4357-af2e-ad7cfb52978e"
+
+[problems.1904D1.difficulty]
+initial = 1600
+source = "manual"
 
 [problems.2124A]
 source = "2124A.cpp"
@@ -18,11 +23,16 @@ name = "Codeforces 2124A"
 url = "https://codeforces.com/problemset/problem/2124/A"
 platform = "codeforces"
 external_id = "2124A"
-tags = []
+tags = ["arrays", "implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "e402de8d-04c7-4a51-a8f7-7311f425239f"
+
+[problems.2124A.difficulty]
+initial = 800
+source = "manual"
 
 [problems.2132D]
 source = "2132D.cpp"
@@ -30,11 +40,17 @@ name = "Codeforces 2132D"
 url = "https://codeforces.com/problemset/problem/2132/D"
 platform = "codeforces"
 external_id = "2132D"
-tags = []
+tags = ["dp", "math", "math/number-theory", "strings", "unfinished"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "60d1ef9a-e4f3-439c-82f1-f6c19a1c4f57"
+
+[problems.2132D.difficulty]
+initial = 2100
+source = "manual"
+initial_deviation = 450
 
 [problems.986A]
 source = "986A.cpp"
@@ -42,18 +58,29 @@ name = "Codeforces 986A"
 url = "https://codeforces.com/problemset/problem/986/A"
 platform = "codeforces"
 external_id = "986A"
-tags = []
+tags = ["unfinished"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "b10f02d2-1cdd-44b7-b252-afc275f4f5cd"
+
+[problems.986A.difficulty]
+initial = 1800
+source = "manual"
+initial_deviation = 450
 
 [problems.flower]
 source = "flower.cpp"
 name = "Flower"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "e81f6db8-42f8-4f83-82bb-949194f8bb53"
+
+[problems.flower.difficulty]
+initial = 1650
+source = "manual"

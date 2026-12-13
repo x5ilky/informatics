@@ -4,18 +4,28 @@ version = 1
 source = "naive.cpp"
 name = "Rj"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/deque", "graph", "graph/functional-graph", "implementation", "implementation/simulation", "search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "118b1786-7755-46f5-89cf-a4df57ec72c6"
+
+[problems.naive.difficulty]
+initial = 1800
+source = "manual"
 
 [problems.r]
 source = "r.cpp"
 name = "Rj"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/deque", "graph", "graph/functional-graph", "tree", "tree/binary-lifting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "44e5cda0-abca-403c-ad88-d003c267de22"
+
+[problems.r.difficulty]
+initial = 1800
+source = "manual"

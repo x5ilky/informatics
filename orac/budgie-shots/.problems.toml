@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Budgie shots"
 platform = "orac"
-tags = []
+tags = ["arrays", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "7073d37d-b21a-4ad7-82b0-c2d3ac075683"
+
+[problems.b.difficulty]
+initial = 900
+source = "manual"

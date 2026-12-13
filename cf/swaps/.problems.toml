@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Swaps"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-09
+uuid = "ae1f30a0-3888-4fcb-9fbe-e0f679a9123b"
+
+[problems.s.difficulty]
+initial = 1000
+source = "manual"

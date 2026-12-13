@@ -4,8 +4,13 @@ version = 1
 source = "prison.cpp"
 name = "IOI 2022 Prison"
 platform = "ioi"
-tags = []
+tags = ["implementation", "implementation/construction", "interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-04
+uuid = "885aa839-39f4-41b6-8949-982f9e76a7ce"
+
+[problems.prison.difficulty]
+initial = 2450
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "stargazing.cpp"
 name = "Stargazing"
 platform = "fario"
-tags = []
+tags = ["dp", "intervals", "math", "math/geometry", "search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-17
+uuid = "baaa59a9-edfb-4390-9862-9984e6403372"
+
+[problems.stargazing.difficulty]
+initial = 1800
+source = "manual"

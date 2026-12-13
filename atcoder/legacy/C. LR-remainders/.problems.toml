@@ -4,8 +4,13 @@ version = 1
 source = "C__LR-remainders.cpp"
 name = "C. LR-remainders"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "math", "math/modular-arithmetic", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "7a180c4a-eb7e-48f4-ada3-5780f74e6b8c"
+
+[problems.C__LR-remainders.difficulty]
+initial = 1400
+source = "manual"

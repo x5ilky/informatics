@@ -4,8 +4,13 @@ version = 1
 source = "C2__Skibidus_and_Fanum_Tax_(hard_version).cpp"
 name = "C2. Skibidus and Fanum Tax (hard version)"
 platform = "codeforces"
-tags = []
+tags = ["counting", "counting/frequencies", "greedy", "search", "search/binary-search", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "2ba2527d-caba-4159-a05f-08082c4acb35"
+
+[problems."C2__Skibidus_and_Fanum_Tax_(hard_version)".difficulty]
+initial = 1450
+source = "manual"

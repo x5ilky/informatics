@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "The great outdoors"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-20
+uuid = "e3f0c261-267f-4031-9003-4c927601211c"
+
+[problems.g.difficulty]
+initial = 1350
+source = "manual"

@@ -6,11 +6,16 @@ name = "ABC477 A"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_a"
 platform = "atcoder"
 external_id = "abc477_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-26
+uuid = "024d57f9-6440-445a-8045-69881f73c884"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC477 B"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_b"
 platform = "atcoder"
 external_id = "abc477_b"
-tags = []
+tags = ["intervals", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-26
+uuid = "ab4e4ed9-5cf5-4cb8-a27e-718d7ad5855a"
+
+[problems.b.difficulty]
+initial = 900
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC477 C"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_c"
 platform = "atcoder"
 external_id = "abc477_c"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "strings", "strings/pattern-matching"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-02
+uuid = "bb0ae914-c568-42db-8151-5bfa5484da84"
+
+[problems.c.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.c2]
 source = "c2.cpp"
@@ -42,11 +57,16 @@ name = "ABC477 C (version 2)"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_c"
 platform = "atcoder"
 external_id = "abc477_c"
-tags = []
+tags = ["search", "search/binary-search", "strings", "strings/pattern-matching"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-02
+uuid = "b07ae462-37e0-4a03-b646-59623b2dfa3a"
+
+[problems.c2.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -54,11 +74,16 @@ name = "ABC477 D"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_d"
 platform = "atcoder"
 external_id = "abc477_d"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-26
+uuid = "d48a1afb-e3bc-4bbc-a4f8-1f3a6f23bac0"
+
+[problems.d.difficulty]
+initial = 1400
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -66,11 +91,16 @@ name = "ABC477 E"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_e"
 platform = "atcoder"
 external_id = "abc477_e"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-26
+uuid = "daa4699e-d02b-4736-98ab-9d43e95006b2"
+
+[problems.e.difficulty]
+initial = 2150
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -78,11 +108,16 @@ name = "ABC477 F"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_f"
 platform = "atcoder"
 external_id = "abc477_f"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/persistent"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-26
+uuid = "f3c4b23a-6d24-4be6-b040-16985cb788c0"
+
+[problems.f.difficulty]
+initial = 2350
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -90,8 +125,13 @@ name = "ABC477 G"
 url = "https://atcoder.jp/contests/abc477/tasks/abc477_g"
 platform = "atcoder"
 external_id = "abc477_g"
-tags = []
+tags = ["data-structures", "data-structures/sqrt-decomposition", "graph", "graph/dfs", "sorting", "tree", "tree/euler-tour"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-02
+uuid = "6df35b99-51d2-4c59-be70-015a1b32ded2"
+
+[problems.g.difficulty]
+initial = 2750
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Papa and baby frog"
 platform = "fario"
-tags = []
+tags = ["graph", "graph/dfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-01
+uuid = "3d48d5aa-b058-47a2-8419-d38b8667cb58"
+
+[problems.p.difficulty]
+initial = 2400
+source = "manual"

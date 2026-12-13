@@ -6,11 +6,16 @@ name = "ABC453 A"
 url = "https://atcoder.jp/contests/abc453/tasks/abc453_a"
 platform = "atcoder"
 external_id = "abc453_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "72f5660f-5c05-4697-917d-7547420e6381"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC453 B"
 url = "https://atcoder.jp/contests/abc453/tasks/abc453_b"
 platform = "atcoder"
 external_id = "abc453_b"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "c8d12751-943c-46e8-9d43-f2a5d5ff1d03"
+
+[problems.b.difficulty]
+initial = 900
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC453 C"
 url = "https://atcoder.jp/contests/abc453/tasks/abc453_c"
 platform = "atcoder"
 external_id = "abc453_c"
-tags = []
+tags = ["graph", "math", "math/bitwise", "search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "e53f30d1-a690-4156-b38d-c70c595141a5"
+
+[problems.c.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC453 D"
 url = "https://atcoder.jp/contests/abc453/tasks/abc453_d"
 platform = "atcoder"
 external_id = "abc453_d"
-tags = []
+tags = ["graph", "graph/bfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "4c7fcebb-8837-4402-88fd-154c04a5e9c2"
+
+[problems.d.difficulty]
+initial = 1600
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -54,11 +74,16 @@ name = "ABC453 F"
 url = "https://atcoder.jp/contests/abc453/tasks/abc453_f"
 platform = "atcoder"
 external_id = "abc453_f"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/dfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "c43e5766-4443-4e69-955d-c6c7f9ed0181"
+
+[problems.f.difficulty]
+initial = 2150
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -66,8 +91,13 @@ name = "ABC453 G"
 url = "https://atcoder.jp/contests/abc453/tasks/abc453_g"
 platform = "atcoder"
 external_id = "abc453_g"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/persistent"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "c0c006c4-ef1d-4117-a314-031e4a8a16dc"
+
+[problems.g.difficulty]
+initial = 2450
+source = "manual"

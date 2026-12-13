@@ -4,8 +4,13 @@ version = 1
 source = "scales.cpp"
 name = "IOI 2015 Scales"
 platform = "ioi"
-tags = []
+tags = ["interactive", "search", "search/backtracking", "search/brute-force", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-01
+uuid = "d2b8dc35-d394-4830-b37b-ba6ca49ec1c6"
+
+[problems.scales.difficulty]
+initial = 2700
+source = "manual"

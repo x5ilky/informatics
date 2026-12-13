@@ -4,8 +4,13 @@ version = 1
 source = "closing.cpp"
 name = "IOI 2023 Closing"
 platform = "ioi"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/heap", "dp", "dp/rerooting", "dp/tree", "graph", "graph/dfs", "tree", "tree/diameter"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-01
+uuid = "16880059-0794-484a-ab85-8ff040643372"
+
+[problems.closing.difficulty]
+initial = 2850
+source = "manual"

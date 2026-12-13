@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Riding jetstreams"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "data-structures/segment-tree", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-03
+uuid = "ad172fb5-300c-4736-8308-50bba51d0c57"
+
+[problems.r.difficulty]
+initial = 2050
+source = "manual"

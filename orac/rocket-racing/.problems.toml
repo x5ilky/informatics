@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Rocket racing"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-06
+uuid = "0c46b8c3-5c98-4baa-ac25-6139b2be2a7e"
+
+[problems.r.difficulty]
+initial = 1600
+source = "manual"

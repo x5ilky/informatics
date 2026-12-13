@@ -4,8 +4,13 @@ version = 1
 source = "C__Social_Distance.cpp"
 name = "C. Social Distance"
 platform = "codeforces"
-tags = []
+tags = ["dp", "dp/dag", "intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "9443ee33-4e86-42a5-b720-cd410850c362"
+
+[problems.C__Social_Distance.difficulty]
+initial = 1500
+source = "manual"

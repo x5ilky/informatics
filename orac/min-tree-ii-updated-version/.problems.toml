@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Min tree ii updated version"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "94de1734-f8fa-4d38-81e7-bd6121a83fb2"
+
+[problems.m.difficulty]
+initial = 1700
+source = "manual"

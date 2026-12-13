@@ -4,8 +4,13 @@ version = 1
 source = "E___Reverse_2^i.cpp"
 name = "E - Reverse 2^i"
 platform = "atcoder"
-tags = []
+tags = ["arrays", "arrays/permutations", "implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "de95e7c0-2c50-4e88-b462-2566df938133"
+
+[problems."E___Reverse_2^i".difficulty]
+initial = 1750
+source = "manual"

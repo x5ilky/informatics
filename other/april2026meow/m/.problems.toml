@@ -3,8 +3,13 @@ version = 1
 [problems.main]
 source = "main.ts"
 name = "April 2026 Meow M"
-tags = []
+tags = ["math", "math/geometry", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "06132b07-bf34-4ca6-a989-e2346c09f58f"
+
+[problems.main.difficulty]
+initial = 1300
+source = "manual"

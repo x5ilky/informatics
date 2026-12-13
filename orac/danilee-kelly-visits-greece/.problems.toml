@@ -4,8 +4,13 @@ version = 1
 source = "d.cpp"
 name = "Danilee kelly visits greece"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-25
+uuid = "7cfb172f-5d21-48ce-85e4-e7614db02a79"
+
+[problems.d.difficulty]
+initial = 1950
+source = "manual"

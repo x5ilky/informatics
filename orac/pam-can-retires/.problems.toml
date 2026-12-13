@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Pam can retires"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-18
+uuid = "ee284421-1515-4b4c-aca4-888f1d0a4b1e"
+
+[problems.p.difficulty]
+initial = 2000
+source = "manual"

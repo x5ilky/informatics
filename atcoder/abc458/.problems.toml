@@ -6,11 +6,16 @@ name = "ABC458 A"
 url = "https://atcoder.jp/contests/abc458/tasks/abc458_a"
 platform = "atcoder"
 external_id = "abc458_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "c58addf2-25af-4ae3-a5c3-e1feb6633f99"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC458 B"
 url = "https://atcoder.jp/contests/abc458/tasks/abc458_b"
 platform = "atcoder"
 external_id = "abc458_b"
-tags = []
+tags = ["graph", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "0c4aca5e-58ef-4231-b646-692699d0ab4d"
+
+[problems.b.difficulty]
+initial = 800
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC458 C"
 url = "https://atcoder.jp/contests/abc458/tasks/abc458_c"
 platform = "atcoder"
 external_id = "abc458_c"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "1d498109-31bd-4c6a-ba5b-a664a24bcb03"
+
+[problems.c.difficulty]
+initial = 950
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC458 D"
 url = "https://atcoder.jp/contests/abc458/tasks/abc458_d"
 platform = "atcoder"
 external_id = "abc458_d"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "sorting", "sorting/order-statistics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "5864fbe1-9630-4893-9e2a-83a4b52360da"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,8 +74,13 @@ name = "ABC458 E"
 url = "https://atcoder.jp/contests/abc458/tasks/abc458_e"
 platform = "atcoder"
 external_id = "abc458_e"
-tags = []
+tags = ["math", "math/combinatorics", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "a0552122-2fd0-449c-a57c-48d255616c10"
+
+[problems.e.difficulty]
+initial = 1850
+source = "manual"

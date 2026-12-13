@@ -3,26 +3,41 @@ version = 1
 [problems.c]
 source = "c.cpp"
 name = "Dec2025trial3 C"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "7d766752-3a99-4cb1-bb04-dc86d44bd38d"
+
+[problems.c.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
 name = "Dec2025trial3 D"
-tags = []
+tags = ["intervals", "intervals/sweep-line", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "01e810f1-e948-48ed-af23-2403eed1dfd8"
+
+[problems.d.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.s]
 source = "s.cpp"
 name = "Dec2025trial3 S"
-tags = []
+tags = ["dp", "graph", "graph/cycle-detection", "graph/dfs", "graph/functional-graph"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "3b6aea6a-3cc7-47a2-80b8-74c2623b691e"
+
+[problems.s.difficulty]
+initial = 2150
+source = "manual"

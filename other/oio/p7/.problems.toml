@@ -3,8 +3,13 @@ version = 1
 [problems.main]
 source = "main.ts"
 name = "OIO P7"
-tags = []
+tags = ["randomized"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "6005bba7-a6d1-4fe9-8a8e-3fc83f3ad98b"
+
+[problems.main.difficulty]
+initial = 1750
+source = "manual"

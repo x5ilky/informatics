@@ -4,8 +4,13 @@ version = 1
 source = "k.cpp"
 name = "Koh lanta"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "e30f602b-94b8-4609-84e6-2bbdbd33a2d3"
+
+[problems.k.difficulty]
+initial = 2400
+source = "manual"

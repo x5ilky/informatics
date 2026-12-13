@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Chocolate shop"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "math", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-11
+uuid = "81bacad2-ed75-4c9f-9fb3-f34110688a61"
+
+[problems.c.difficulty]
+initial = 1300
+source = "manual"

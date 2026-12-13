@@ -4,18 +4,28 @@ version = 1
 source = "s.cpp"
 name = "Spaceship shuffle"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "03f4d967-0c56-46da-89a5-5d3bb2c553a1"
+
+[problems.s.difficulty]
+initial = 1450
+source = "manual"
 
 [problems.s2]
 source = "s2.cpp"
 name = "Spaceship shuffle"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "greedy", "math", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-09
+uuid = "7cf84ec8-6713-463b-926f-c31a6fc49a35"
+
+[problems.s2.difficulty]
+initial = 1450
+source = "manual"

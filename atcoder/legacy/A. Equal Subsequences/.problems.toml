@@ -4,8 +4,13 @@ version = 1
 source = "A__Equal_Subsequences.cpp"
 name = "A. Equal Subsequences"
 platform = "codeforces"
-tags = []
+tags = ["implementation", "implementation/construction", "strings", "strings/subsequences"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "28bee4af-8223-4416-bf0b-bc81acb2d4f2"
+
+[problems.A__Equal_Subsequences.difficulty]
+initial = 950
+source = "manual"

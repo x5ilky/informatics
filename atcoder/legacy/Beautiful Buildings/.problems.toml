@@ -3,8 +3,13 @@ version = 1
 [problems.Beautiful_Buildings]
 source = "Beautiful_Buildings.cpp"
 name = "Beautiful Buildings"
-tags = []
+tags = ["arrays"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "776824b4-41fb-40a3-8507-79792b60ac73"
+
+[problems.Beautiful_Buildings.difficulty]
+initial = 1100
+source = "manual"

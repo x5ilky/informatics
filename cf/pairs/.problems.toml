@@ -6,7 +6,13 @@ name = "Pairs"
 url = "https://codeforces.com/problemset/problem/1463/D"
 platform = "codeforces"
 external_id = "1463D"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "4c847ced-317c-42ca-a4ae-3842f97258fe"
+
+[problems.p.difficulty]
+initial = 1700
+source = "manual"
+initial_deviation = 450

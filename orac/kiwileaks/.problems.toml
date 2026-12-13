@@ -4,8 +4,13 @@ version = 1
 source = "k.cpp"
 name = "Kiwileaks"
 platform = "orac"
-tags = []
+tags = ["math", "math/number-theory", "math/number-theory/gcd"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "a43ecf38-bd20-4393-9e88-7058bd957b6a"
+
+[problems.k.difficulty]
+initial = 1300
+source = "manual"

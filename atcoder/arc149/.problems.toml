@@ -6,7 +6,13 @@ name = "ARC149 C"
 url = "https://atcoder.jp/contests/arc149/tasks/arc149_c"
 platform = "atcoder"
 external_id = "arc149_c"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "5b093f98-1968-425c-90e5-b0de992848e7"
+
+[problems.c.difficulty]
+initial = 1900
+source = "manual"
+initial_deviation = 450

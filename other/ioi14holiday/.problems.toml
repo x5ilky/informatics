@@ -4,8 +4,13 @@ version = 1
 source = "holiday.cpp"
 name = "IOI 2014 Holiday"
 platform = "ioi"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "dp", "dp/divide-and-conquer", "sorting", "sorting/order-statistics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-19
+uuid = "42087e3d-8e3f-48a3-88a4-a416adfeee31"
+
+[problems.holiday.difficulty]
+initial = 2800
+source = "manual"

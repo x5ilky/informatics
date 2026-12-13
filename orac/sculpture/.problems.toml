@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Sculpture"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "322d84bf-26e4-4ced-a74c-32384786bb62"
+
+[problems.s.difficulty]
+initial = 1900
+source = "manual"

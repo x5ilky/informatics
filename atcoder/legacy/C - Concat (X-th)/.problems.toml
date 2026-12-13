@@ -4,7 +4,13 @@ version = 1
 source = "C___Concat_(X-th).cpp"
 name = "C - Concat (X-th)"
 platform = "atcoder"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "0affc3d5-b42f-4bf1-9fc7-c7360349aac8"
+
+[problems."C___Concat_(X-th)".difficulty]
+initial = 1250
+source = "manual"
+initial_deviation = 450

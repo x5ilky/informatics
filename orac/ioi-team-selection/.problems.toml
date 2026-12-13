@@ -4,8 +4,13 @@ version = 1
 source = "i.cpp"
 name = "Ioi team selection"
 platform = "orac"
-tags = []
+tags = ["math", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-23
+uuid = "fabde817-ae6c-43c9-9e2c-175cd484a4ff"
+
+[problems.i.difficulty]
+initial = 1900
+source = "manual"

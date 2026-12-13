@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Snap dragons"
 platform = "orac"
-tags = []
+tags = ["arrays", "counting", "counting/frequencies", "math", "math/combinatorics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-08
+uuid = "b140a699-e229-4540-b9bb-5d11e5f281a9"
+
+[problems.s.difficulty]
+initial = 1500
+source = "manual"

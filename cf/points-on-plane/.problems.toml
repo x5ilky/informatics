@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Points on plane"
 platform = "codeforces"
-tags = []
+tags = ["implementation", "implementation/construction", "math", "math/geometry", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-25
+uuid = "30af1355-02be-41e4-b845-8e61996cef2b"
+
+[problems.p.difficulty]
+initial = 1400
+source = "manual"

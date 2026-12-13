@@ -6,11 +6,16 @@ name = "ABC464 A"
 url = "https://atcoder.jp/contests/abc464/tasks/abc464_a"
 platform = "atcoder"
 external_id = "abc464_a"
-tags = []
+tags = ["counting", "counting/frequencies", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-27
+uuid = "047d8219-135f-406a-934d-a06da56cd5a0"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC464 B"
 url = "https://atcoder.jp/contests/abc464/tasks/abc464_b"
 platform = "atcoder"
 external_id = "abc464_b"
-tags = []
+tags = ["graph", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-27
+uuid = "3397cb15-09fb-4766-b093-eb677514abf5"
+
+[problems.b.difficulty]
+initial = 800
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC464 C"
 url = "https://atcoder.jp/contests/abc464/tasks/abc464_c"
 platform = "atcoder"
 external_id = "abc464_c"
-tags = []
+tags = ["arrays", "counting", "counting/frequencies", "data-structures", "data-structures/ordered-set", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-27
+uuid = "2aaf5e0e-0435-4b9b-b247-32f46c3fa0e5"
+
+[problems.c.difficulty]
+initial = 1000
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC464 D"
 url = "https://atcoder.jp/contests/abc464/tasks/abc464_d"
 platform = "atcoder"
 external_id = "abc464_d"
-tags = []
+tags = ["dp", "dp/state-machine", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-27
+uuid = "48ab77ff-3155-47b3-b727-75a75c2eba51"
+
+[problems.d.difficulty]
+initial = 1450
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC464 E"
 url = "https://atcoder.jp/contests/abc464/tasks/abc464_e"
 platform = "atcoder"
 external_id = "abc464_e"
-tags = []
+tags = ["graph", "graph/grid", "implementation", "implementation/simulation", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-27
+uuid = "01ef67fd-9487-4c13-a95b-ef6c1a8eb461"
+
+[problems.e.difficulty]
+initial = 1600
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,10 +91,16 @@ name = "ABC464 F"
 url = "https://atcoder.jp/contests/abc464/tasks/abc464_f"
 platform = "atcoder"
 external_id = "abc464_f"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "964088ce-6152-44d7-8a05-03a122b02754"
+
+[problems.f.difficulty]
+initial = 2200
+source = "manual"
+initial_deviation = 450
 
 [problems.g]
 source = "g.cpp"
@@ -77,7 +108,13 @@ name = "ABC464 G"
 url = "https://atcoder.jp/contests/abc464/tasks/abc464_g"
 platform = "atcoder"
 external_id = "abc464_g"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "0ad03609-d9fd-4588-872a-9d2456c4ce1c"
+
+[problems.g.difficulty]
+initial = 2500
+source = "manual"
+initial_deviation = 450

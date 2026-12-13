@@ -6,11 +6,16 @@ name = "ABC443 A"
 url = "https://atcoder.jp/contests/abc443/tasks/abc443_a"
 platform = "atcoder"
 external_id = "abc443_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "78edc925-6c8d-4a3b-99a8-b9a9ca74faac"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC443 B"
 url = "https://atcoder.jp/contests/abc443/tasks/abc443_b"
 platform = "atcoder"
 external_id = "abc443_b"
-tags = []
+tags = ["implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "bcb3a7c3-240c-4bd7-89f7-a75117e12a94"
+
+[problems.b.difficulty]
+initial = 800
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC443 C"
 url = "https://atcoder.jp/contests/abc443/tasks/abc443_c"
 platform = "atcoder"
 external_id = "abc443_c"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "c52dc0c5-e6d8-491d-8477-4e34e429bf75"
+
+[problems.c.difficulty]
+initial = 950
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC443 D"
 url = "https://atcoder.jp/contests/abc443/tasks/abc443_d"
 platform = "atcoder"
 external_id = "abc443_d"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "0adea9da-60af-4f7a-9921-087b8ce37f35"
+
+[problems.d.difficulty]
+initial = 1400
+source = "manual"
 
 [problems.d2]
 source = "d2.cpp"
@@ -54,11 +74,16 @@ name = "ABC443 D (version 2)"
 url = "https://atcoder.jp/contests/abc443/tasks/abc443_d"
 platform = "atcoder"
 external_id = "abc443_d"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "2e4080e4-2367-4e81-a9f1-3c4a74adf22d"
+
+[problems.d2.difficulty]
+initial = 1400
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -66,8 +91,13 @@ name = "ABC443 E"
 url = "https://atcoder.jp/contests/abc443/tasks/abc443_e"
 platform = "atcoder"
 external_id = "abc443_e"
-tags = []
+tags = ["implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "3ff25961-b6cf-4eb5-8308-43e238b3af09"
+
+[problems.e.difficulty]
+initial = 1750
+source = "manual"

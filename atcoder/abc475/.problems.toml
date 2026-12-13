@@ -6,11 +6,16 @@ name = "ABC475 A"
 url = "https://atcoder.jp/contests/abc475/tasks/abc475_a"
 platform = "atcoder"
 external_id = "abc475_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-16
+uuid = "04ba5831-bf7a-44f4-9206-78398da0f358"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC475 B"
 url = "https://atcoder.jp/contests/abc475/tasks/abc475_b"
 platform = "atcoder"
 external_id = "abc475_b"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-16
+uuid = "b9062b87-5c65-4289-bc30-3f1a36dd629c"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC475 C"
 url = "https://atcoder.jp/contests/abc475/tasks/abc475_c"
 platform = "atcoder"
 external_id = "abc475_c"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "arrays/sliding-window", "arrays/two-pointers", "intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-16
+uuid = "8d1d92f9-6c44-44d4-b649-507891af3b88"
+
+[problems.c.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC475 D"
 url = "https://atcoder.jp/contests/abc475/tasks/abc475_d"
 platform = "atcoder"
 external_id = "abc475_d"
-tags = []
+tags = ["math", "math/number-theory", "math/number-theory/primes", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-16
+uuid = "cbe8ce78-b007-410d-8032-70ce45ac43ab"
+
+[problems.d.difficulty]
+initial = 1600
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -54,11 +74,16 @@ name = "ABC475 G"
 url = "https://atcoder.jp/contests/abc475/tasks/abc475_g"
 platform = "atcoder"
 external_id = "abc475_g"
-tags = []
+tags = ["dp", "math", "math/number-theory", "math/number-theory/factorization", "math/number-theory/primes"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-16
+uuid = "36b51ffd-20b3-4fa3-9695-748f998c3acb"
+
+[problems.g.difficulty]
+initial = 2500
+source = "manual"
 
 [problems.a-2]
 source = "a.cpp"
@@ -66,7 +91,12 @@ name = "ABC475 A (C++ draft)"
 url = "https://atcoder.jp/contests/abc475/tasks/abc475_a"
 platform = "atcoder"
 external_id = "abc475_a"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "cd71292d-c947-4f66-8f9e-45905c83acb2"
+
+[problems.a-2.difficulty]
+initial = 800
+source = "manual"

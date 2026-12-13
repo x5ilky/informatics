@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cats iii off with their heads"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "greedy", "intervals", "search", "search/binary-search", "search/binary-search/answer", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "39501aca-c519-413e-8542-a4a05d687599"
+
+[problems.c.difficulty]
+initial = 1500
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Altitude adjustment"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "dp", "dp/aliens", "search", "search/binary-search", "search/binary-search/answer", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-11
+uuid = "e2f46d4e-2d36-432e-94b4-3f50a4df7ec9"
+
+[problems.a.difficulty]
+initial = 2250
+source = "manual"

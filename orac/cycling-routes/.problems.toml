@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cycling routes"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/connected-components"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "29eba176-6e0e-4cc5-be34-9c2142f35461"
+
+[problems.c.difficulty]
+initial = 1600
+source = "manual"

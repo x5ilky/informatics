@@ -6,11 +6,16 @@ name = "ABC479 A"
 url = "https://atcoder.jp/contests/abc479/tasks/abc479_a"
 platform = "atcoder"
 external_id = "abc479_a"
-tags = []
+tags = ["arrays"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-12
+uuid = "8330b860-08cb-4cb1-9f4a-812318fe6215"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC479 B"
 url = "https://atcoder.jp/contests/abc479/tasks/abc479_b"
 platform = "atcoder"
 external_id = "abc479_b"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-12
+uuid = "df2fc933-d3ad-4aae-a211-c3d4859c1c6e"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC479 C"
 url = "https://atcoder.jp/contests/abc479/tasks/abc479_c"
 platform = "atcoder"
 external_id = "abc479_c"
-tags = []
+tags = ["math", "math/bitwise", "search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-12
+uuid = "1c0e45dd-5967-4adb-848c-9a1b4f857936"
+
+[problems.c.difficulty]
+initial = 1050
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC479 D"
 url = "https://atcoder.jp/contests/abc479/tasks/abc479_d"
 platform = "atcoder"
 external_id = "abc479_d"
-tags = []
+tags = ["arrays", "arrays/difference-array", "data-structures", "data-structures/segment-tree", "data-structures/sparse-table"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-12
+uuid = "8f27a501-c513-45ab-a8b7-b129abecfc44"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC479 E"
 url = "https://atcoder.jp/contests/abc479/tasks/abc479_e"
 platform = "atcoder"
 external_id = "abc479_e"
-tags = []
+tags = ["arrays", "arrays/difference-array", "graph", "graph/dfs", "tree", "tree/euler-tour"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-12
+uuid = "7f856cf7-c9df-4723-a2a0-be47050ec18c"
+
+[problems.e.difficulty]
+initial = 1850
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,8 +91,13 @@ name = "ABC479 F"
 url = "https://atcoder.jp/contests/abc479/tasks/abc479_f"
 platform = "atcoder"
 external_id = "abc479_f"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/persistent", "dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-12
+uuid = "464dd88b-17bc-4fba-89f1-db9b481a3854"
+
+[problems.f.difficulty]
+initial = 2350
+source = "manual"

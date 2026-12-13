@@ -6,11 +6,16 @@ name = "AGC002 A"
 url = "https://atcoder.jp/contests/agc002/tasks/agc002_a"
 platform = "atcoder"
 external_id = "agc002_a"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-18
+uuid = "c0fda6c7-d896-4d74-8f42-bd0414a0af71"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "AGC002 B"
 url = "https://atcoder.jp/contests/agc002/tasks/agc002_b"
 platform = "atcoder"
 external_id = "agc002_b"
-tags = []
+tags = ["arrays", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-18
+uuid = "e06a1c21-e243-460f-989c-9e9864655a98"
+
+[problems.b.difficulty]
+initial = 1250
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,8 +40,13 @@ name = "AGC002 C"
 url = "https://atcoder.jp/contests/agc002/tasks/agc002_c"
 platform = "atcoder"
 external_id = "agc002_c"
-tags = []
+tags = ["greedy", "implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-18
+uuid = "c15e1635-1026-4138-ac84-2aef12568b94"
+
+[problems.c.difficulty]
+initial = 1550
+source = "manual"

@@ -4,7 +4,13 @@ version = 1
 source = "machine.cpp"
 name = "Orb machine"
 platform = "orac"
-tags = []
+tags = ["interactive", "randomized", "unfinished"]
 registered_at = 2026-12-13
 review = false
 status = "attempted"
+uuid = "c0011f3f-e947-4307-aeaf-11364dab74ca"
+
+[problems.machine.difficulty]
+initial = 2400
+source = "manual"
+initial_deviation = 450

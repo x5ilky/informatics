@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Robot writing"
 platform = "orac"
-tags = []
+tags = ["graph", "implementation", "implementation/ad-hoc", "strings", "strings/pattern-matching"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-26
+uuid = "e26bd767-eed3-4112-8bfa-bd3b8bb4fff7"
+
+[problems.r.difficulty]
+initial = 2100
+source = "manual"

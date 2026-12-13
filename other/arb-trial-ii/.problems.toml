@@ -3,35 +3,55 @@ version = 1
 [problems.a]
 source = "a.cpp"
 name = "Arb trial ii A"
-tags = []
+tags = ["implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "1283351c-7cf0-4d39-b76d-3eb0b3228901"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
 name = "Arb trial ii B"
-tags = []
+tags = ["implementation", "implementation/simulation", "math", "math/bitwise", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "558bfe43-4820-4355-a1c5-e57b627e832e"
+
+[problems.b.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
 name = "Arb trial ii C"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "f59094de-160e-436a-af90-b04c770fd3ae"
+
+[problems.c.difficulty]
+initial = 900
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
 name = "Arb trial ii E"
-tags = []
+tags = ["dp", "dp/grid", "graph", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "dc4fccc4-a153-4918-92e1-a51645d8e0d1"
+
+[problems.e.difficulty]
+initial = 1400
+source = "manual"

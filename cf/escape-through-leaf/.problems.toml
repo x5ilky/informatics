@@ -4,8 +4,13 @@ version = 1
 source = "e.cpp"
 name = "Escape through leaf"
 platform = "codeforces"
-tags = []
+tags = ["dp", "dp/convex-hull-trick", "dp/convex-hull-trick/li-chao-tree", "dp/tree", "graph", "graph/dfs", "tree", "tree/small-to-large"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-23
+uuid = "35ccf9ef-ef91-47b7-a4e1-d4849b5c8e81"
+
+[problems.e.difficulty]
+initial = 2400
+source = "manual"

@@ -3,17 +3,27 @@ version = 1
 [problems.bike]
 source = "bike.cpp"
 name = "Bike"
-tags = []
+tags = ["dp", "graph", "graph/dfs", "sorting", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "108f116b-18ad-4de4-a5a3-2096f700d276"
+
+[problems.bike.difficulty]
+initial = 2700
+source = "manual"
 
 [problems.bike2]
 source = "bike2.cpp"
 name = "Bike"
-tags = []
+tags = ["tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "53951b4a-eeae-4beb-bf40-b4f289ad18e3"
+
+[problems.bike2.difficulty]
+initial = 2700
+source = "manual"

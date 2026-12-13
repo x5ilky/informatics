@@ -4,8 +4,13 @@ version = 1
 source = "circuit.cpp"
 name = "IOI 2022 Circuit"
 platform = "ioi"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation", "dp", "dp/tree", "graph", "graph/dfs", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "bbcc74f9-a000-4958-afb0-6cae12047338"
+
+[problems.circuit.difficulty]
+initial = 2450
+source = "manual"

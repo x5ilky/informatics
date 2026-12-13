@@ -4,7 +4,13 @@ version = 1
 source = "y.cpp"
 name = "Yalp"
 platform = "orac"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "4d7b8755-8716-4c90-9e5a-0aa448a83f81"
+
+[problems.y.difficulty]
+initial = 1600
+source = "manual"
+initial_deviation = 450

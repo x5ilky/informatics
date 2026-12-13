@@ -4,8 +4,13 @@ version = 1
 source = "j.cpp"
 name = "Jail"
 platform = "orac"
-tags = []
+tags = ["greedy", "tree", "tree/lca"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-11
+uuid = "386793ad-ad8e-4205-8fd0-aa57f8ab888d"
+
+[problems.j.difficulty]
+initial = 2350
+source = "manual"

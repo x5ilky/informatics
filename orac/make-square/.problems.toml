@@ -4,16 +4,28 @@ version = 1
 source = "m.cpp"
 name = "Make square"
 platform = "orac"
-tags = []
+tags = ["intervals", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "6fae8c20-820f-462c-bd70-44d91e386206"
+
+[problems.m.difficulty]
+initial = 2200
+source = "manual"
+initial_deviation = 450
 
 [problems.m2]
 source = "m2.cpp"
 name = "Make Square (version 2)"
 platform = "orac"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "f3722bde-3bd1-422d-9b66-b67466a3f2c5"
+
+[problems.m2.difficulty]
+initial = 2200
+source = "manual"
+initial_deviation = 450

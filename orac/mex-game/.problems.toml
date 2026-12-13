@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Mex game"
 platform = "orac"
-tags = []
+tags = ["counting", "counting/frequencies", "data-structures", "data-structures/ordered-set", "math", "math/game-theory", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-10
+uuid = "ef258a2a-21dc-495b-80f2-a24d4dd93802"
+
+[problems.m.difficulty]
+initial = 1700
+source = "manual"

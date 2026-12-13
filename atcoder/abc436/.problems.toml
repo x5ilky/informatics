@@ -6,8 +6,13 @@ name = "ABC436 E"
 url = "https://atcoder.jp/contests/abc436/tasks/abc436_e"
 platform = "atcoder"
 external_id = "abc436_e"
-tags = []
+tags = ["arrays", "arrays/permutations", "graph", "graph/cycle-detection", "graph/functional-graph"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-04
+uuid = "14368d55-bcae-4fb3-ab26-b818e89da1e8"
+
+[problems.e.difficulty]
+initial = 1500
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Built"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/coordinate-compression", "data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-10
+uuid = "b92dcd54-3eb6-41b4-9a62-cf134ef5e27e"
+
+[problems.b.difficulty]
+initial = 1750
+source = "manual"

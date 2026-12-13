@@ -4,8 +4,13 @@ version = 1
 source = "v.cpp"
 name = "Vlad and the mountains"
 platform = "codeforces"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/minimum-spanning-tree", "sorting", "tree", "tree/binary-lifting", "tree/lca"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-07
+uuid = "7d0359de-fcd4-4e41-aa79-5775f56ff0b7"
+
+[problems.v.difficulty]
+initial = 1900
+source = "manual"

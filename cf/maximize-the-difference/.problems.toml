@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Maximize the difference"
 platform = "codeforces"
-tags = []
+tags = ["math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-09
+uuid = "e9bf82ac-975d-4024-83f0-38868541a7b1"
+
+[problems.m.difficulty]
+initial = 1850
+source = "manual"

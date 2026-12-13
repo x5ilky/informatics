@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Chimpanzee"
 platform = "orac"
-tags = []
+tags = ["math", "math/geometry", "search", "search/backtracking"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "0c2a64f6-b1e1-4a98-a431-845a5998a290"
+
+[problems.f.difficulty]
+initial = 1500
+source = "manual"

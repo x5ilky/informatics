@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Super maria ii another castle"
 platform = "orac"
-tags = []
+tags = ["dp", "interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-19
+uuid = "b6902394-d07b-45be-a663-0613c16e500b"
+
+[problems.a.difficulty]
+initial = 2050
+source = "manual"

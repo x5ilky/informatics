@@ -4,8 +4,13 @@ version = 1
 source = "B___1D_Akari.cpp"
 name = "B - 1D Akari"
 platform = "atcoder"
-tags = []
+tags = ["implementation", "implementation/simulation", "strings", "strings/pattern-matching"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "5a77f264-1859-4601-8736-4e3063378200"
+
+[problems.B___1D_Akari.difficulty]
+initial = 850
+source = "manual"

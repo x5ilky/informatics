@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Sunday drive"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "8fa7d8f0-0e44-4187-96d7-9ddf8be73f59"
+
+[problems.s.difficulty]
+initial = 1600
+source = "manual"

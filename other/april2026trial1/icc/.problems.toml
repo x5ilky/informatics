@@ -3,8 +3,13 @@ version = 1
 [problems.icc]
 source = "icc.cpp"
 name = "Icc"
-tags = []
+tags = ["graph", "interactive", "search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-24
+uuid = "a1739436-2e7f-4bca-9abc-a18fc932084b"
+
+[problems.icc.difficulty]
+initial = 2550
+source = "manual"

@@ -3,8 +3,13 @@ version = 1
 [problems.main]
 source = "main.ts"
 name = "OIO P6"
-tags = []
+tags = ["search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "731ae830-42d7-4cc8-b0ef-dadf75bcf82a"
+
+[problems.main.difficulty]
+initial = 1500
+source = "manual"

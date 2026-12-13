@@ -4,8 +4,13 @@ version = 1
 source = "l.cpp"
 name = "Ladybugs ii"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "e6b8bd27-db70-463b-8840-16ca6d293b26"
+
+[problems.l.difficulty]
+initial = 900
+source = "manual"

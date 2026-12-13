@@ -6,11 +6,16 @@ name = "ABC469 A"
 url = "https://atcoder.jp/contests/abc469/tasks/abc469_a"
 platform = "atcoder"
 external_id = "abc469_a"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-01
+uuid = "8f4a325b-b2a5-4735-b88a-fdff9f6604e1"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC469 B"
 url = "https://atcoder.jp/contests/abc469/tasks/abc469_b"
 platform = "atcoder"
 external_id = "abc469_b"
-tags = []
+tags = ["arrays", "counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-01
+uuid = "79f065e7-2ef6-4226-ab28-ed576d0d1716"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC469 C"
 url = "https://atcoder.jp/contests/abc469/tasks/abc469_c"
 platform = "atcoder"
 external_id = "abc469_c"
-tags = []
+tags = ["arrays", "implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-01
+uuid = "6187b167-3d31-4dc7-9763-f9f502098b74"
+
+[problems.c.difficulty]
+initial = 1100
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC469 D"
 url = "https://atcoder.jp/contests/abc469/tasks/abc469_d"
 platform = "atcoder"
 external_id = "abc469_d"
-tags = []
+tags = ["implementation", "implementation/ad-hoc", "intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-01
+uuid = "4ded14dd-089e-4550-a57d-0e2f4f4f66a3"
+
+[problems.d.difficulty]
+initial = 1400
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC469 E"
 url = "https://atcoder.jp/contests/abc469/tasks/abc469_e"
 platform = "atcoder"
 external_id = "abc469_e"
-tags = []
+tags = ["arrays", "arrays/sliding-window", "data-structures", "data-structures/ordered-set"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-01
+uuid = "89be2304-fe98-4e41-8ff6-956cf89656dd"
+
+[problems.e.difficulty]
+initial = 1750
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,8 +91,13 @@ name = "ABC469 F"
 url = "https://atcoder.jp/contests/abc469/tasks/abc469_f"
 platform = "atcoder"
 external_id = "abc469_f"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/connected-components", "graph/minimum-spanning-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-01
+uuid = "1dc52d27-2a13-40a1-9c33-764d94213f8e"
+
+[problems.f.difficulty]
+initial = 2200
+source = "manual"

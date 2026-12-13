@@ -4,8 +4,13 @@ version = 1
 source = "w.cpp"
 name = "Wetlands"
 platform = "orac"
-tags = []
+tags = ["arrays", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-11
+uuid = "74597bcc-0bc3-48db-9115-fd0fc90161d1"
+
+[problems.w.difficulty]
+initial = 900
+source = "manual"

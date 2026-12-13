@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Azamon web services"
 platform = "codeforces"
-tags = []
+tags = ["greedy", "sorting", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-05
+uuid = "2940af25-fe68-4e39-8f69-bcd39f11b416"
+
+[problems.a.difficulty]
+initial = 1200
+source = "manual"

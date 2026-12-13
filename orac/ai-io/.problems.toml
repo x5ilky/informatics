@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Ai io"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/coordinate-compression", "data-structures", "data-structures/heap", "data-structures/ordered-set", "data-structures/segment-tree", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-07
+uuid = "815c0830-f69c-4df1-a3a8-9a1d0de00a20"
+
+[problems.a.difficulty]
+initial = 2650
+source = "manual"

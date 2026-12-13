@@ -4,8 +4,13 @@ version = 1
 source = "h.cpp"
 name = "Hopscootch"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/interval", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "2b61be1c-c6ea-4e88-83e9-c1f4bbac7597"
+
+[problems.h.difficulty]
+initial = 1700
+source = "manual"

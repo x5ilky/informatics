@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Bookface"
 platform = "codeforces"
-tags = []
+tags = ["data-structures", "data-structures/heap", "greedy", "sorting", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-31
+uuid = "8fabd042-d0d7-4725-914f-106ab0c8a6da"
+
+[problems.b.difficulty]
+initial = 1550
+source = "manual"

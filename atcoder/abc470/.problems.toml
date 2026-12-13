@@ -6,11 +6,16 @@ name = "ABC470 A"
 url = "https://atcoder.jp/contests/abc470/tasks/abc470_a"
 platform = "atcoder"
 external_id = "abc470_a"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-08
+uuid = "89d1d3f9-02ca-4131-a390-51d07134eaf1"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC470 B"
 url = "https://atcoder.jp/contests/abc470/tasks/abc470_b"
 platform = "atcoder"
 external_id = "abc470_b"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-08
+uuid = "476d31c2-c910-4df6-9c31-465366a05894"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC470 C"
 url = "https://atcoder.jp/contests/abc470/tasks/abc470_c"
 platform = "atcoder"
 external_id = "abc470_c"
-tags = []
+tags = ["counting", "counting/frequencies", "math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-08
+uuid = "97179658-ba02-4cf5-8430-cef18e38c9b6"
+
+[problems.c.difficulty]
+initial = 1150
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC470 D"
 url = "https://atcoder.jp/contests/abc470/tasks/abc470_d"
 platform = "atcoder"
 external_id = "abc470_d"
-tags = []
+tags = ["arrays", "arrays/permutations"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-08
+uuid = "4766a783-ab47-438e-92e9-895ee57a342d"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -54,11 +74,16 @@ name = "ABC470 F"
 url = "https://atcoder.jp/contests/abc470/tasks/abc470_f"
 platform = "atcoder"
 external_id = "abc470_f"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "math", "math/combinatorics", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-08
+uuid = "d6a43bde-a884-4748-9fe2-a2af25f53540"
+
+[problems.f.difficulty]
+initial = 2300
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -66,7 +91,13 @@ name = "ABC470 E"
 url = "https://atcoder.jp/contests/abc470/tasks/abc470_e"
 platform = "atcoder"
 external_id = "abc470_e"
-tags = []
+tags = ["dp", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "17bf6fc1-b9e1-484a-b24f-6075de91d581"
+
+[problems.e.difficulty]
+initial = 1850
+source = "manual"
+initial_deviation = 450

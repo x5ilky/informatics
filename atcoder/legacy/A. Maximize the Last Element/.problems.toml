@@ -4,8 +4,13 @@ version = 1
 source = "A__Maximize_the_Last_Element.cpp"
 name = "A. Maximize the Last Element"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "a7009942-f835-43ae-89b4-35f01ad3aafd"
+
+[problems.A__Maximize_the_Last_Element.difficulty]
+initial = 800
+source = "manual"

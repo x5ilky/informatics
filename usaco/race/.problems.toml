@@ -6,8 +6,13 @@ name = "Race"
 url = "https://usaco.org/index.php?page=viewproblem2&cpid=989"
 platform = "usaco"
 external_id = "989"
-tags = []
+tags = ["greedy", "math", "math/number-theory", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-26
+uuid = "880abd0f-76ea-4234-82d8-663a4ca3c5c2"
+
+[problems.r.difficulty]
+initial = 1250
+source = "manual"

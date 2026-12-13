@@ -4,8 +4,13 @@ version = 1
 source = "split.cpp"
 name = "IOI 2019 Split"
 platform = "ioi"
-tags = []
+tags = ["graph", "graph/dfs", "sorting", "tree", "tree/merging"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-02
+uuid = "7f14236f-6917-474e-a4dd-1243471f0f9a"
+
+[problems.split.difficulty]
+initial = 3000
+source = "manual"

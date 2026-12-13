@@ -6,11 +6,16 @@ name = "ABC468 A"
 url = "https://atcoder.jp/contests/abc468/tasks/abc468_a"
 platform = "atcoder"
 external_id = "abc468_a"
-tags = []
+tags = ["arrays"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "717bff8a-5149-4e5c-a958-8ce29a4cb835"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC468 B"
 url = "https://atcoder.jp/contests/abc468/tasks/abc468_b"
 platform = "atcoder"
 external_id = "abc468_b"
-tags = []
+tags = ["arrays", "arrays/sliding-window", "search", "search/brute-force", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "10690dc7-11eb-493e-9d41-540d772e986f"
+
+[problems.b.difficulty]
+initial = 900
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC468 C"
 url = "https://atcoder.jp/contests/abc468/tasks/abc468_c"
 platform = "atcoder"
 external_id = "abc468_c"
-tags = []
+tags = ["search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "533548a6-aa40-4acf-bd40-0dfc01f62782"
+
+[problems.c.difficulty]
+initial = 1050
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC468 D"
 url = "https://atcoder.jp/contests/abc468/tasks/abc468_d"
 platform = "atcoder"
 external_id = "abc468_d"
-tags = []
+tags = ["dp", "dp/interval", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "2efba933-a2f8-49da-a493-d2b9533c0f60"
+
+[problems.d.difficulty]
+initial = 1600
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC468 E"
 url = "https://atcoder.jp/contests/abc468/tasks/abc468_e"
 platform = "atcoder"
 external_id = "abc468_e"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "math", "math/modular-arithmetic", "math/probability"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "a41bd241-35f5-408f-b080-c2f655048294"
+
+[problems.e.difficulty]
+initial = 1800
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,11 +91,16 @@ name = "ABC468 F"
 url = "https://atcoder.jp/contests/abc468/tasks/abc468_f"
 platform = "atcoder"
 external_id = "abc468_f"
-tags = []
+tags = ["dp", "dp/longest-increasing-subsequence", "search", "search/binary-search"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "52a3c69d-6891-445a-a278-96b40d83ea3d"
+
+[problems.f.difficulty]
+initial = 2200
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -78,8 +108,13 @@ name = "ABC468 G"
 url = "https://atcoder.jp/contests/abc468/tasks/abc468_g"
 platform = "atcoder"
 external_id = "abc468_g"
-tags = []
+tags = ["dp", "dp/state-machine", "math", "math/modular-arithmetic", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "f3063083-c937-4465-92c2-3a1597de3513"
+
+[problems.g.difficulty]
+initial = 2450
+source = "manual"

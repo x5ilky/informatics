@@ -6,11 +6,16 @@ name = "ABC446 A"
 url = "https://atcoder.jp/contests/abc446/tasks/abc446_a"
 platform = "atcoder"
 external_id = "abc446_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "ba3790b2-d6f3-4fe8-a450-fad1b552a278"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC446 B"
 url = "https://atcoder.jp/contests/abc446/tasks/abc446_b"
 platform = "atcoder"
 external_id = "abc446_b"
-tags = []
+tags = ["arrays", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "f35aea95-108b-4ef6-8c74-96a699f4298b"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC446 C"
 url = "https://atcoder.jp/contests/abc446/tasks/abc446_c"
 platform = "atcoder"
 external_id = "abc446_c"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "11077bba-8409-41af-b580-dd9e5c70af11"
+
+[problems.c.difficulty]
+initial = 1050
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC446 D"
 url = "https://atcoder.jp/contests/abc446/tasks/abc446_d"
 platform = "atcoder"
 external_id = "abc446_d"
-tags = []
+tags = ["dp", "dp/longest-increasing-subsequence"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "57b19e67-39cf-4138-9b42-8bd278d06ab3"
+
+[problems.d.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC446 E"
 url = "https://atcoder.jp/contests/abc446/tasks/abc446_e"
 platform = "atcoder"
 external_id = "abc446_e"
-tags = []
+tags = ["graph", "graph/bfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "80e6c0a1-e2b3-47de-b34b-14e3d3313f5f"
+
+[problems.e.difficulty]
+initial = 1650
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -66,8 +91,13 @@ name = "ABC446 G"
 url = "https://atcoder.jp/contests/abc446/tasks/abc446_g"
 platform = "atcoder"
 external_id = "abc446_g"
-tags = []
+tags = ["math", "math/combinatorics", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "92f08912-168b-4b89-8cc2-0283b666ec2a"
+
+[problems.g.difficulty]
+initial = 2500
+source = "manual"

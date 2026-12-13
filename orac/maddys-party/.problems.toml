@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Maddys party"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/dsu"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "51a8c356-ac40-4a37-8a3c-e616f905b52b"
+
+[problems.m.difficulty]
+initial = 1650
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Mansion"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "arrays/sliding-window"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-11
+uuid = "462966c8-1c55-4c2d-b61e-acd33d3cb44d"
+
+[problems.m.difficulty]
+initial = 1200
+source = "manual"

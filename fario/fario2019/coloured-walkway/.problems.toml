@@ -4,7 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Coloured walkway"
 platform = "fario"
-tags = []
+tags = ["dp", "graph", "graph/bfs", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "5d27567b-d4c2-4aed-b801-b951b723afea"
+
+[problems.c.difficulty]
+initial = 2200
+source = "manual"
+initial_deviation = 450

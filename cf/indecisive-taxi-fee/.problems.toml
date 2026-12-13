@@ -4,8 +4,13 @@ version = 1
 source = "i.cpp"
 name = "Indecisive taxi fee"
 platform = "codeforces"
-tags = []
+tags = ["data-structures", "data-structures/heap", "data-structures/ordered-set", "graph", "graph/dfs", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-29
+uuid = "80d450f7-188d-43d0-8fb7-b0b84016cf7d"
+
+[problems.i.difficulty]
+initial = 2700
+source = "manual"

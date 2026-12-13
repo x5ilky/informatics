@@ -6,11 +6,16 @@ name = "ABC484 A"
 url = "https://atcoder.jp/contests/abc484/tasks/abc484_a"
 platform = "atcoder"
 external_id = "abc484_a"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-15
+uuid = "edae8e8f-fca2-4b41-845e-779ab6b55d1a"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC484 B"
 url = "https://atcoder.jp/contests/abc484/tasks/abc484_b"
 platform = "atcoder"
 external_id = "abc484_b"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-15
+uuid = "81c522cf-c0bb-466b-900d-d0df9da180a0"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC484 C"
 url = "https://atcoder.jp/contests/abc484/tasks/abc484_c"
 platform = "atcoder"
 external_id = "abc484_c"
-tags = []
+tags = ["arrays"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-15
+uuid = "8d96f903-aba8-4276-86f5-f1c5d5a662f4"
+
+[problems.c.difficulty]
+initial = 1050
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC484 D"
 url = "https://atcoder.jp/contests/abc484/tasks/abc484_d"
 platform = "atcoder"
 external_id = "abc484_d"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-15
+uuid = "8df5ae93-c725-40fb-838b-dc58a210df0b"
+
+[problems.d.difficulty]
+initial = 1300
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC484 E"
 url = "https://atcoder.jp/contests/abc484/tasks/abc484_e"
 platform = "atcoder"
 external_id = "abc484_e"
-tags = []
+tags = ["arrays", "arrays/coordinate-compression", "data-structures", "data-structures/segment-tree", "sorting", "sorting/order-statistics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-15
+uuid = "e249bb8f-0046-4ff6-adfb-1e77fd2f648c"
+
+[problems.e.difficulty]
+initial = 1850
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,11 +91,16 @@ name = "ABC484 F"
 url = "https://atcoder.jp/contests/abc484/tasks/abc484_f"
 platform = "atcoder"
 external_id = "abc484_f"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-15
+uuid = "1a11336f-64bc-438f-b593-8b50d0c5fa9a"
+
+[problems.f.difficulty]
+initial = 2250
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -78,7 +108,13 @@ name = "ABC484 G"
 url = "https://atcoder.jp/contests/abc484/tasks/abc484_g"
 platform = "atcoder"
 external_id = "abc484_g"
-tags = []
+tags = ["math", "math/bitwise", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "3cb44b65-b9d8-4af6-910b-8395a94be3c0"
+
+[problems.g.difficulty]
+initial = 2500
+source = "manual"
+initial_deviation = 450

@@ -6,11 +6,16 @@ name = "Sum of MEX"
 url = "https://codeforces.com/problemset/problem/2199/H"
 platform = "codeforces"
 external_id = "2199H"
-tags = []
+tags = ["dp", "math", "math/combinatorics", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-07
+uuid = "63126469-ff64-4b7c-b43a-7e49dcaf9823"
+
+[problems.2199H.difficulty]
+initial = 2600
+source = "manual"
 
 [problems.kotlin]
 source = "kotlin.kt"
@@ -18,8 +23,13 @@ name = "Sum of MEX"
 url = "https://codeforces.com/problemset/problem/2199/H"
 platform = "codeforces"
 external_id = "2199H"
-tags = []
+tags = ["dp", "math", "math/combinatorics", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-07
+uuid = "8cafd6a4-aa98-47d4-8e2f-e25afad2dc2d"
+
+[problems.kotlin.difficulty]
+initial = 2600
+source = "manual"

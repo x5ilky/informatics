@@ -4,8 +4,13 @@ version = 1
 source = "t.cpp"
 name = "The terrifying canary bird"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/dag", "graph", "graph/topological-sort", "math", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "6d2074bd-5f39-4b40-b99a-c3cc38e113ac"
+
+[problems.t.difficulty]
+initial = 1950
+source = "manual"

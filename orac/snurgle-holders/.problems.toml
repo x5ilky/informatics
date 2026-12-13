@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Snurgle holders"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/tree", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "f544c29c-80b4-4d04-ad84-1aa9ae7bcd97"
+
+[problems.s.difficulty]
+initial = 1800
+source = "manual"

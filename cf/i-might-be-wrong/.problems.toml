@@ -4,8 +4,13 @@ version = 1
 source = "i.cpp"
 name = "I might be wrong"
 platform = "codeforces"
-tags = []
+tags = ["implementation", "implementation/ad-hoc", "strings", "strings/pattern-matching"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-05
+uuid = "205f94b9-b56d-4343-a12f-95cf180105bc"
+
+[problems.i.difficulty]
+initial = 1200
+source = "manual"

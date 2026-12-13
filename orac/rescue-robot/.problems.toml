@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Rescue robot"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/grid", "graph", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-20
+uuid = "01bc1375-6342-4b57-9b48-f5a84401333b"
+
+[problems.r.difficulty]
+initial = 1550
+source = "manual"

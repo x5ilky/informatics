@@ -4,18 +4,28 @@ version = 1
 source = "t.cpp"
 name = "Tutor productivity"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "search", "search/binary-search", "tree", "tree/binary-lifting", "tree/euler-tour", "tree/lca"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-17
+uuid = "50ffb1e0-f469-4b27-a68a-71b711f4d076"
+
+[problems.t.difficulty]
+initial = 2150
+source = "manual"
 
 [problems.t2]
 source = "t2.cpp"
 name = "Tutor productivity"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-03
+uuid = "432bd464-84eb-42ea-875d-ccd0589df455"
+
+[problems.t2.difficulty]
+initial = 2150
+source = "manual"

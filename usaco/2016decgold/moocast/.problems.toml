@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Moocast"
 platform = "usaco"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/connected-components", "math", "math/geometry", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-04
+uuid = "4bff94cf-7437-4538-af18-cb1f348744cb"
+
+[problems.m.difficulty]
+initial = 1450
+source = "manual"

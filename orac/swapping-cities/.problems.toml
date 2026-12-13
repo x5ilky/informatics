@@ -4,8 +4,13 @@ version = 1
 source = "swap.cpp"
 name = "Swapping cities"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/connected-components", "sorting", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-31
+uuid = "9a597bc0-beff-4659-bdac-d1d18a2311df"
+
+[problems.swap.difficulty]
+initial = 1800
+source = "manual"

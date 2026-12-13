@@ -4,8 +4,13 @@ version = 1
 source = "n.cpp"
 name = "Night out"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-25
+uuid = "ec758358-8305-49b3-bf43-982f6e525181"
+
+[problems.n.difficulty]
+initial = 1750
+source = "manual"

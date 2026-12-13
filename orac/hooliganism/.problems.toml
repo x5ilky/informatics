@@ -4,8 +4,13 @@ version = 1
 source = "h.cpp"
 name = "Hooliganism"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "graph"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-21
+uuid = "db2e2c74-9f11-4ac3-8f81-1cbacee96f9a"
+
+[problems.h.difficulty]
+initial = 1300
+source = "manual"

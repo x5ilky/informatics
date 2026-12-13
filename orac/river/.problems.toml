@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "River"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-18
+uuid = "8cef34c5-e683-4712-b5b6-b26fe49cc812"
+
+[problems.r.difficulty]
+initial = 900
+source = "manual"

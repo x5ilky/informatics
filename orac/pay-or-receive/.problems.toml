@@ -4,7 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Pay or receive"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/connected-components", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "d8e6fa2e-e3c7-4a6f-b153-6911eecd505f"
+
+[problems.p.difficulty]
+initial = 1500
+source = "manual"
+initial_deviation = 450

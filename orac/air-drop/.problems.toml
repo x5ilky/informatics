@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Air drop"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/ad-hoc", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-08
+uuid = "68e772e0-7f21-46fa-8c49-12e8118511cb"
+
+[problems.a.difficulty]
+initial = 900
+source = "manual"

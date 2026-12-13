@@ -4,7 +4,13 @@ version = 1
 source = "x.cpp"
 name = "BOI 2021 Xanadu"
 platform = "boi"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "tree", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "3f4d93f4-7c4b-43b9-9d13-1910111aff35"
+
+[problems.x.difficulty]
+initial = 2450
+source = "manual"
+initial_deviation = 450

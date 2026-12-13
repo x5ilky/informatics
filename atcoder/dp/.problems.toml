@@ -6,11 +6,16 @@ name = "Frog 1"
 url = "https://atcoder.jp/contests/dp/tasks/dp_a"
 platform = "atcoder"
 external_id = "dp_a"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "187e17af-cd75-4327-b3fa-390b9f4524b1"
+
+[problems.frog.difficulty]
+initial = 900
+source = "manual"
 
 [problems.frog2]
 source = "frog2.cpp"
@@ -18,11 +23,16 @@ name = "Frog 2"
 url = "https://atcoder.jp/contests/dp/tasks/dp_b"
 platform = "atcoder"
 external_id = "dp_b"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "4b67a75e-bf78-40bd-a397-9095ba5fd84f"
+
+[problems.frog2.difficulty]
+initial = 1000
+source = "manual"
 
 [problems.knap]
 source = "knap.cpp"
@@ -30,8 +40,13 @@ name = "Knapsack 1"
 url = "https://atcoder.jp/contests/dp/tasks/dp_d"
 platform = "atcoder"
 external_id = "dp_d"
-tags = []
+tags = ["dp", "dp/knapsack"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "7419f8cf-4ef9-4f32-851a-0d4331aabb5d"
+
+[problems.knap.difficulty]
+initial = 1300
+source = "manual"

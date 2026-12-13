@@ -4,68 +4,103 @@ version = 1
 source = "a.cpp"
 name = "Codeforces 1125 A"
 platform = "codeforces"
-tags = []
+tags = ["implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-08
+uuid = "8b950b7c-e97d-4bd3-a5b2-166447737903"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
 name = "Codeforces 1125 B"
 platform = "codeforces"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-08
+uuid = "8f6b270b-7967-4ac9-a523-befd2975fc37"
+
+[problems.b.difficulty]
+initial = 950
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
 name = "Codeforces 1125 C"
 platform = "codeforces"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-08
+uuid = "19081f85-d78e-4fa6-b6a7-fec7fa8d1d1a"
+
+[problems.c.difficulty]
+initial = 1150
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
 name = "Codeforces 1125 D"
 platform = "codeforces"
-tags = []
+tags = ["search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-08
+uuid = "1a32ef93-b10a-4bd0-a5da-ebb9ddc42a9c"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
 name = "Codeforces 1125 E"
 platform = "codeforces"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-08
+uuid = "3f6f48b0-fabc-4d41-979b-7b4241652489"
+
+[problems.e.difficulty]
+initial = 1650
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
 name = "Codeforces 1125 F"
 platform = "codeforces"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-08
+uuid = "dfc7ac79-9ef0-471b-8282-395ddfba7aea"
+
+[problems.f.difficulty]
+initial = 1800
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
 name = "Codeforces 1125 G"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/dsu", "search", "search/binary-search", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-08
+uuid = "d260d643-c614-44d1-9870-67d1aa2fe162"
+
+[problems.g.difficulty]
+initial = 2200
+source = "manual"

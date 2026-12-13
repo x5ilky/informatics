@@ -4,8 +4,13 @@ version = 1
 source = "y.cpp"
 name = "You are given a tree"
 platform = "codeforces"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-26
+uuid = "c5730b14-797d-4d37-bf7e-a88d546f13d6"
+
+[problems.y.difficulty]
+initial = 2200
+source = "manual"

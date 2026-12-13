@@ -4,7 +4,13 @@ version = 1
 source = "w.cpp"
 name = "Winter"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "14ade6d7-5c0a-456c-939c-7f3061160e7d"
+
+[problems.w.difficulty]
+initial = 1800
+source = "manual"
+initial_deviation = 450

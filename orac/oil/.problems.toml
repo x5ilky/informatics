@@ -4,8 +4,13 @@ version = 1
 source = "o.cpp"
 name = "Oil"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bfs", "graph/bfs/multi-source", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "00fb052c-917a-443a-becb-9243c0d99add"
+
+[problems.o.difficulty]
+initial = 1450
+source = "manual"

@@ -6,11 +6,16 @@ name = "ABC465 A"
 url = "https://atcoder.jp/contests/abc465/tasks/abc465_a"
 platform = "atcoder"
 external_id = "abc465_a"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-04
+uuid = "cc714b53-7523-4bd0-aa7f-97f4d6dbc76d"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC465 B"
 url = "https://atcoder.jp/contests/abc465/tasks/abc465_b"
 platform = "atcoder"
 external_id = "abc465_b"
-tags = []
+tags = ["intervals", "math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-04
+uuid = "61bf2227-fe99-42c4-83c6-a859754d5f51"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC465 C"
 url = "https://atcoder.jp/contests/abc465/tasks/abc465_c"
 platform = "atcoder"
 external_id = "abc465_c"
-tags = []
+tags = ["arrays", "arrays/permutations", "implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-04
+uuid = "7161517e-13e9-4fb5-be46-33c8db0bb38c"
+
+[problems.c.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC465 D"
 url = "https://atcoder.jp/contests/abc465/tasks/abc465_d"
 platform = "atcoder"
 external_id = "abc465_d"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "math", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-04
+uuid = "d41435a3-653f-4b53-96d1-00997073f3d8"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC465 E"
 url = "https://atcoder.jp/contests/abc465/tasks/abc465_e"
 platform = "atcoder"
 external_id = "abc465_e"
-tags = []
+tags = ["dp", "dp/bitmask", "math", "math/bitwise", "math/combinatorics", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-04
+uuid = "8e50c022-b780-44c4-91d8-7a81e849e707"
+
+[problems.e.difficulty]
+initial = 2050
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,8 +91,13 @@ name = "ABC465 F"
 url = "https://atcoder.jp/contests/abc465/tasks/abc465_f"
 platform = "atcoder"
 external_id = "abc465_f"
-tags = []
+tags = ["math", "math/bitwise", "math/combinatorics", "math/combinatorics/inclusion-exclusion"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-04
+uuid = "8aadbb1d-809c-424c-a937-e5ff37d2e89f"
+
+[problems.f.difficulty]
+initial = 2250
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "crumbs.cpp"
 name = "Breadcrumbs"
 platform = "fario"
-tags = []
+tags = ["data-structures", "data-structures/fenwick-tree", "graph", "graph/dfs", "interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-06
+uuid = "47ba1a34-10cd-4aa7-99cd-3d805fef77e0"
+
+[problems.crumbs.difficulty]
+initial = 2550
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Psychological jujitsu"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/bitmask", "math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-10
+uuid = "fb56bfad-3531-4a22-84c2-d01ef1cee5c6"
+
+[problems.p.difficulty]
+initial = 1700
+source = "manual"

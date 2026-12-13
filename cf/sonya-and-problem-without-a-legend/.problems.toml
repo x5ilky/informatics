@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Sonya and problem without a legend"
 platform = "codeforces"
-tags = []
+tags = ["data-structures", "data-structures/heap", "greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-31
+uuid = "55186f01-972a-4d10-b0b1-0138c7b5a75e"
+
+[problems.s.difficulty]
+initial = 2000
+source = "manual"

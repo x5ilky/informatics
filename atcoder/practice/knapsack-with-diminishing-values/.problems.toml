@@ -4,8 +4,13 @@ version = 1
 source = "k.cpp"
 name = "Knapsack with diminishing values"
 platform = "atcoder"
-tags = []
+tags = ["dp", "dp/knapsack"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-19
+uuid = "8d77c76e-2251-468f-98e0-32084b87b642"
+
+[problems.k.difficulty]
+initial = 2200
+source = "manual"

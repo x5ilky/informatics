@@ -4,28 +4,43 @@ version = 1
 source = "p.cpp"
 name = "Perfection"
 platform = "fario"
-tags = []
+tags = ["counting", "counting/frequencies", "implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-06
+uuid = "38523944-ff81-4b55-9378-e5a4f0e37647"
+
+[problems.p.difficulty]
+initial = 1800
+source = "manual"
 
 [problems.p2]
 source = "p2.cpp"
 name = "Perfection"
 platform = "fario"
-tags = []
+tags = ["counting", "counting/frequencies", "implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-06
+uuid = "59aa0c57-317a-4c3a-8ce9-1fe4d97d9498"
+
+[problems.p2.difficulty]
+initial = 1800
+source = "manual"
 
 [problems.p3]
 source = "p3.cpp"
 name = "Perfection"
 platform = "fario"
-tags = []
+tags = ["counting", "counting/frequencies", "implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-06
+uuid = "83040002-eecd-4f60-8cd5-121e59eb3a2b"
+
+[problems.p3.difficulty]
+initial = 1800
+source = "manual"

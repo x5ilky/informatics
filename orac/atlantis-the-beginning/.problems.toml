@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Atlantis the beginning"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/dag", "graph", "graph/topological-sort"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-10
+uuid = "3aee5dd8-2eef-48ac-99ac-765311956b84"
+
+[problems.a.difficulty]
+initial = 1900
+source = "manual"

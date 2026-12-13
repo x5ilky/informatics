@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Escape from civilisation"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bfs", "graph/bfs/multi-source", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "e16b2a2c-8b24-4174-a860-ac7ea311cc47"
+
+[problems.c.difficulty]
+initial = 1450
+source = "manual"

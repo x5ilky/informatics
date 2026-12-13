@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Mountains"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "dp", "dp/interval", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-08
+uuid = "69c916f6-c913-420b-a06c-4a81bcc4eadf"
+
+[problems.m.difficulty]
+initial = 1700
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Algo fu"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "data-structures/ordered-set", "greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-26
+uuid = "8aeb3d46-8183-4b52-a91f-6f612aa59f0b"
+
+[problems.a.difficulty]
+initial = 1450
+source = "manual"

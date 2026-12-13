@@ -4,8 +4,13 @@ version = 1
 source = "gondola.cpp"
 name = "IOI 2014 Gondola"
 platform = "ioi"
-tags = []
+tags = ["data-structures", "data-structures/heap", "math", "math/combinatorics", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-19
+uuid = "13c4fec6-44a2-48b5-8d82-ab492ab9280b"
+
+[problems.gondola.difficulty]
+initial = 2000
+source = "manual"

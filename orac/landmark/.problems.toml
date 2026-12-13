@@ -4,8 +4,13 @@ version = 1
 source = "l.cpp"
 name = "Landmark"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-09
+uuid = "5f59b12e-467d-486a-8953-e190f9332058"
+
+[problems.l.difficulty]
+initial = 1000
+source = "manual"

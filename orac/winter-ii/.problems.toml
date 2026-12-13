@@ -4,8 +4,13 @@ version = 1
 source = "w.cpp"
 name = "Winter ii"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-14
+uuid = "d8cf0f5f-1009-4898-83ae-d5fa85c346d9"
+
+[problems.w.difficulty]
+initial = 1650
+source = "manual"

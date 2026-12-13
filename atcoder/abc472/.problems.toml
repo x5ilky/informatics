@@ -6,11 +6,16 @@ name = "ABC472 A"
 url = "https://atcoder.jp/contests/abc472/tasks/abc472_a"
 platform = "atcoder"
 external_id = "abc472_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-22
+uuid = "90033854-ed9e-43f3-8f40-feedc66ae0b1"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC472 B"
 url = "https://atcoder.jp/contests/abc472/tasks/abc472_b"
 platform = "atcoder"
 external_id = "abc472_b"
-tags = []
+tags = ["arrays", "arrays/prefix-sums"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-22
+uuid = "53b1d360-b6be-4b20-97af-0e8097c83ff7"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC472 C"
 url = "https://atcoder.jp/contests/abc472/tasks/abc472_c"
 platform = "atcoder"
 external_id = "abc472_c"
-tags = []
+tags = ["arrays", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-22
+uuid = "edd6880e-e6c2-4e9a-adab-8567f819cb56"
+
+[problems.c.difficulty]
+initial = 1000
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC472 D"
 url = "https://atcoder.jp/contests/abc472/tasks/abc472_d"
 platform = "atcoder"
 external_id = "abc472_d"
-tags = []
+tags = ["graph", "graph/bfs", "graph/bfs/multi-source", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-22
+uuid = "7c6c51b9-a4c7-4b80-adfa-c30ec2949d46"
+
+[problems.d.difficulty]
+initial = 1550
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC472 E"
 url = "https://atcoder.jp/contests/abc472/tasks/abc472_e"
 platform = "atcoder"
 external_id = "abc472_e"
-tags = []
+tags = ["graph", "graph/cycle-detection", "graph/dfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-22
+uuid = "e2d96078-6e2f-4238-af02-5928c1df144f"
+
+[problems.e.difficulty]
+initial = 1650
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,11 +91,16 @@ name = "ABC472 F"
 url = "https://atcoder.jp/contests/abc472/tasks/abc472_f"
 platform = "atcoder"
 external_id = "abc472_f"
-tags = []
+tags = ["math", "math/geometry"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-22
+uuid = "7d476feb-f804-44b7-abcc-332fdb5cff46"
+
+[problems.f.difficulty]
+initial = 2250
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -78,7 +108,13 @@ name = "ABC472 G"
 url = "https://atcoder.jp/contests/abc472/tasks/abc472_g"
 platform = "atcoder"
 external_id = "abc472_g"
-tags = []
+tags = ["graph", "graph/grid", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "ce4e4c06-7fb9-4e1d-a293-98de13b7dbf7"
+
+[problems.g.difficulty]
+initial = 2500
+source = "manual"
+initial_deviation = 450

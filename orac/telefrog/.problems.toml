@@ -4,7 +4,13 @@ version = 1
 source = "t.cpp"
 name = "Telefrog"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/dfs", "tree", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "46ecb2bc-fe75-4231-a78f-8327abd83a01"
+
+[problems.t.difficulty]
+initial = 1950
+source = "manual"
+initial_deviation = 450

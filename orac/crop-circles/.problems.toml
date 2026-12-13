@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Crop circles"
 platform = "orac"
-tags = []
+tags = ["math", "math/geometry", "search", "search/brute-force", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "eeee9bc3-6d2b-4712-b203-4101f0aa899d"
+
+[problems.c.difficulty]
+initial = 1350
+source = "manual"

@@ -4,7 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Pairing cards 2"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "5589c043-3ef2-45da-8b3d-c8cde770d592"
+
+[problems.p.difficulty]
+initial = 1700
+source = "manual"
+initial_deviation = 450

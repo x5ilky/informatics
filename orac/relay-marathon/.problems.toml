@@ -4,7 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Relay marathon"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "65ebaa3c-2577-4ae7-b889-55921cb13a99"
+
+[problems.r.difficulty]
+initial = 1600
+source = "manual"
+initial_deviation = 450

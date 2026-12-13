@@ -4,8 +4,13 @@ version = 1
 source = "d.cpp"
 name = "Deconstruction tree"
 platform = "codeforces"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "math", "math/modular-arithmetic", "sorting", "tree", "tree/euler-tour"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-26
+uuid = "38ba0bc5-1f63-4c10-a2f2-e9f255691d6f"
+
+[problems.d.difficulty]
+initial = 2500
+source = "manual"

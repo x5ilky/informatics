@@ -4,8 +4,13 @@ version = 1
 source = "n.cpp"
 name = "No ball"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/fenwick-tree", "data-structures/sqrt-decomposition", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-14
+uuid = "d8989ec9-dced-4e2b-82c2-646f12385f41"
+
+[problems.n.difficulty]
+initial = 2300
+source = "manual"

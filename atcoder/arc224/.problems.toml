@@ -6,11 +6,16 @@ name = "ARC224 A"
 url = "https://atcoder.jp/contests/arc224/tasks/arc224_a"
 platform = "atcoder"
 external_id = "arc224_a"
-tags = []
+tags = ["search", "search/brute-force", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "643c9ea3-654a-455b-a8cb-2eb31d0329ff"
+
+[problems.a.difficulty]
+initial = 1100
+source = "manual"
 
 [problems.b]
 source = "b.py"
@@ -18,11 +23,16 @@ name = "ARC224 B"
 url = "https://atcoder.jp/contests/arc224/tasks/arc224_b"
 platform = "atcoder"
 external_id = "arc224_b"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "e1f7814c-ea6b-4ab7-bbf7-d36c6b20650a"
+
+[problems.b.difficulty]
+initial = 1400
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ARC224 C"
 url = "https://atcoder.jp/contests/arc224/tasks/arc224_c"
 platform = "atcoder"
 external_id = "arc224_c"
-tags = []
+tags = ["graph", "graph/dfs", "math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "015d2195-9993-4823-bc83-43ccc804c2bd"
+
+[problems.c.difficulty]
+initial = 1750
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ARC224 D"
 url = "https://atcoder.jp/contests/arc224/tasks/arc224_d"
 platform = "atcoder"
 external_id = "arc224_d"
-tags = []
+tags = ["math", "math/combinatorics", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "d9151064-3abd-4241-95e0-8bd93972c491"
+
+[problems.d.difficulty]
+initial = 2200
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,8 +74,13 @@ name = "ARC224 E"
 url = "https://atcoder.jp/contests/arc224/tasks/arc224_e"
 platform = "atcoder"
 external_id = "arc224_e"
-tags = []
+tags = ["data-structures", "data-structures/stack", "strings", "strings/pattern-matching", "strings/stack"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-14
+uuid = "bb4515f2-69f9-4591-907f-b24d61fd565e"
+
+[problems.e.difficulty]
+initial = 2450
+source = "manual"

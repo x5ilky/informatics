@@ -4,8 +4,13 @@ version = 1
 source = "t.cpp"
 name = "Treasure hunt"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/grid", "implementation", "implementation/simulation", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-16
+uuid = "522f2567-9985-45d1-a3d1-ebbabb6e0d22"
+
+[problems.t.difficulty]
+initial = 1050
+source = "manual"

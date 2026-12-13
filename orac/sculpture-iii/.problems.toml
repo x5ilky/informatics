@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Sculpture iii"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "dp", "dp/weighted-interval-scheduling", "intervals", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "32ac867e-35f1-4280-9d4b-e3e4e1c2167c"
+
+[problems.s.difficulty]
+initial = 1700
+source = "manual"

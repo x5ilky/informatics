@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Ants"
 platform = "orac"
-tags = []
+tags = ["arrays", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-09
+uuid = "bb2738f7-e026-47c2-a9ef-80d0165f819b"
+
+[problems.a.difficulty]
+initial = 900
+source = "manual"

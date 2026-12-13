@@ -4,8 +4,13 @@ version = 1
 source = "rail.cpp"
 name = "IOI 2014 Rail"
 platform = "ioi"
-tags = []
+tags = ["interactive", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-15
+uuid = "36c74b7c-cc92-43ab-8b78-75ac46ee5c2b"
+
+[problems.rail.difficulty]
+initial = 2500
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Pair programming"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bipartite", "graph/cycle-detection", "graph/dfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-18
+uuid = "dece4a5c-46ca-40f4-981d-377427ce0e15"
+
+[problems.p.difficulty]
+initial = 1550
+source = "manual"

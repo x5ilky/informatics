@@ -4,8 +4,13 @@ version = 1
 source = "Composing_Pyramids.cpp"
 name = "Composing pyramids"
 platform = "orac"
-tags = []
+tags = ["arrays", "data-structures", "data-structures/monotonic-stack", "implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "4e96b22c-388a-4c2d-a523-be93b53b64f5"
+
+[problems.Composing_Pyramids.difficulty]
+initial = 1600
+source = "manual"

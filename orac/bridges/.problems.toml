@@ -4,7 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Bridges"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/sqrt-decomposition", "graph", "graph/bridges", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "c85d97eb-6c23-4d98-a343-06d970c0d0b0"
+
+[problems.b.difficulty]
+initial = 2250
+source = "manual"
+initial_deviation = 450

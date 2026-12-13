@@ -4,18 +4,28 @@ version = 1
 source = "cf.cpp"
 name = "Road closures"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "dp", "dp/tree", "graph", "graph/dfs", "sorting", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-03
+uuid = "29e48c76-495b-4899-b4cc-8574b97fa432"
+
+[problems.cf.difficulty]
+initial = 2650
+source = "manual"
 
 [problems.roads]
 source = "roads.cpp"
 name = "Road closures"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "dp", "dp/tree", "graph", "graph/dfs", "sorting", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-03
+uuid = "c32672dd-5ae6-4d8e-a299-9cc1f4cc7ce5"
+
+[problems.roads.difficulty]
+initial = 2650
+source = "manual"

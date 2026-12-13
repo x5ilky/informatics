@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Paint"
 platform = "orac"
-tags = []
+tags = ["counting", "counting/frequencies", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-08
+uuid = "843bde6a-5b58-4de2-82ae-e867fd8f96e9"
+
+[problems.p.difficulty]
+initial = 1000
+source = "manual"

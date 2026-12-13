@@ -3,17 +3,27 @@ version = 1
 [problems.brute]
 source = "brute.cpp"
 name = "Jumps"
-tags = []
+tags = ["data-structures", "data-structures/monotonic-stack", "graph", "graph/bfs", "graph/shortest-path"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-26
+uuid = "0a22d790-88ce-4495-b885-cb9ba75f051a"
+
+[problems.brute.difficulty]
+initial = 2600
+source = "manual"
 
 [problems.jumps]
 source = "jumps.cpp"
 name = "Jumps"
-tags = []
+tags = ["arrays", "data-structures", "data-structures/monotonic-stack", "data-structures/segment-tree", "tree", "tree/binary-lifting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-27
+uuid = "1a1e42b8-3ac4-4951-b8d8-e1e51bce61f6"
+
+[problems.jumps.difficulty]
+initial = 2600
+source = "manual"

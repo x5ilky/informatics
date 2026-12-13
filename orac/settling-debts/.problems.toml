@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Settling debts"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-16
+uuid = "04ca8b98-fe79-450e-beca-e07e1f7f7fb0"
+
+[problems.s.difficulty]
+initial = 1000
+source = "manual"

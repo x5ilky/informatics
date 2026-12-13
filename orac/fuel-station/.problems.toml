@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Fuel station"
 platform = "orac"
-tags = []
+tags = ["greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-26
+uuid = "6741dd10-acd3-4b43-8eb1-0ef30fde3532"
+
+[problems.f.difficulty]
+initial = 1100
+source = "manual"

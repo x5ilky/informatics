@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Super maria universe platform kingdom"
 platform = "orac"
-tags = []
+tags = ["counting", "counting/frequencies", "dp", "dp/dag", "graph", "graph/topological-sort", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-09
+uuid = "74ff32da-1272-40fe-acc6-cb851179097f"
+
+[problems.s.difficulty]
+initial = 1800
+source = "manual"

@@ -4,7 +4,13 @@ version = 1
 source = "overcycle.cpp"
 name = "Overcycle"
 platform = "orac"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "a0710e7a-e1c3-44ea-8ff8-6c77dfc83e35"
+
+[problems.overcycle.difficulty]
+initial = 1650
+source = "manual"
+initial_deviation = 450

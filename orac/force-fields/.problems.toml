@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Force fields"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/coordinate-compression", "data-structures", "data-structures/fenwick-tree", "data-structures/segment-tree", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-22
+uuid = "47da1970-6caa-4b8e-bfab-c0f1688a1f44"
+
+[problems.f.difficulty]
+initial = 1850
+source = "manual"

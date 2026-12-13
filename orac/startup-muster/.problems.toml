@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Startup muster"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/coordinate-compression", "dp", "intervals", "intervals/sweep-line", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-24
+uuid = "9a5f0204-b73e-4795-8fe3-2111b7f31018"
+
+[problems.s.difficulty]
+initial = 1800
+source = "manual"

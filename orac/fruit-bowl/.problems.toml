@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Fruit bowl"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-01
+uuid = "f147cce6-72e7-4a05-aadc-be457badf3d5"
+
+[problems.f.difficulty]
+initial = 1200
+source = "manual"

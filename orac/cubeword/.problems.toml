@@ -4,7 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cubeword"
 platform = "orac"
-tags = []
+tags = ["math", "math/combinatorics", "math/modular-arithmetic", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "37b6aedd-4280-430e-b0d8-892c955d747b"
+
+[problems.c.difficulty]
+initial = 1650
+source = "manual"
+initial_deviation = 450

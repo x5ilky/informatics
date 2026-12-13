@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Range sort query"
 platform = "atcoder"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-21
+uuid = "79262890-216b-49d0-82ad-fffd374fd2ff"
+
+[problems.r.difficulty]
+initial = 2250
+source = "manual"

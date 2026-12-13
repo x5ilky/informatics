@@ -4,8 +4,13 @@ version = 1
 source = "e.cpp"
 name = "Email organisation"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-18
+uuid = "89f8a273-1d27-4bfa-a98d-9acef0690aa8"
+
+[problems.e.difficulty]
+initial = 1150
+source = "manual"

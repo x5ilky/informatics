@@ -4,8 +4,13 @@ version = 1
 source = "d.cpp"
 name = "Darkcycle"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "data-structures/segment-tree", "dp", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "7eab762c-500e-427a-8293-6807664705d7"
+
+[problems.d.difficulty]
+initial = 2550
+source = "manual"

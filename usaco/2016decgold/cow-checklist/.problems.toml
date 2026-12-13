@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cow checklist"
 platform = "usaco"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-04
+uuid = "0f41651b-7e62-40d9-9cd5-838b4429bacf"
+
+[problems.c.difficulty]
+initial = 1550
+source = "manual"

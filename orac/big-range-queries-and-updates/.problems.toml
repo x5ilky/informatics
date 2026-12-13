@@ -4,18 +4,28 @@ version = 1
 source = "b.cpp"
 name = "Big range queries and updates"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-23
+uuid = "681189b1-bd1f-4f0e-b076-6b6c630fc650"
+
+[problems.b.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.l]
 source = "l.cpp"
 name = "Big range queries and updates"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-23
+uuid = "1256d7fc-5712-4b70-be06-674c945e1be4"
+
+[problems.l.difficulty]
+initial = 1700
+source = "manual"

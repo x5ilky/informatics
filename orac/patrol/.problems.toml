@@ -4,7 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Patrol"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "intervals", "tree", "tree/diameter", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "883a7109-025b-41ec-979b-b85a2e03747c"
+
+[problems.p.difficulty]
+initial = 2150
+source = "manual"
+initial_deviation = 450

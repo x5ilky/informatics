@@ -4,8 +4,13 @@ version = 1
 source = "maze.cpp"
 name = "Hedge maze iii"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/dfs", "graph/grid", "interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-19
+uuid = "31df03ca-a993-45e7-9cf6-a12e041d3166"
+
+[problems.maze.difficulty]
+initial = 1900
+source = "manual"

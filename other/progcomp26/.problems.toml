@@ -3,62 +3,97 @@ version = 1
 [problems.a]
 source = "a.cpp"
 name = "Progcomp26 A"
-tags = []
+tags = ["graph", "graph/grid", "implementation", "implementation/simulation", "math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-12
+uuid = "50c2c18e-cd04-410f-a566-b8c4c2ed0a4b"
+
+[problems.a.difficulty]
+initial = 1350
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
 name = "Progcomp26 B"
-tags = []
+tags = ["graph", "graph/grid", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-12
+uuid = "c97928e7-0e26-4d00-9c01-de595d9f7505"
+
+[problems.b.difficulty]
+initial = 1300
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
 name = "Progcomp26 C"
-tags = []
+tags = ["graph", "graph/grid", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-12
+uuid = "eb85e264-19b6-469a-a69d-8f877b1ee505"
+
+[problems.c.difficulty]
+initial = 1250
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
 name = "Progcomp26 D"
-tags = []
+tags = ["graph", "graph/grid", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-12
+uuid = "ffbd08cf-0655-4336-bb95-5387801a0ea7"
+
+[problems.d.difficulty]
+initial = 1250
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
 name = "Progcomp26 E"
-tags = []
+tags = ["search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-12
+uuid = "5ff78120-ce4d-45c9-9016-8619ba95e3d2"
+
+[problems.e.difficulty]
+initial = 1450
+source = "manual"
 
 [problems.j1]
 source = "j1.cpp"
 name = "Progcomp26 J1"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-12
+uuid = "ce8dc24b-793b-4313-8e8b-27734285fafd"
+
+[problems.j1.difficulty]
+initial = 800
+source = "manual"
 
 [problems.j2]
 source = "j2.cpp"
 name = "Progcomp26 J2"
-tags = []
+tags = ["implementation", "implementation/simulation", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-12
+uuid = "3bc790eb-c65b-40b8-87de-d5f0d238683c"
+
+[problems.j2.difficulty]
+initial = 900
+source = "manual"

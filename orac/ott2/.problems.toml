@@ -4,8 +4,13 @@ version = 1
 source = "o.cpp"
 name = "Ott2"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "data-structures/monotonic-queue", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "6c491ac5-3709-447d-8f06-ff4a1283a708"
+
+[problems.o.difficulty]
+initial = 1650
+source = "manual"

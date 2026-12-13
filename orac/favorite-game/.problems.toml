@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Favorite game"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/sliding-window", "arrays/two-pointers", "search", "search/binary-search", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-10
+uuid = "7f4bf805-dd7d-4502-98d7-e0e100b22b9b"
+
+[problems.f.difficulty]
+initial = 1300
+source = "manual"

@@ -6,11 +6,16 @@ name = "ARC225 A"
 url = "https://atcoder.jp/contests/arc225/tasks/arc225_a"
 platform = "atcoder"
 external_id = "arc225_a"
-tags = []
+tags = ["implementation", "implementation/construction", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "e31ac05f-b945-4218-bc7b-e61f26767b79"
+
+[problems.a.difficulty]
+initial = 1350
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ARC225 B"
 url = "https://atcoder.jp/contests/arc225/tasks/arc225_b"
 platform = "atcoder"
 external_id = "arc225_b"
-tags = []
+tags = ["math", "math/game-theory", "math/number-theory", "math/number-theory/factorization"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "eabd9ecb-f4b5-4ed1-8325-866adac0e888"
+
+[problems.b.difficulty]
+initial = 1650
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ARC225 C"
 url = "https://atcoder.jp/contests/arc225/tasks/arc225_c"
 platform = "atcoder"
 external_id = "arc225_c"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "data-structures/heap", "graph", "graph/minimum-spanning-tree", "math", "math/combinatorics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "ebe8e806-574e-45a7-8194-847012dc5921"
+
+[problems.c.difficulty]
+initial = 2250
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,8 +57,13 @@ name = "ARC225 D"
 url = "https://atcoder.jp/contests/arc225/tasks/arc225_d"
 platform = "atcoder"
 external_id = "arc225_d"
-tags = []
+tags = ["arrays", "arrays/permutations", "implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "eeb187e9-0755-404b-b853-2237bdb7cdd5"
+
+[problems.d.difficulty]
+initial = 2400
+source = "manual"

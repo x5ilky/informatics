@@ -4,58 +4,88 @@ version = 1
 source = "a.cpp"
 name = "AIO2025 A"
 platform = "aio"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "895b2005-c2ec-4e0b-9ccd-d2267543ca69"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
 name = "AIO2025 B"
 platform = "aio"
-tags = []
+tags = ["intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "0dbd57ec-6c3c-4119-825a-6082cc16121c"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
 name = "AIO2025 C"
 platform = "aio"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "565dc82a-c455-497b-8065-01a69ba4d366"
+
+[problems.c.difficulty]
+initial = 1200
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
 name = "AIO2025 D"
 platform = "aio"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "a9197ed1-479e-42d1-a8de-89e151ed915a"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.e1]
 source = "e1.cpp"
 name = "AIO2025 E1"
 platform = "aio"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "26ac96d9-f379-4a01-8db0-113ef17b2b55"
+
+[problems.e1.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.f1]
 source = "f1.cpp"
 name = "AIO2025 F1"
 platform = "aio"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "cdde33f1-c8f5-49c4-83ee-f4354fa6f889"
+
+[problems.f1.difficulty]
+initial = 1800
+source = "manual"

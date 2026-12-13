@@ -4,8 +4,13 @@ version = 1
 source = "t.cpp"
 name = "Tree pruning"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/dfs", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-17
+uuid = "da7ce0b4-c87e-4415-afbb-4dbfa65d7392"
+
+[problems.t.difficulty]
+initial = 1600
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "maze.cpp"
 name = "Maze"
 platform = "fario"
-tags = []
+tags = ["graph", "graph/dfs", "interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-06
+uuid = "34b3d07f-074b-45fc-a3d0-640290acd200"
+
+[problems.maze.difficulty]
+initial = 1900
+source = "manual"

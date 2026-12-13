@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Royal guards"
 platform = "orac"
-tags = []
+tags = ["dp", "graph", "graph/bipartite", "graph/bipartite/matching", "graph/flow", "graph/flow/max-flow"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "05dae67e-c434-4e4a-b875-b663a9d1438e"
+
+[problems.r.difficulty]
+initial = 2400
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "A___Vacation_Validation.cpp"
 name = "A - Vacation Validation"
 platform = "atcoder"
-tags = []
+tags = ["counting", "counting/frequencies", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "665f77ca-935c-4d81-baaa-de178a97cbfa"
+
+[problems.A___Vacation_Validation.difficulty]
+initial = 850
+source = "manual"

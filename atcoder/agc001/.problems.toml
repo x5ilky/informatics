@@ -6,8 +6,13 @@ name = "AGC001 C"
 url = "https://atcoder.jp/contests/agc001/tasks/agc001_c"
 platform = "atcoder"
 external_id = "agc001_c"
-tags = []
+tags = ["dp", "dp/tree", "graph", "graph/dfs", "tree", "tree/diameter"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-22
+uuid = "8752dcad-b405-4bba-ac3a-31c549d8041a"
+
+[problems.c.difficulty]
+initial = 1750
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "Generating synergy"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "graph", "graph/dfs", "tree", "tree/euler-tour"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-25
+uuid = "592e57ed-3c28-48b1-bba7-f9b31882c8d3"
+
+[problems.g.difficulty]
+initial = 1950
+source = "manual"

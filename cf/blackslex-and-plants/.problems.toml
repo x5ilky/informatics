@@ -4,8 +4,13 @@ version = 1
 source = "h.cpp"
 name = "Blackslex and plants"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/fenwick-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-28
+uuid = "25db6df4-6036-4ff7-928f-53ebd5e9ca5f"
+
+[problems.h.difficulty]
+initial = 2250
+source = "manual"

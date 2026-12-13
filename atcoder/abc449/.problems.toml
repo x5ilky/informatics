@@ -6,7 +6,13 @@ name = "ABC449 E"
 url = "https://atcoder.jp/contests/abc449/tasks/abc449_e"
 platform = "atcoder"
 external_id = "abc449_e"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "749d9820-3b62-454b-aa62-c1b8d9ae425c"
+
+[problems.e.difficulty]
+initial = 1800
+source = "manual"
+initial_deviation = 450

@@ -6,11 +6,16 @@ name = "ABC480 A"
 url = "https://atcoder.jp/contests/abc480/tasks/abc480_a"
 platform = "atcoder"
 external_id = "abc480_a"
-tags = []
+tags = ["graph", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "fc638e14-3f14-4875-b23b-f26e0caf4886"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC480 B"
 url = "https://atcoder.jp/contests/abc480/tasks/abc480_b"
 platform = "atcoder"
 external_id = "abc480_b"
-tags = []
+tags = ["counting", "counting/frequencies", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "eda12b0a-366c-4b89-8ada-b301d7579983"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC480 C"
 url = "https://atcoder.jp/contests/abc480/tasks/abc480_c"
 platform = "atcoder"
 external_id = "abc480_c"
-tags = []
+tags = ["intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "634e56da-0ec2-47ec-bb2a-24329e15354b"
+
+[problems.c.difficulty]
+initial = 1050
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC480 D"
 url = "https://atcoder.jp/contests/abc480/tasks/abc480_d"
 platform = "atcoder"
 external_id = "abc480_d"
-tags = []
+tags = ["arrays", "arrays/prefix-sums"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "e1d68b65-a081-4569-94e0-6366ef1f6cab"
+
+[problems.d.difficulty]
+initial = 1400
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC480 E"
 url = "https://atcoder.jp/contests/abc480/tasks/abc480_e"
 platform = "atcoder"
 external_id = "abc480_e"
-tags = []
+tags = ["search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "cc9d17fe-0e66-4672-bf0b-8e8ec9be96bd"
+
+[problems.e.difficulty]
+initial = 1850
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -66,8 +91,13 @@ name = "ABC480 G"
 url = "https://atcoder.jp/contests/abc480/tasks/abc480_g"
 platform = "atcoder"
 external_id = "abc480_g"
-tags = []
+tags = ["data-structures", "data-structures/monotonic-stack", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation", "dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "126ea9db-6ba6-43e2-a711-68c140df0f00"
+
+[problems.g.difficulty]
+initial = 2650
+source = "manual"

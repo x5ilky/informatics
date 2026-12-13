@@ -4,7 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Bus routes"
 platform = "codeforces"
-tags = []
+tags = ["graph", "graph/dfs", "sorting", "tree", "tree/euler-tour", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "3bb1f6a5-2134-4961-8695-2a8a62592182"
+
+[problems.b.difficulty]
+initial = 1950
+source = "manual"
+initial_deviation = 450

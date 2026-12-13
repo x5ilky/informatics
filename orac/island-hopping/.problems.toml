@@ -4,8 +4,13 @@ version = 1
 source = "island.cpp"
 name = "Island hopping"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/dfs", "interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "db592ba8-c3f9-4755-86e4-bf608b071412"
+
+[problems.island.difficulty]
+initial = 1600
+source = "manual"

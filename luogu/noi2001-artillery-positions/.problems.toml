@@ -4,7 +4,13 @@ version = 1
 source = "n.cpp"
 name = "Noi2001 artillery positions"
 platform = "luogu"
-tags = []
+tags = ["dp", "dp/bitmask", "graph", "graph/grid", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "c652dc1c-e7fb-4424-b7fa-b5542509d872"
+
+[problems.n.difficulty]
+initial = 1800
+source = "manual"
+initial_deviation = 450

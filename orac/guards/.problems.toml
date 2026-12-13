@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "Guards"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/simulation", "math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-20
+uuid = "45baa86f-e25e-4692-a316-63933605356e"
+
+[problems.g.difficulty]
+initial = 1350
+source = "manual"

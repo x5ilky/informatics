@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Belts"
 platform = "orac"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-20
+uuid = "f97ba88a-a28e-4a25-a175-cc1a4e70ac4b"
+
+[problems.b.difficulty]
+initial = 1400
+source = "manual"

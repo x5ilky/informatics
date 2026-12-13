@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Beach umbrellas"
 platform = "orac"
-tags = []
+tags = ["greedy", "math", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-28
+uuid = "0f5c104c-a931-45eb-98f2-61a8a834555e"
+
+[problems.b.difficulty]
+initial = 1350
+source = "manual"

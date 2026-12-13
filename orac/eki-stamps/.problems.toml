@@ -4,8 +4,13 @@ version = 1
 source = "e.cpp"
 name = "Eki stamps"
 platform = "orac"
-tags = []
+tags = ["greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "168f8e2f-7d72-4a4b-b426-857ea969ba2e"
+
+[problems.e.difficulty]
+initial = 1100
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Royal trees"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "math", "math/combinatorics", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-20
+uuid = "d2cbe306-a361-42e0-8a1a-d729f43f827d"
+
+[problems.r.difficulty]
+initial = 2100
+source = "manual"

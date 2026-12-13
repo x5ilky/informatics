@@ -6,11 +6,16 @@ name = "ABC454 A"
 url = "https://atcoder.jp/contests/abc454/tasks/abc454_a"
 platform = "atcoder"
 external_id = "abc454_a"
-tags = []
+tags = ["math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "bed2c6af-0819-4c2a-a488-b8d6131260cb"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC454 B"
 url = "https://atcoder.jp/contests/abc454/tasks/abc454_b"
 platform = "atcoder"
 external_id = "abc454_b"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "16b2087d-fc94-4155-840f-ce57c559e640"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC454 C"
 url = "https://atcoder.jp/contests/abc454/tasks/abc454_c"
 platform = "atcoder"
 external_id = "abc454_c"
-tags = []
+tags = ["graph", "graph/connected-components", "graph/dfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "f988553d-4e7b-44b5-9717-17cb097f0874"
+
+[problems.c.difficulty]
+initial = 1100
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC454 D"
 url = "https://atcoder.jp/contests/abc454/tasks/abc454_d"
 platform = "atcoder"
 external_id = "abc454_d"
-tags = []
+tags = ["data-structures", "data-structures/stack", "implementation", "implementation/construction", "strings", "strings/stack"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "128dcaf1-5969-4126-9016-b2d63fa4616f"
+
+[problems.d.difficulty]
+initial = 1550
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC454 E"
 url = "https://atcoder.jp/contests/abc454/tasks/abc454_e"
 platform = "atcoder"
 external_id = "abc454_e"
-tags = []
+tags = ["implementation", "implementation/construction", "unfinished"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "e5b29f30-d0e2-4b92-b5bd-3c521ed53003"
+
+[problems.e.difficulty]
+initial = 1750
+source = "manual"
 
 [problems.e2]
 source = "e2.cpp"
@@ -66,8 +91,13 @@ name = "ABC454 E (version 2)"
 url = "https://atcoder.jp/contests/abc454/tasks/abc454_e"
 platform = "atcoder"
 external_id = "abc454_e"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "8dcc6c98-7ef9-4323-b814-6e1e67602eec"
+
+[problems.e2.difficulty]
+initial = 1750
+source = "manual"

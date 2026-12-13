@@ -4,8 +4,13 @@ version = 1
 source = "nile.cpp"
 name = "IOI 2024 Nile"
 platform = "ioi"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/dsu", "data-structures/heap", "data-structures/segment-tree", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-23
+uuid = "5dbb3223-1414-435b-a633-4b8974e33dee"
+
+[problems.nile.difficulty]
+initial = 2800
+source = "manual"

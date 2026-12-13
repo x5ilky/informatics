@@ -4,18 +4,28 @@ version = 1
 source = "p.cpp"
 name = "Path median"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bfs", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-18
+uuid = "de33b01c-e8e7-4262-9078-277d0e3ecfa4"
+
+[problems.p.difficulty]
+initial = 2450
+source = "manual"
 
 [problems.p2]
 source = "p2.cpp"
 name = "Path median"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-19
+uuid = "65892eb3-acb4-4f98-af75-305d3f7ee801"
+
+[problems.p2.difficulty]
+initial = 2450
+source = "manual"

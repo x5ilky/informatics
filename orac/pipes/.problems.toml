@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Pipes"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "872e64c7-8f39-4613-b14f-a9914317a0c9"
+
+[problems.p.difficulty]
+initial = 1600
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "D__Seraphim_the_Owl.cpp"
 name = "D. Seraphim the Owl"
 platform = "codeforces"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "bd95840a-9d1d-469a-81ba-d445c3018485"
+
+[problems.D__Seraphim_the_Owl.difficulty]
+initial = 1400
+source = "manual"

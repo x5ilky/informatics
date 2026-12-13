@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Collecting mushroom"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/difference-array", "arrays/prefix-sums", "arrays/prefix-sums/2d", "arrays/sliding-window", "graph", "graph/grid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "ffb3671a-a012-4925-a401-7ae343a27f16"
+
+[problems.c.difficulty]
+initial = 1550
+source = "manual"

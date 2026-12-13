@@ -4,7 +4,13 @@ version = 1
 source = "d.cpp"
 name = "Dating site it"
 platform = "orac"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "0432c238-5683-43d0-90b9-97388992df15"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
+initial_deviation = 450

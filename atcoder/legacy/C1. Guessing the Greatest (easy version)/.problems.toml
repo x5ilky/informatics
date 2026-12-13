@@ -4,8 +4,13 @@ version = 1
 source = "C1__Guessing_the_Greatest_(easy_version).cpp"
 name = "C1. Guessing the Greatest (easy version)"
 platform = "codeforces"
-tags = []
+tags = ["interactive", "intervals", "search", "search/binary-search"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "388f49c8-1451-4ced-818b-f387bd8bd990"
+
+[problems."C1__Guessing_the_Greatest_(easy_version)".difficulty]
+initial = 1600
+source = "manual"

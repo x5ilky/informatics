@@ -4,8 +4,13 @@ version = 1
 source = "t.cpp"
 name = "The treeless trees"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-18
+uuid = "d0f3e290-4c79-4e79-8b88-851fe3ca30b1"
+
+[problems.t.difficulty]
+initial = 2250
+source = "manual"

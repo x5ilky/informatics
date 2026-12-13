@@ -6,11 +6,16 @@ name = "ABC460 A"
 url = "https://atcoder.jp/contests/abc460/tasks/abc460_a"
 platform = "atcoder"
 external_id = "abc460_a"
-tags = []
+tags = ["math", "math/number-theory", "math/number-theory/gcd"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-30
+uuid = "b56e62a3-fb47-4ce2-86e4-2fe18554a094"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC460 B"
 url = "https://atcoder.jp/contests/abc460/tasks/abc460_b"
 platform = "atcoder"
 external_id = "abc460_b"
-tags = []
+tags = ["math", "math/geometry"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-30
+uuid = "e22b88e5-b26b-47da-b06e-ad132da709e2"
+
+[problems.b.difficulty]
+initial = 900
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC460 C"
 url = "https://atcoder.jp/contests/abc460/tasks/abc460_c"
 platform = "atcoder"
 external_id = "abc460_c"
-tags = []
+tags = ["greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-30
+uuid = "ce1450d1-8e0c-4072-8da7-63b0eaa8bdac"
+
+[problems.c.difficulty]
+initial = 1000
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC460 D"
 url = "https://atcoder.jp/contests/abc460/tasks/abc460_d"
 platform = "atcoder"
 external_id = "abc460_d"
-tags = []
+tags = ["graph", "graph/bfs", "graph/bfs/multi-source", "graph/grid", "graph/shortest-path"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-30
+uuid = "f612432c-25f3-4b6a-9cd0-2bae83346558"
+
+[problems.d.difficulty]
+initial = 1550
+source = "manual"
 
 [problems.e]
 source = "e.py"
@@ -54,8 +74,13 @@ name = "ABC460 E"
 url = "https://atcoder.jp/contests/abc460/tasks/abc460_e"
 platform = "atcoder"
 external_id = "abc460_e"
-tags = []
+tags = ["math", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-30
+uuid = "c199968e-7aa1-427b-96d2-e98492676248"
+
+[problems.e.difficulty]
+initial = 1750
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Subarray squares"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/aliens", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-11
+uuid = "61285277-76bb-435d-b001-df2eec72e312"
+
+[problems.a.difficulty]
+initial = 2200
+source = "manual"

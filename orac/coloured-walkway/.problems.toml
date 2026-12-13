@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Coloured walkway"
 platform = "orac"
-tags = []
+tags = ["counting", "counting/frequencies", "data-structures", "data-structures/sqrt-decomposition", "dp", "math", "math/combinatorics", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-24
+uuid = "0eca9c14-9ca7-436e-9b30-6da221c8cd64"
+
+[problems.c.difficulty]
+initial = 2200
+source = "manual"

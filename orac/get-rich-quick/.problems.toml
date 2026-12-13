@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "Get rich quick"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "7b5c4acf-f890-492d-a539-efb191a175be"
+
+[problems.g.difficulty]
+initial = 1700
+source = "manual"

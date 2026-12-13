@@ -4,8 +4,13 @@ version = 1
 source = "n.cpp"
 name = "No one left"
 platform = "orac"
-tags = []
+tags = ["dp", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-16
+uuid = "d20dcd5c-8da1-41bb-86fb-5edee590d5ed"
+
+[problems.n.difficulty]
+initial = 1400
+source = "manual"

@@ -4,78 +4,118 @@ version = 1
 source = "a.cpp"
 name = "AIO2026 A"
 platform = "aio"
-tags = []
+tags = ["arrays"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-27
+uuid = "8c9969e6-17e2-4d2d-9744-21b80517c983"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
 name = "AIO2026 B"
 platform = "aio"
-tags = []
+tags = ["arrays"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-27
+uuid = "3ee6c86b-da99-4b53-a086-2d15cae307f1"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
 name = "AIO2026 C"
 platform = "aio"
-tags = []
+tags = ["arrays", "arrays/prefix-sums"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-27
+uuid = "eabb8c16-e1bc-4c8c-b69f-786a1e70642c"
+
+[problems.c.difficulty]
+initial = 1050
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
 name = "AIO2026 D"
 platform = "aio"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-27
+uuid = "9e59f7c1-f023-4a4f-8108-f4e65bf3506a"
+
+[problems.d.difficulty]
+initial = 1450
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
 name = "AIO2026 E"
 platform = "aio"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-27
+uuid = "39d31c45-edcf-4610-9092-f8b940f89d38"
+
+[problems.e.difficulty]
+initial = 1550
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
 name = "AIO2026 F"
 platform = "aio"
-tags = []
+tags = ["data-structures", "data-structures/heap", "greedy", "implementation", "implementation/construction", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-27
+uuid = "cb4c65f4-26b3-4313-82af-9ad705685510"
+
+[problems.f.difficulty]
+initial = 2100
+source = "manual"
 
 [problems.f2]
 source = "f2.cpp"
 name = "AIO2026 F2"
 platform = "aio"
-tags = []
+tags = ["data-structures", "data-structures/fenwick-tree", "greedy", "implementation", "implementation/construction", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-16
+uuid = "a371df09-59e9-4976-99db-8e3d21042757"
+
+[problems.f2.difficulty]
+initial = 2100
+source = "manual"
 
 [problems.f3]
 source = "f3.cpp"
 name = "AIO2026 F3"
 platform = "aio"
-tags = []
+tags = ["greedy", "implementation", "implementation/construction", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-27
+uuid = "777ee9fb-349c-4652-ba05-61fbf1470e79"
+
+[problems.f3.difficulty]
+initial = 2100
+source = "manual"

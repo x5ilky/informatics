@@ -4,8 +4,13 @@ version = 1
 source = "y.cpp"
 name = "Yin yang"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bfs"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-10
+uuid = "29667ab1-32c7-4269-a803-068970465cca"
+
+[problems.y.difficulty]
+initial = 1300
+source = "manual"

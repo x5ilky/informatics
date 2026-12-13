@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Arranging heaps"
 platform = "orac"
-tags = []
+tags = ["dp", "dp/aliens", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-11
+uuid = "7cb2ce3f-ea17-4116-a3b7-014cd298192d"
+
+[problems.a.difficulty]
+initial = 2250
+source = "manual"

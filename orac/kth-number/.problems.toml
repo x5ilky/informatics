@@ -4,8 +4,13 @@ version = 1
 source = "kthnumber.cpp"
 name = "Kth number"
 platform = "orac"
-tags = []
+tags = ["interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-31
+uuid = "7f01ea17-ef5b-46c7-b949-ff67ba2334bc"
+
+[problems.kthnumber.difficulty]
+initial = 2350
+source = "manual"

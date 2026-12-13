@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Adventures in graphland"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/shortest-path"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "b02a9d66-3064-4bb0-aa78-072c71586bb5"
+
+[problems.a.difficulty]
+initial = 1550
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "student.cpp"
 name = "Rocks"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "interactive", "search", "search/binary-search"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "37df60db-9284-4172-bc3a-db2e2d0ffbaa"
+
+[problems.student.difficulty]
+initial = 1700
+source = "manual"

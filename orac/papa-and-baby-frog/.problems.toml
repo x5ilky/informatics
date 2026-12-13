@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Papa and baby frog"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "dp", "graph", "graph/dfs", "sorting", "tree", "tree/euler-tour"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-09
+uuid = "8224aa61-c817-4f56-81b6-91520af5754a"
+
+[problems.p.difficulty]
+initial = 2400
+source = "manual"

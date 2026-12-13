@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cherry picking"
 platform = "orac"
-tags = []
+tags = ["arrays", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-12
+uuid = "43d83c58-8ca7-47d9-b8c4-8c35e781cf38"
+
+[problems.c.difficulty]
+initial = 1000
+source = "manual"

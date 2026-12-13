@@ -6,11 +6,16 @@ name = "ABC476 A"
 url = "https://atcoder.jp/contests/abc476/tasks/abc476_a"
 platform = "atcoder"
 external_id = "abc476_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-20
+uuid = "1e8330fd-2602-4602-8374-2fcd6acfe6fa"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC476 B"
 url = "https://atcoder.jp/contests/abc476/tasks/abc476_b"
 platform = "atcoder"
 external_id = "abc476_b"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-20
+uuid = "a28e5501-fb34-48b3-ab05-d2a76144cb68"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC476 C"
 url = "https://atcoder.jp/contests/abc476/tasks/abc476_c"
 platform = "atcoder"
 external_id = "abc476_c"
-tags = []
+tags = ["counting", "counting/frequencies", "data-structures", "data-structures/ordered-set", "sorting", "sorting/order-statistics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-20
+uuid = "fb7c65ab-1fb0-4fd5-bcd1-f9f550e4287c"
+
+[problems.c.difficulty]
+initial = 1100
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC476 D"
 url = "https://atcoder.jp/contests/abc476/tasks/abc476_d"
 platform = "atcoder"
 external_id = "abc476_d"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "search", "search/binary-search", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-20
+uuid = "441f109e-6543-49ac-a300-510dbd314064"
+
+[problems.d.difficulty]
+initial = 1300
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC476 E"
 url = "https://atcoder.jp/contests/abc476/tasks/abc476_e"
 platform = "atcoder"
 external_id = "abc476_e"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-20
+uuid = "0ba27d76-be3a-4400-9f56-ac57b479f843"
+
+[problems.e.difficulty]
+initial = 1850
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,8 +91,13 @@ name = "ABC476 F"
 url = "https://atcoder.jp/contests/abc476/tasks/abc476_f"
 platform = "atcoder"
 external_id = "abc476_f"
-tags = []
+tags = ["dp", "dp/bitmask", "math", "math/bitwise", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-20
+uuid = "da021899-1f24-451f-baab-d6a731a24e78"
+
+[problems.f.difficulty]
+initial = 2300
+source = "manual"

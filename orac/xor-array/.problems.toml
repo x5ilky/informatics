@@ -4,18 +4,28 @@ version = 1
 source = "sqrt.cpp"
 name = "Xor array"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-30
+uuid = "9d61ccaa-3d24-4321-9274-b96e856e5a9d"
+
+[problems.sqrt.difficulty]
+initial = 1850
+source = "manual"
 
 [problems.x]
 source = "x.cpp"
 name = "Xor array"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "math", "math/bitwise"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-24
+uuid = "fb78f378-9780-4b93-9bff-ec658ec74451"
+
+[problems.x.difficulty]
+initial = 1850
+source = "manual"

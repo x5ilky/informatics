@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "EGOI26 A"
 platform = "qoj"
-tags = []
+tags = ["implementation", "implementation/construction", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "1284cde3-01f7-405a-8dea-90f218bed357"
+
+[problems.a.difficulty]
+initial = 1050
+source = "manual"

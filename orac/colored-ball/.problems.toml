@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Colored ball"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "data-structures/small-to-large", "sorting", "tree", "tree/small-to-large"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-08
+uuid = "87f2280b-653f-4c59-a66c-206e8a826cc6"
+
+[problems.c.difficulty]
+initial = 1800
+source = "manual"

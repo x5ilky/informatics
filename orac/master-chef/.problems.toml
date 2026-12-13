@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Master chef"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "math", "math/rational-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-19
+uuid = "d16c212a-5d2e-4f25-a15b-10cf8f5bc5ba"
+
+[problems.m.difficulty]
+initial = 1500
+source = "manual"

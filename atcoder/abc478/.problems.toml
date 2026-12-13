@@ -6,11 +6,16 @@ name = "ABC478 A"
 url = "https://atcoder.jp/contests/abc478/tasks/abc478_a"
 platform = "atcoder"
 external_id = "abc478_a"
-tags = []
+tags = ["counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-03
+uuid = "fd8369d7-47ff-4a9f-925f-9e3497ea44e7"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC478 B"
 url = "https://atcoder.jp/contests/abc478/tasks/abc478_b"
 platform = "atcoder"
 external_id = "abc478_b"
-tags = []
+tags = ["dp", "dp/knapsack"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-03
+uuid = "535cc3b8-5bf4-4ab9-b367-c5504a08d3ea"
+
+[problems.b.difficulty]
+initial = 1100
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC478 C"
 url = "https://atcoder.jp/contests/abc478/tasks/abc478_c"
 platform = "atcoder"
 external_id = "abc478_c"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/sparse-table"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-03
+uuid = "b5bc5ba5-cdcd-431b-bdfa-1c1787580a46"
+
+[problems.c.difficulty]
+initial = 1300
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC478 D"
 url = "https://atcoder.jp/contests/abc478/tasks/abc478_d"
 platform = "atcoder"
 external_id = "abc478_d"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation", "search", "search/binary-search"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-03
+uuid = "0f34ea8d-3bc2-4ac3-a176-8ce492fcf22a"
+
+[problems.d.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC478 E"
 url = "https://atcoder.jp/contests/abc478/tasks/abc478_e"
 platform = "atcoder"
 external_id = "abc478_e"
-tags = []
+tags = ["dp", "graph", "graph/scc", "graph/topological-sort"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-04
+uuid = "9be9a1d6-1844-4830-8bca-9934921026c9"
+
+[problems.e.difficulty]
+initial = 2150
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,11 +91,16 @@ name = "ABC478 F"
 url = "https://atcoder.jp/contests/abc478/tasks/abc478_f"
 platform = "atcoder"
 external_id = "abc478_f"
-tags = []
+tags = ["data-structures", "data-structures/monotonic-stack", "data-structures/segment-tree", "dp", "math", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-03
+uuid = "ae981aa5-8b0b-4f44-a2cb-66c8286969fa"
+
+[problems.f.difficulty]
+initial = 2350
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -78,7 +108,13 @@ name = "ABC478 G"
 url = "https://atcoder.jp/contests/abc478/tasks/abc478_g"
 platform = "atcoder"
 external_id = "abc478_g"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "5772695f-efe8-4777-81a8-ce98db67eb69"
+
+[problems.g.difficulty]
+initial = 2600
+source = "manual"
+initial_deviation = 450

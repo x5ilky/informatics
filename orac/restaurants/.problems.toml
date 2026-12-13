@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Restaurants"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-10
+uuid = "b26fb62c-10c7-443c-80ac-c1c884b96fd8"
+
+[problems.r.difficulty]
+initial = 1200
+source = "manual"

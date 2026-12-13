@@ -4,8 +4,13 @@ version = 1
 source = "r.cpp"
 name = "Range add query"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/sqrt-decomposition", "graph", "intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-10
+uuid = "3f2506aa-14c8-4423-91df-b6611d9eac6c"
+
+[problems.r.difficulty]
+initial = 1950
+source = "manual"

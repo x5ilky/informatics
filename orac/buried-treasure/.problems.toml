@@ -4,8 +4,13 @@ version = 1
 source = "b.cpp"
 name = "Buried treasure"
 platform = "orac"
-tags = []
+tags = ["intervals"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-16
+uuid = "ce395d1b-804f-487f-8e37-86ea9769eb9b"
+
+[problems.b.difficulty]
+initial = 1000
+source = "manual"

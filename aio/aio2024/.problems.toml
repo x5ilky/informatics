@@ -4,47 +4,73 @@ version = 1
 source = "backpack.cpp"
 name = "AIO2024 Backpack"
 platform = "aio"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "de7c1d9c-0a30-4520-ade7-95c935976217"
+
+[problems.backpack.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.backpack2]
 source = "backpack2.cpp"
 name = "AIO2024 Backpack2"
 platform = "aio"
-tags = []
+tags = ["greedy"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "fe69a5f9-146a-4061-988f-bfe2032965a4"
+
+[problems.backpack2.difficulty]
+initial = 1700
+source = "manual"
 
 [problems.shopping]
 source = "shopping.cpp"
 name = "AIO2024 Shopping"
 platform = "aio"
-tags = []
+tags = ["greedy", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "b76712c7-91d5-4088-a4cc-f590e4297f9a"
+
+[problems.shopping.difficulty]
+initial = 900
+source = "manual"
 
 [problems.subbookkeeper]
 source = "subbookkeeper.cpp"
 name = "AIO2024 Subbookkeeper"
 platform = "aio"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "daf2123b-96b4-48f5-a136-ad4c6f725486"
+
+[problems.subbookkeeper.difficulty]
+initial = 950
+source = "manual"
 
 [problems.javelin]
 source = "javelin.cpp"
 name = "AIO2024 Javelin"
 platform = "aio"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "10da0f87-edf8-42fa-9cda-1dd0000f80e6"
+
+[problems.javelin.difficulty]
+initial = 1600
+source = "manual"
+initial_deviation = 450

@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Manhattan multifocal ellipse"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "math", "math/geometry", "math/geometry/manhattan-distance", "search", "search/binary-search", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-10
+uuid = "3f5c91b0-cc10-42c0-9fa0-9529fab4c55d"
+
+[problems.m.difficulty]
+initial = 1600
+source = "manual"

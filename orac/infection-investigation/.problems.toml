@@ -4,8 +4,13 @@ version = 1
 source = "i.cpp"
 name = "Infection investigation"
 platform = "orac"
-tags = []
+tags = ["greedy", "intervals", "intervals/sweep-line", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-28
+uuid = "d6ec6a8f-e8ba-4c99-bc13-0663a90a2063"
+
+[problems.i.difficulty]
+initial = 1850
+source = "manual"

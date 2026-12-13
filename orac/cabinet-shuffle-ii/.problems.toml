@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cabinet shuffle ii"
 platform = "orac"
-tags = []
+tags = ["math", "math/number-theory", "math/number-theory/factorization", "math/number-theory/primes", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-30
+uuid = "a36da6f1-f910-490d-9288-1aed07fcd727"
+
+[problems.c.difficulty]
+initial = 1400
+source = "manual"

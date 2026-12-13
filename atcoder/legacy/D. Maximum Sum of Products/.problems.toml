@@ -4,8 +4,13 @@ version = 1
 source = "D__Maximum_Sum_of_Products.cpp"
 name = "D. Maximum Sum of Products"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "dp", "dp/interval"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "63a6df42-4a43-4b6f-b970-d4639abf9bfe"
+
+[problems.D__Maximum_Sum_of_Products.difficulty]
+initial = 1600
+source = "manual"

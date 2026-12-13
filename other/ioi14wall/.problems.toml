@@ -4,8 +4,13 @@ version = 1
 source = "wall.cpp"
 name = "IOI 2014 Wall"
 platform = "ioi"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-16
+uuid = "976a6f89-b6a9-4444-9695-3b2ee6ce7570"
+
+[problems.wall.difficulty]
+initial = 2000
+source = "manual"

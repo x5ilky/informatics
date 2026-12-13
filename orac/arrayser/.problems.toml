@@ -4,8 +4,13 @@ version = 1
 source = "arrayser.cpp"
 name = "Arrayser"
 platform = "orac"
-tags = []
+tags = ["dp", "interactive"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-27
+uuid = "9237d852-5775-4af1-b2f1-eea46241c227"
+
+[problems.arrayser.difficulty]
+initial = 2350
+source = "manual"

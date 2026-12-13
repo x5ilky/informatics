@@ -6,11 +6,16 @@ name = "ABC448 A"
 url = "https://atcoder.jp/contests/abc448/tasks/abc448_a"
 platform = "atcoder"
 external_id = "abc448_a"
-tags = []
+tags = ["implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-23
+uuid = "c586eca3-9fc9-4f2a-8f6b-568ae6e23311"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC448 B"
 url = "https://atcoder.jp/contests/abc448/tasks/abc448_b"
 platform = "atcoder"
 external_id = "abc448_b"
-tags = []
+tags = ["arrays", "greedy", "implementation", "implementation/simulation"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-23
+uuid = "e4198f25-b424-401f-a1d5-0081821be448"
+
+[problems.b.difficulty]
+initial = 800
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC448 C"
 url = "https://atcoder.jp/contests/abc448/tasks/abc448_c"
 platform = "atcoder"
 external_id = "abc448_c"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-23
+uuid = "ac6d2327-effa-4703-80dc-f4658a121e00"
+
+[problems.c.difficulty]
+initial = 1100
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC448 D"
 url = "https://atcoder.jp/contests/abc448/tasks/abc448_d"
 platform = "atcoder"
 external_id = "abc448_d"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set", "graph", "graph/dfs", "tree", "tree/small-to-large"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-23
+uuid = "9a2a9576-b2ff-4b30-83c7-f66d258d769e"
+
+[problems.d.difficulty]
+initial = 1500
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC448 E"
 url = "https://atcoder.jp/contests/abc448/tasks/abc448_e"
 platform = "atcoder"
 external_id = "abc448_e"
-tags = []
+tags = ["math", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-23
+uuid = "f3a927b4-ac6b-4927-acd8-a8b94896ef6e"
+
+[problems.e.difficulty]
+initial = 1900
+source = "manual"
 
 [problems.f2]
 source = "f2.cpp"
@@ -66,11 +91,16 @@ name = "ABC448 F (version 2)"
 url = "https://atcoder.jp/contests/abc448/tasks/abc448_f"
 platform = "atcoder"
 external_id = "abc448_f"
-tags = []
+tags = ["implementation", "implementation/construction", "math", "math/geometry", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-25
+uuid = "67c2e0f5-6bd8-4336-852d-90e5cd5511c9"
+
+[problems.f2.difficulty]
+initial = 2100
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -78,7 +108,12 @@ name = "ABC448 F (C++ draft)"
 url = "https://atcoder.jp/contests/abc448/tasks/abc448_f"
 platform = "atcoder"
 external_id = "abc448_f"
-tags = []
+tags = ["counting", "counting/frequencies", "unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "cc08285d-5b95-4683-a9de-e13b617ae97f"
+
+[problems.f.difficulty]
+initial = 2100
+source = "manual"

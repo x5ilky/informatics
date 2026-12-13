@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Manhattan distance"
 platform = "orac"
-tags = []
+tags = ["math", "math/geometry", "math/geometry/manhattan-distance", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-13
+uuid = "2a8c9b16-7bbd-4955-898c-908e3c826611"
+
+[problems.m.difficulty]
+initial = 1400
+source = "manual"

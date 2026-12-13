@@ -4,8 +4,13 @@ version = 1
 source = "friend.cpp"
 name = "IOI 2014 Friend"
 platform = "ioi"
-tags = []
+tags = ["dp", "dp/tree", "graph", "tree", "tree/merging"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-19
+uuid = "3890375a-d04f-47d4-b124-496aa3edaa46"
+
+[problems.friend.difficulty]
+initial = 2050
+source = "manual"

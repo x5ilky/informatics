@@ -4,8 +4,13 @@ version = 1
 source = "n.cpp"
 name = "No attacking"
 platform = "orac"
-tags = []
+tags = ["arrays", "math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-08
+uuid = "3506183a-a9e8-474a-a897-05e094e10aa0"
+
+[problems.n.difficulty]
+initial = 800
+source = "manual"

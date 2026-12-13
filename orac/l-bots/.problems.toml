@@ -4,8 +4,13 @@ version = 1
 source = "l.cpp"
 name = "L bots"
 platform = "orac"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-03
+uuid = "479a3ed3-773d-4023-9f54-4bb92c0992dc"
+
+[problems.l.difficulty]
+initial = 1400
+source = "manual"

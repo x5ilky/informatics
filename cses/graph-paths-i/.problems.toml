@@ -6,8 +6,13 @@ name = "Graph Paths I"
 url = "https://cses.fi/problemset/task/1723"
 platform = "cses"
 external_id = "1723"
-tags = []
+tags = ["graph", "math", "math/matrix-exponentiation", "math/modular-arithmetic"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-07-22
+uuid = "ab652611-ff6e-4c0e-a3bc-f39556dd98a5"
+
+[problems.g.difficulty]
+initial = 1650
+source = "manual"

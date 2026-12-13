@@ -6,8 +6,13 @@ name = "ABC455 E"
 url = "https://atcoder.jp/contests/abc455/tasks/abc455_e"
 platform = "atcoder"
 external_id = "abc455_e"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "counting", "counting/frequencies", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-27
+uuid = "e1e0f982-adf5-439f-b0ce-3d1c484a4aa5"
+
+[problems.e.difficulty]
+initial = 1700
+source = "manual"

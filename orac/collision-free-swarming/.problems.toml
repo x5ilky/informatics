@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Collision free swarming"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation", "graph", "intervals", "intervals/sweep-line"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-05
+uuid = "9556b9f5-0bce-418b-b1d9-5cd70f138dc7"
+
+[problems.c.difficulty]
+initial = 2600
+source = "manual"

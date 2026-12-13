@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "Gregor and the two painters"
 platform = "codeforces"
-tags = []
+tags = ["dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-07
+uuid = "6d8625a5-00cd-4693-aac3-c580780013e8"
+
+[problems.g.difficulty]
+initial = 2100
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Portals"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/sqrt-decomposition", "graph", "graph/functional-graph"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-28
+uuid = "2bba1098-099c-44be-b230-60ae1c184f80"
+
+[problems.p.difficulty]
+initial = 2250
+source = "manual"

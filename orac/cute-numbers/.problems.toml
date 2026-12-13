@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cute numbers"
 platform = "orac"
-tags = []
+tags = ["implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-09
+uuid = "886d0c8d-0fd5-4da4-bc5a-45c84dbcdccd"
+
+[problems.c.difficulty]
+initial = 800
+source = "manual"

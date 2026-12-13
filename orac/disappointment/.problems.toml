@@ -4,8 +4,13 @@ version = 1
 source = "d.cpp"
 name = "Disappointment"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "data-structures", "data-structures/heap", "graph", "graph/shortest-path", "graph/shortest-path/dijkstra", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-11
+uuid = "d6d7c5f5-bbb2-43ba-8aa7-b7409658a1fb"
+
+[problems.d.difficulty]
+initial = 1600
+source = "manual"

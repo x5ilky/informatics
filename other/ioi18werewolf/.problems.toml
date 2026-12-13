@@ -4,8 +4,13 @@ version = 1
 source = "werewolf.cpp"
 name = "IOI 2018 Werewolf"
 platform = "ioi"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "data-structures/segment-tree", "graph", "graph/dfs", "tree", "tree/euler-tour"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-09-26
+uuid = "30b41832-9b50-409c-83b4-280eb9d81b54"
+
+[problems.werewolf.difficulty]
+initial = 2800
+source = "manual"

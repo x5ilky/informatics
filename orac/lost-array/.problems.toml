@@ -4,8 +4,13 @@ version = 1
 source = "l.cpp"
 name = "Lost array"
 platform = "orac"
-tags = []
+tags = ["arrays", "counting", "counting/frequencies", "implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-17
+uuid = "6c0ec44c-2a43-4bbe-a2c0-3f312394a371"
+
+[problems.l.difficulty]
+initial = 1300
+source = "manual"

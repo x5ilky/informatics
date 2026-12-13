@@ -4,8 +4,13 @@ version = 1
 source = "n.cpp"
 name = "Nzic"
 platform = "orac"
-tags = []
+tags = ["math", "math/geometry"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-05-28
+uuid = "34619bd5-c516-4181-be60-442e0d3f1809"
+
+[problems.n.difficulty]
+initial = 1550
+source = "manual"

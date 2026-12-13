@@ -3,8 +3,13 @@ version = 1
 [problems.Ripple_Effect]
 source = "Ripple_Effect.cpp"
 name = "Ripple Effect"
-tags = []
+tags = ["implementation", "implementation/ad-hoc", "search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "ba9413a1-8322-4fe3-a813-ea5696804caa"
+
+[problems.Ripple_Effect.difficulty]
+initial = 1000
+source = "manual"

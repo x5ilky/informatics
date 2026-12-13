@@ -6,8 +6,13 @@ name = "Coloring Game"
 url = "https://codeforces.com/problemset/problem/2112/C"
 platform = "codeforces"
 external_id = "2112C"
-tags = []
+tags = ["math", "math/number-theory", "search", "search/brute-force"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "efdc64a2-3b68-4b4e-9b0c-5f7f89a7780f"
+
+[problems.Coloring_Game.difficulty]
+initial = 1450
+source = "manual"

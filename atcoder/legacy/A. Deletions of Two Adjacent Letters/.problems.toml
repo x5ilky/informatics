@@ -4,8 +4,13 @@ version = 1
 source = "A__Deletions_of_Two_Adjacent_Letters.cpp"
 name = "A. Deletions of Two Adjacent Letters"
 platform = "codeforces"
-tags = []
+tags = ["arrays", "arrays/two-pointers", "strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "acc0f367-4259-42ca-9727-650367798e8f"
+
+[problems.A__Deletions_of_Two_Adjacent_Letters.difficulty]
+initial = 1100
+source = "manual"

@@ -6,11 +6,16 @@ name = "ABC473 A"
 url = "https://atcoder.jp/contests/abc473/tasks/abc473_a"
 platform = "atcoder"
 external_id = "abc473_a"
-tags = []
+tags = ["implementation", "implementation/ad-hoc"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "6d7fa94b-ffb4-415e-81d4-03028d032343"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC473 B"
 url = "https://atcoder.jp/contests/abc473/tasks/abc473_b"
 platform = "atcoder"
 external_id = "abc473_b"
-tags = []
+tags = ["arrays", "counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "6b3573e8-1197-44ae-87c0-219d87648c0b"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC473 C"
 url = "https://atcoder.jp/contests/abc473/tasks/abc473_c"
 platform = "atcoder"
 external_id = "abc473_c"
-tags = []
+tags = ["arrays", "counting", "counting/frequencies"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "034af093-af85-4054-b230-ff19d83eecbd"
+
+[problems.c.difficulty]
+initial = 1100
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC473 D"
 url = "https://atcoder.jp/contests/abc473/tasks/abc473_d"
 platform = "atcoder"
 external_id = "abc473_d"
-tags = []
+tags = ["dp", "dp/knapsack", "search", "search/backtracking"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "7151dc10-0aa7-4ea8-9f63-c51d65bbe361"
+
+[problems.d.difficulty]
+initial = 1550
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC473 E"
 url = "https://atcoder.jp/contests/abc473/tasks/abc473_e"
 platform = "atcoder"
 external_id = "abc473_e"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "arrays/sliding-window", "counting", "counting/frequencies", "dp"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "8ca30fd5-a916-45ba-a3c4-1393ffb2009b"
+
+[problems.e.difficulty]
+initial = 1800
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,11 +91,16 @@ name = "ABC473 F"
 url = "https://atcoder.jp/contests/abc473/tasks/abc473_f"
 platform = "atcoder"
 external_id = "abc473_f"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "data-structures/segment-tree/lazy-propagation", "strings", "strings/parentheses"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "cab06ee5-5dfc-47d7-a097-7d5fc5422636"
+
+[problems.f.difficulty]
+initial = 2300
+source = "manual"
 
 [problems.g]
 source = "g.cpp"
@@ -78,8 +108,13 @@ name = "ABC473 G"
 url = "https://atcoder.jp/contests/abc473/tasks/abc473_g"
 platform = "atcoder"
 external_id = "abc473_g"
-tags = []
+tags = ["math", "math/combinatorics", "math/modular-arithmetic", "math/polynomials", "math/polynomials/ntt", "math/probability"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-08-30
+uuid = "a77c4aef-dbbd-4678-b459-73ab08518608"
+
+[problems.g.difficulty]
+initial = 2800
+source = "manual"

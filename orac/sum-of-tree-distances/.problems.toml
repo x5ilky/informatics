@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Sum of tree distances"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "dp", "dp/rerooting", "dp/tree", "graph", "graph/dfs", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "048371b5-1073-45c0-914a-95386f96fa72"
+
+[problems.s.difficulty]
+initial = 1700
+source = "manual"

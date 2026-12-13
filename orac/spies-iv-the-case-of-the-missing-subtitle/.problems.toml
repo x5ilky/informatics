@@ -4,8 +4,13 @@ version = 1
 source = "s.cpp"
 name = "Spies iv the case of the missing subtitle"
 platform = "orac"
-tags = []
+tags = ["math", "math/geometry", "math/geometry/manhattan-distance", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-03-23
+uuid = "05ee42f0-6fcf-42f6-a755-55245707fe93"
+
+[problems.s.difficulty]
+initial = 1400
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "m.cpp"
 name = "Minimum spanning tree for each edge"
 platform = "codeforces"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/minimum-spanning-tree", "sorting", "tree", "tree/lca"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-02-03
+uuid = "8067f42b-6a75-4fa2-85da-b81912b10ec4"
+
+[problems.m.difficulty]
+initial = 2100
+source = "manual"

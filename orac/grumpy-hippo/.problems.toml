@@ -4,8 +4,13 @@ version = 1
 source = "g.cpp"
 name = "Grumpy hippo"
 platform = "orac"
-tags = []
+tags = ["counting", "counting/frequencies", "math", "math/modular-arithmetic", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-23
+uuid = "1493bd68-573d-433e-90ed-976efc2fb97a"
+
+[problems.g.difficulty]
+initial = 1300
+source = "manual"

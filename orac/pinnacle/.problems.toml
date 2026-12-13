@@ -4,8 +4,13 @@ version = 1
 source = "p.cpp"
 name = "Pinnacle"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/monotonic-stack", "data-structures/segment-tree", "implementation", "implementation/ad-hoc", "tree", "tree/binary-lifting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-14
+uuid = "01cceeb0-e82d-41fb-bad1-a3959dd11f16"
+
+[problems.p.difficulty]
+initial = 2450
+source = "manual"

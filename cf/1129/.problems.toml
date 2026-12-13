@@ -4,7 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Codeforces 1129 A"
 platform = "codeforces"
-tags = []
+tags = ["unfinished"]
 status = "attempted"
 registered_at = 2026-12-13
 review = false
+uuid = "a24a472e-f986-4108-a718-ae6c33c561b7"
+
+[problems.a.difficulty]
+initial = 1500
+source = "manual"
+initial_deviation = 450

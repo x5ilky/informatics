@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Cans and openers"
 platform = "orac"
-tags = []
+tags = ["arrays", "arrays/prefix-sums", "arrays/sliding-window", "arrays/two-pointers", "greedy", "search", "search/binary-search", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-08
+uuid = "93c82093-24dd-4c92-b1b6-1dde043de0fd"
+
+[problems.c.difficulty]
+initial = 1300
+source = "manual"

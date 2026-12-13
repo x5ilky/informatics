@@ -6,11 +6,16 @@ name = "ARC234 A"
 url = "https://atcoder.jp/contests/arc234/tasks/arc234_a"
 platform = "atcoder"
 external_id = "arc234_a"
-tags = []
+tags = ["data-structures", "data-structures/segment-tree", "math", "math/bitwise", "math/modular-arithmetic", "math/number-theory"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-23
+uuid = "e3d00569-30ee-4e80-b7e4-9fdea0aadbe7"
+
+[problems.a.difficulty]
+initial = 1900
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -18,8 +23,13 @@ name = "ARC234 C"
 url = "https://atcoder.jp/contests/arc234/tasks/arc234_c"
 platform = "atcoder"
 external_id = "arc234_c"
-tags = []
+tags = ["implementation", "implementation/construction"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-23
+uuid = "5164f552-84a5-4db6-8519-50dddbc89170"
+
+[problems.c.difficulty]
+initial = 2250
+source = "manual"

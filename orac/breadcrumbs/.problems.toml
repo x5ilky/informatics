@@ -4,18 +4,28 @@ version = 1
 source = "b.cpp"
 name = "Breadcrumbs"
 platform = "orac"
-tags = []
+tags = ["math", "math/big-integers"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-27
+uuid = "97a5c9cb-4817-4519-9eae-be40934c0a28"
+
+[problems.b.difficulty]
+initial = 2550
+source = "manual"
 
 [problems.crumbs]
 source = "crumbs.cpp"
 name = "Breadcrumbs"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/fenwick-tree", "interactive", "math", "math/big-integers", "sorting", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-27
+uuid = "a0dcb520-f5dc-438d-98d4-c45f43b91a77"
+
+[problems.crumbs.difficulty]
+initial = 2550
+source = "manual"

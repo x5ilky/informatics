@@ -4,8 +4,13 @@ version = 1
 source = "c.cpp"
 name = "Conga line redux"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/ordered-set"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-10-18
+uuid = "2b263bac-ec7f-4f22-ad5d-f7b5ef668e98"
+
+[problems.c.difficulty]
+initial = 1400
+source = "manual"

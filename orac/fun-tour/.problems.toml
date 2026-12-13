@@ -4,8 +4,13 @@ version = 1
 source = "fun.cpp"
 name = "Fun tour"
 platform = "ioi"
-tags = []
+tags = ["interactive", "sorting", "tree", "tree/centroid"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-06-11
+uuid = "89b8e57a-fbc7-4add-a6d2-1d929d9af955"
+
+[problems.fun.difficulty]
+initial = 2600
+source = "manual"

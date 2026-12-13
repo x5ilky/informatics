@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Average and median"
 platform = "orac"
-tags = []
+tags = ["dp", "search", "search/binary-search", "search/binary-search/answer"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-11
+uuid = "03ba4e39-88aa-4615-8f53-71f556519c58"
+
+[problems.a.difficulty]
+initial = 1750
+source = "manual"

@@ -4,8 +4,13 @@ version = 1
 source = "a.cpp"
 name = "Awesome arrowland adventure"
 platform = "orac"
-tags = []
+tags = ["data-structures", "data-structures/heap", "graph", "graph/grid", "graph/shortest-path", "graph/shortest-path/dijkstra"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-12-13
+uuid = "edf00582-575a-420d-a5b4-157b7eb67c8a"
+
+[problems.a.difficulty]
+initial = 1650
+source = "manual"

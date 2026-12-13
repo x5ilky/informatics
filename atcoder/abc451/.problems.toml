@@ -6,11 +6,16 @@ name = "ABC451 A"
 url = "https://atcoder.jp/contests/abc451/tasks/abc451_a"
 platform = "atcoder"
 external_id = "abc451_a"
-tags = []
+tags = ["strings"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-03
+uuid = "6e456bf2-084a-4b90-ab24-9661dd696197"
+
+[problems.a.difficulty]
+initial = 800
+source = "manual"
 
 [problems.b]
 source = "b.cpp"
@@ -18,11 +23,16 @@ name = "ABC451 B"
 url = "https://atcoder.jp/contests/abc451/tasks/abc451_b"
 platform = "atcoder"
 external_id = "abc451_b"
-tags = []
+tags = ["graph", "implementation", "implementation/simulation", "tree"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-03
+uuid = "e0a7ee0a-8467-42f5-a000-996c28c77b0e"
+
+[problems.b.difficulty]
+initial = 850
+source = "manual"
 
 [problems.c]
 source = "c.cpp"
@@ -30,11 +40,16 @@ name = "ABC451 C"
 url = "https://atcoder.jp/contests/abc451/tasks/abc451_c"
 platform = "atcoder"
 external_id = "abc451_c"
-tags = []
+tags = ["data-structures", "data-structures/heap"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-03
+uuid = "4b6477b6-2675-40e3-b018-2d13d623cc1b"
+
+[problems.c.difficulty]
+initial = 1050
+source = "manual"
 
 [problems.d]
 source = "d.cpp"
@@ -42,11 +57,16 @@ name = "ABC451 D"
 url = "https://atcoder.jp/contests/abc451/tasks/abc451_d"
 platform = "atcoder"
 external_id = "abc451_d"
-tags = []
+tags = ["math", "math/number-theory", "sorting", "sorting/order-statistics"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-03
+uuid = "d327d748-86a5-4940-852c-98fed86fdadf"
+
+[problems.d.difficulty]
+initial = 1550
+source = "manual"
 
 [problems.e]
 source = "e.cpp"
@@ -54,11 +74,16 @@ name = "ABC451 E"
 url = "https://atcoder.jp/contests/abc451/tasks/abc451_e"
 platform = "atcoder"
 external_id = "abc451_e"
-tags = []
+tags = ["graph", "graph/dfs", "graph/shortest-path", "sorting"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-03
+uuid = "f30f6d48-a5b5-4367-b7dc-ecd08a3570a2"
+
+[problems.e.difficulty]
+initial = 1900
+source = "manual"
 
 [problems.f]
 source = "f.cpp"
@@ -66,8 +91,13 @@ name = "ABC451 F"
 url = "https://atcoder.jp/contests/abc451/tasks/abc451_f"
 platform = "atcoder"
 external_id = "abc451_f"
-tags = []
+tags = ["data-structures", "data-structures/dsu", "graph", "graph/bipartite"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-03
+uuid = "1a1a2fde-22a7-46ad-8bbd-803a96daecad"
+
+[problems.f.difficulty]
+initial = 2150
+source = "manual"

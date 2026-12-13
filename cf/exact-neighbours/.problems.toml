@@ -4,8 +4,13 @@ version = 1
 source = "e.cpp"
 name = "Exact neighbours"
 platform = "codeforces"
-tags = []
+tags = ["implementation", "implementation/construction", "math", "math/geometry"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-11-07
+uuid = "63fa5b4f-de31-45c8-9f3a-e1f3f29f5ac3"
+
+[problems.e.difficulty]
+initial = 2250
+source = "manual"

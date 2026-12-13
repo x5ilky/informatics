@@ -4,8 +4,13 @@ version = 1
 source = "f.cpp"
 name = "Frogs"
 platform = "orac"
-tags = []
+tags = ["graph", "graph/bfs", "graph/shortest-path", "math"]
 registered_at = 2026-12-13
 review = false
 status = "solved"
 solved_at = 2026-04-12
+uuid = "a96b689e-648e-4fda-8425-07bfc24f1c66"
+
+[problems.f.difficulty]
+initial = 1550
+source = "manual"
