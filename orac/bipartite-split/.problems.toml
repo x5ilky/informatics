@@ -1,0 +1,18 @@
+version = 1
+
+[problems.b]
+source = "b.cpp"
+uuid = "09813c15-704f-44b4-8e81-d3a1a53fdb6c"
+name = "Bipartite Split"
+url = "https://orac2.info/problem/1907/"
+tags = ["graph", "math"]
+status = "solved"
+created_at = 2026-12-15
+review = false
+platform = "orac"
+method = "independent"
+solved_at = 2026-12-15
+
+[problems.b.difficulty]
+initial = 1600
+source = "manual"
