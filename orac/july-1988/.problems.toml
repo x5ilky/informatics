@@ -1,0 +1,18 @@
+version = 1
+
+[problems.j]
+source = "j.cpp"
+uuid = "a3e58f56-2cc3-46ba-b436-19331c145085"
+name = "July 1988"
+url = "https://orac2.info/problem/1908/"
+tags = ["implementation", "implementation/ad-hoc", "sorting"]
+status = "solved"
+created_at = 2026-12-15
+review = false
+method = "independent"
+solved_at = 2026-12-15
+solution = ".solutions/j.md"
+
+[problems.j.difficulty]
+initial = 1400
+source = "manual"

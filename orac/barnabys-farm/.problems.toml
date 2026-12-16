@@ -1,0 +1,18 @@
+version = 1
+
+[problems.b]
+source = "b.cpp"
+uuid = "ccff444d-7afc-44c8-ac1c-0267af3a2a29"
+name = "Barnaby's Farm"
+url = "https://orac2.info/problem/49/"
+tags = ["data-structures/monotonic-stack", "graph", "graph/grid", "graph/shortest-path"]
+status = "solved"
+created_at = 2026-12-16
+review = false
+method = "independent"
+solved_at = 2026-12-16
+solution = ".solutions/b.md"
+
+[problems.b.difficulty]
+initial = 1600
+source = "manual"

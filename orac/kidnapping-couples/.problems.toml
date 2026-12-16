@@ -1,0 +1,11 @@
+version = 1
+
+[problems.k]
+source = "k.cpp"
+uuid = "05e43dd9-e9f4-4b5e-9d86-431664be6e36"
+name = "Kidnapping Couples"
+url = "https://orac2.info/problem/1277/"
+tags = []
+status = "unattempted"
+created_at = 2026-12-15
+review = false

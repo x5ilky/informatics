@@ -1,0 +1,18 @@
+version = 1
+
+[problems.s]
+source = "s.cpp"
+uuid = "7decdd27-6cfb-4960-8040-a2b9d6bda256"
+name = "Spaced Out"
+url = "https://orac2.info/problem/1350/"
+tags = ["arrays", "dp", "implementation"]
+status = "solved"
+created_at = 2026-12-15
+review = false
+platform = "orac"
+method = "independent"
+solved_at = 2026-12-15
+
+[problems.s.difficulty]
+initial = 1500
+source = "manual"

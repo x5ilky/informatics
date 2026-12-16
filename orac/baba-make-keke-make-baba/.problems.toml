@@ -1,0 +1,11 @@
+version = 1
+
+[problems.b]
+source = "b.cpp"
+uuid = "6523f620-1bcb-40df-b17c-12d0c88d4fb3"
+name = "Baba make keke make baba"
+url = "https://orac2.info/problem/1906/"
+tags = []
+status = "unattempted"
+created_at = 2026-12-15
+review = false

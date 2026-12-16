@@ -1,0 +1,11 @@
+version = 1
+
+[problems.m]
+source = "m.cpp"
+uuid = "d0fb6df1-444f-4b37-8835-c271b174ce24"
+name = "Muzzing Dilemma"
+url = "https://orac2.info/problem/270/"
+tags = []
+status = "attempted"
+created_at = 2026-12-16
+review = false

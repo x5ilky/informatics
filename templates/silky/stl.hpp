@@ -584,6 +584,14 @@ struct ISegtree {
         }
         return n;
     }
+    // Largest l such that f(op(a[l..r])) is true.
+    // Returns 0 if no such l exists.
+    template<class F>
+    int find_last(int r, F f) const {
+        return min_left(r, [&](const T& x) {
+            return !f(x);
+        }) - 1;
+    }
 
     // Smallest l such that op(a[l..r]) satisfies f.
     // Returns r+1 if the last element fails.

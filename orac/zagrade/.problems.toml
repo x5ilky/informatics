@@ -1,0 +1,19 @@
+version = 1
+
+[problems.z]
+source = "z.cpp"
+uuid = "4c30cc63-76da-4fdc-8560-901f1ada9a8d"
+name = "Zagrade"
+url = "https://orac2.info/problem/1209/"
+tags = ["implementation/ad-hoc", "interactive"]
+status = "solved"
+created_at = 2026-12-15
+review = false
+platform = "orac"
+method = "independent"
+solved_at = 2026-12-15
+solution = ".solutions/z.md"
+
+[problems.z.difficulty]
+initial = 1500
+source = "manual"
