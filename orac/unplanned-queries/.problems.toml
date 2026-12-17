@@ -1,0 +1,17 @@
+version = 1
+
+[problems.u]
+source = "u.cpp"
+uuid = "2214deb9-28a7-4800-b3fa-2ec8f861b252"
+name = "Unplanned Queries"
+url = "https://orac2.info/problem/1916/"
+tags = ["graph", "implementation/ad-hoc", "tree"]
+status = "solved"
+created_at = 2026-12-17
+review = false
+platform = "orac"
+method = "independent"
+
+[problems.u.difficulty]
+initial = 1500
+source = "manual"
