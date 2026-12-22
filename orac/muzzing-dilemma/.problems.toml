@@ -5,7 +5,13 @@ source = "m.cpp"
 uuid = "d0fb6df1-444f-4b37-8835-c271b174ce24"
 name = "Muzzing Dilemma"
 url = "https://orac2.info/problem/270/"
-tags = []
-status = "attempted"
+tags = ["data-structures/segment-tree/persistent", "dp", "dp/divide-and-conquer", "implementation", "sorting"]
+status = "solved"
 created_at = 2026-12-16
 review = false
+method = "independent"
+solution = ".solutions/m.md"
+
+[problems.m.difficulty]
+initial = 2375
+source = "manual"

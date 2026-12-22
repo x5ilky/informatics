@@ -71,6 +71,7 @@ struct Vec : std::vector<T> {
     _wrap_ret_void(sort);
     _wrap_ret_range(fill);
 
+
     Vec(const std::vector<T>&V) {
         this->reserve(V.size()+1);
         this->emplace_back();
@@ -78,11 +79,26 @@ struct Vec : std::vector<T> {
     }
     template <class F>
     void sort(F fn,int l,int r){
-        std::sort(fn,this->begin()+l,this->begin()+(r+1),fn);
+        std::sort(this->begin()+l,this->begin()+(r+1),fn);
     }
     template <class F>
     void sort(F fn,int l=1){
         std::sort(this->begin()+l,this->end(),fn);
+    }
+    template <class F>
+    void uniquify(F fn,int l,int r){
+        sort(fn,l,r);
+        this->erase(std::unique(this->begin()+l,this->begin()+(r+1)),this->begin()+(r+1));
+    }
+    template <class F>
+    void uniquify(F fn,int l=1){
+        uniquify(fn,l,this->size()-1);
+    }
+    void uniquify(int l,int r){
+        uniquify(std::less<T>{},l,r);
+    }
+    void uniquify(int l=1){
+        uniquify(std::less<T>{},l,this->size()-1);
     }
     static Vec<T> from_zero(std::vector<T> V) {
         Vec<T>A;
@@ -264,21 +280,7 @@ struct DSU {
         return 1;
     }
 };
-struct pii : std::pair<ll,ll> {
-    using std::pair<ll,ll>::pair;
-    pii operator+(const pii&o)const {
-        return {first+o.first,second+o.second};
-    }
-    pii operator-(const pii&o)const {
-        return {first-o.first,second-o.second};
-    }
-    pii operator*(int o)const {
-        return {first*o,second*o};
-    }
-    pii operator/(int o)const {
-        return {first/o,second/o};
-    }
-};
+using pii=std::pair<ll,ll>;
 using ai2=std::array<ll,2>;
 using ai3=std::array<ll,3>;
 using ai4=std::array<ll,4>;
@@ -628,317 +630,322 @@ using SegtreeMin=ISegtree<ll, MonoidMin::id,MonoidMin::op>;
 using SegtreeMax=ISegtree<ll, MonoidMax::id,MonoidMax::op>;
 struct LazySegTree {
     struct Node {
-        ll sum = 0;
-        ll mn = LLONG_MAX;
-        ll mx = LLONG_MIN;
+        ll sum=0,mn=LLONG_MAX,mx=LLONG_MIN;
+
+        static Node merge(Node a,Node b){
+            return {
+                a.sum+b.sum,
+                std::min(a.mn,b.mn),
+                std::max(a.mx,b.mx)
+            };
+        }
     };
 
     struct Tag {
-        bool has_set = false;
-        ll set = 0;
-        ll add = 0;
+        ll x=0;
+        bool set=false;
+
+        void compose(Tag b){
+            if(b.set)*this=b;
+            else x+=b.x;
+        }
+
+        bool empty() const { return !set&&!x; }
     };
 
-    int n;
+    int n,L,R;
     Vec<Node> t;
     Vec<Tag> lazy;
 
-    int L,R;
-    LazySegTree(int n)
-        : n(n),L(1),R(n), t(4 * n + 5), lazy(4 * n + 5) {}
-    LazySegTree(int n,int l,int r)
-        : n(n),L(l),R(r),t(4 * n + 5), lazy(4 * n + 5) {}
+    LazySegTree(int n,int l,int r):
+        n(n),L(l),R(r),
+        t(4*n+5,Node{0,0,0}),lazy(4*n+5){}
 
-    LazySegTree(const Vec<ll>& a)
-        : LazySegTree((int)a.size() - 1) {
-        build(1, L, R, a);
-    }
+    LazySegTree(int n):LazySegTree(n,1,n){}
 
-    static Node merge(const Node& a, const Node& b) {
-        return {
-            a.sum + b.sum,
-            std::min(a.mn, b.mn),
-            std::max(a.mx, b.mx)
-        };
+    LazySegTree(const Vec<ll>&a):
+        LazySegTree((int)a.size()-1){
+        if(n)build(1,L,R,a);
     }
 
-    void add(int l, int r, ll x) {
-        add(1, L, R, l, r, x);
+    void add(int l,int r,ll x){ upd(l,r,{x,false}); }
+    void set(int l,int r,ll x){ upd(l,r,{x,true}); }
+
+    void upd(int l,int r,Tag x){
+        if(L<=R&&l<=r)upd(1,L,R,l,r,x);
     }
 
-    void set(int l, int r, ll x) {
-        if(r<l)return;
-        set(1, L, R, l, r, x);
+    Node query(int l,int r){
+        if(L>R||l>r)return {};
+        return query(1,L,R,l,r);
     }
 
-    Node query(int l, int r) {
-        return query(1, L, R, l, r);
-    }
+    ll sum(int l,int r){ return query(l,r).sum; }
+    ll min(int l,int r){ return query(l,r).mn; }
+    ll max(int l,int r){ return query(l,r).mx; }
+    ll operator[](int i){ return sum(i,i); }
 
-    ll sum(int l, int r) {
-        return query(l, r).sum;
-    }
-    ll operator[](int idx) {
-        return query(idx, idx).sum;
-    }
-
-    ll min(int l, int r) {
-        return query(l, r).mn;
-    }
-
-    ll max(int l, int r) {
-        return query(l, r).mx;
-    }
 private:
-    void build(int v, int l, int r, const Vec<ll>& a) {
-        if (l == r) {
-            t[v] = {a[l], a[l], a[l]};
+    void pull(int v){
+        t[v]=Node::merge(t[v<<1],t[v<<1|1]);
+    }
+
+    void apply(int v,int l,int r,Tag x){
+        auto &a=t[v];
+        if(x.set)a={x.x*(r-l+1),x.x,x.x};
+        else{
+            a.sum+=x.x*(r-l+1);
+            a.mn+=x.x;
+            a.mx+=x.x;
+        }
+        lazy[v].compose(x);
+    }
+
+    void push(int v,int l,int r){
+        if(l==r||lazy[v].empty())return;
+        int m=(l+r)>>1;
+        apply(v<<1,l,m,lazy[v]);
+        apply(v<<1|1,m+1,r,lazy[v]);
+        lazy[v]={};
+    }
+
+    void build(int v,int l,int r,const Vec<ll>&a){
+        if(l==r){
+            t[v]={a[l],a[l],a[l]};
             return;
         }
-
-        int m = (l + r) >> 1;
-        build(v << 1, l, m, a);
-        build(v << 1 | 1, m + 1, r, a);
+        int m=(l+r)>>1;
+        build(v<<1,l,m,a);
+        build(v<<1|1,m+1,r,a);
         pull(v);
     }
 
-    void pull(int v) {
-        t[v] = merge(t[v << 1], t[v << 1 | 1]);
-    }
-
-    void apply_set(int v, int l, int r, ll x) {
-        t[v].sum = x * (r - l + 1);
-        t[v].mn = t[v].mx = x;
-
-        lazy[v].has_set = true;
-        lazy[v].set = x;
-        lazy[v].add = 0;
-    }
-
-    void apply_add(int v, int l, int r, ll x) {
-        t[v].sum += x * (r - l + 1);
-        t[v].mn += x;
-        t[v].mx += x;
-
-        lazy[v].add += x;
-    }
-
-    void push(int v, int l, int r) {
-        if (l == r) return;
-
-        int m = (l + r) >> 1;
-
-        if (lazy[v].has_set) {
-            apply_set(v << 1, l, m, lazy[v].set);
-            apply_set(v << 1 | 1, m + 1, r, lazy[v].set);
-
-            lazy[v].has_set = false;
-        }
-
-        if (lazy[v].add) {
-            apply_add(v << 1, l, m, lazy[v].add);
-            apply_add(v << 1 | 1, m + 1, r, lazy[v].add);
-
-            lazy[v].add = 0;
-        }
-    }
-
-    void add(int v, int l, int r, int ql, int qr, ll x) {
-        if (qr < l || r < ql)
-            return;
-
-        if (ql <= l && r <= qr) {
-            apply_add(v, l, r, x);
+    void upd(int v,int l,int r,int ql,int qr,Tag x){
+        if(qr<l||r<ql)return;
+        if(ql<=l&&r<=qr){
+            apply(v,l,r,x);
             return;
         }
-
-        push(v, l, r);
-
-        int m = (l + r) >> 1;
-        add(v << 1, l, m, ql, qr, x);
-        add(v << 1 | 1, m + 1, r, ql, qr, x);
-
+        push(v,l,r);
+        int m=(l+r)>>1;
+        upd(v<<1,l,m,ql,qr,x);
+        upd(v<<1|1,m+1,r,ql,qr,x);
         pull(v);
     }
 
-    void set(int v, int l, int r, int ql, int qr, ll x) {
-        if (qr < l || r < ql)
-            return;
-
-        if (ql <= l && r <= qr) {
-            apply_set(v, l, r, x);
-            return;
-        }
-
-        push(v, l, r);
-
-        int m = (l + r) >> 1;
-        set(v << 1, l, m, ql, qr, x);
-        set(v << 1 | 1, m + 1, r, ql, qr, x);
-
-        pull(v);
-    }
-
-    Node query(int v, int l, int r, int ql, int qr) {
-        if (qr < l || r < ql)
-            return {};
-
-        if (ql <= l && r <= qr)
-            return t[v];
-
-        push(v, l, r);
-
-        int m = (l + r) >> 1;
-
-        return merge(
-            query(v << 1, l, m, ql, qr),
-            query(v << 1 | 1, m + 1, r, ql, qr)
+    Node query(int v,int l,int r,int ql,int qr){
+        if(qr<l||r<ql)return {};
+        if(ql<=l&&r<=qr)return t[v];
+        push(v,l,r);
+        int m=(l+r)>>1;
+        return Node::merge(
+            query(v<<1,l,m,ql,qr),
+            query(v<<1|1,m+1,r,ql,qr)
         );
     }
 };
 
-template<class T = ll>
-struct PersistentSegtree {
-    struct Node {
-        int lc = 0, rc = 0;
-        T sum = T{};
+template<class T,auto id,auto op,int SZ>
+struct PersistentSegtree{
+    struct Node{
+        int lc,rc;
+        T val;
     };
-
-    struct pseg {
-        PersistentSegtree* st;
-        int root;
-
-        pseg add(int p, T x) const {
-            return {st, st->update(root, 1, st->n, p, x, false)};
-        }
-
-        pseg set(int p, T x) const {
-            return {st, st->update(root, 1, st->n, p, x, true)};
-        }
-
-        T sum(int l, int r) const {
-            if (l > r) return T{};
-            return st->query(root, 1, st->n, l, r);
-        }
-
-        T get(int p) const {
-            return sum(p, p);
-        }
-
-        T all() const {
-            return st->pool[root].sum;
-        }
-
-        // First p such that pred(sum(1, p)) is true.
-        // Returns n+1 if no such position exists.
-        // Requires pred to be monotone on prefix sums.
-        template<class F>
-        int walk(F pred) const {
-            if (!pred(all())) return st->n + 1;
-            T acc{};
-            return st->walk(root, 1, st->n, acc, pred);
-        }
-
-        // For nonnegative frequencies, 1-indexed.
-        // Returns n+1 if k is out of range.
-        int kth(T k) const {
-            if (k <= T{} || k > all()) return st->n + 1;
-            return walk([&](T s) { return s >= k; });
-        }
-    };
-
-    int n;
     std::vector<Node> pool;
+    int n,ptr=0;
 
-    explicit PersistentSegtree(int n, int reserve_nodes = 0)
-        : n(n) {
-        pool.reserve(std::max(1, reserve_nodes));
-        pool.push_back(Node{});
+    PersistentSegtree(int N):n(N),pool(SZ){
+        pool[0]={0,0,id()};
     }
 
-    pseg empty() {
-        return {this, 0};
+    int empty()const{return 0;}
+
+    template<class A>
+    int build(const A&a){
+        return build(1,n,a);
     }
 
-    pseg build(const std::vector<T>& a) {
-        // a is 1-indexed; a[0] is ignored.
-        return {this, build(1, n, a)};
+    int update(int u,int p,T x){
+        return modify(u,1,n,p,x,true);
+    }
+    int set(int u,int p,T x){
+        return update(u,p,x);
+    }
+    int add(int u,int p,T x){
+        return modify(u,1,n,p,x,false);
+    }
+
+    T query(int u,int l,int r)const{
+        if(r<l)return id();
+        return query(u,1,n,l,r);
+    }
+    T sum(int u,int l,int r)const{
+        return query(u,l,r);
+    }
+    T get(int u,int p)const{
+        return query(u,p,p);
+    }
+    T all(int u)const{
+        return pool[u].val;
+    }
+
+    // Smallest r such that f(op(a[l..r])) is true.
+    // Returns n+1 if none exists.
+    template<class F>
+    int find_first(int u,int l,F f)const{
+        T s=id();
+        int p=first(u,1,n,l,s,f);
+        return p?p:n+1;
+    }
+
+    // Largest l such that f(op(a[l..r])) is true.
+    // Returns 0 if none exists.
+    template<class F>
+    int find_last(int u,int r,F f)const{
+        T s=id();
+        return last(u,1,n,r,s,f);
+    }
+
+    template<class F>
+    int max_right(int u,int l,F f)const{
+        return find_first(u,l,[&](const T&x){
+            return !f(x);
+        })-1;
+    }
+
+    template<class F>
+    int min_left(int u,int r,F f)const{
+        return find_last(u,r,[&](const T&x){
+            return !f(x);
+        })+1;
+    }
+
+    template<class F>
+    int walk(int u,F f)const{
+        return find_first(u,1,f);
+    }
+
+    int kth(int u,T k)const{
+        if(k<=T{}||k>all(u))return n+1;
+        return walk(u,[&](const T&x){return x>=k;});
     }
 
 private:
-    int clone(int u) {
-        pool.push_back(pool[u]);
-        return (int)pool.size() - 1;
+    int clone(int u){
+        assert(ptr+1<SZ);
+        pool[++ptr]=pool[u];
+        return ptr;
     }
 
-    int build(int l, int r, const std::vector<T>& a) {
-        int u = clone(0);
-        if (l == r) {
-            pool[u].sum = a[l];
+    void pull(int u){
+        pool[u].val=op(pool[pool[u].lc].val,
+                       pool[pool[u].rc].val);
+    }
+
+    template<class A>
+    int build(int l,int r,const A&a){
+        int u=clone(0);
+        if(l==r){
+            pool[u].val=a[l];
             return u;
         }
-
-        int m = (l + r) >> 1;
-        int lc = build(l, m, a);
-        int rc = build(m + 1, r, a);
-
-        pool[u].lc = lc;
-        pool[u].rc = rc;
+        int m=(l+r)>>1;
+        pool[u].lc=build(l,m,a);
+        pool[u].rc=build(m+1,r,a);
         pull(u);
         return u;
     }
 
-    void pull(int u) {
-        pool[u].sum =
-            pool[pool[u].lc].sum +
-            pool[pool[u].rc].sum;
-    }
-
-    int update(int u, int l, int r, int p, T x, bool assign) {
-        int v = clone(u);
-
-        if (l == r) {
-            if (assign) pool[v].sum = x;
-            else pool[v].sum += x;
+    int modify(int u,int l,int r,int p,T x,bool assign){
+        int v=clone(u);
+        if(l==r){
+            pool[v].val=assign?x:op(pool[u].val,x);
             return v;
         }
-
-        int m = (l + r) >> 1;
-        if (p <= m) {
-            int lc = update(pool[v].lc, l, m, p, x, assign);
-            pool[v].lc = lc;
-        } else {
-            int rc = update(pool[v].rc, m + 1, r, p, x, assign);
-            pool[v].rc = rc;
-        }
-
+        int m=(l+r)>>1;
+        if(p<=m)
+            pool[v].lc=modify(pool[u].lc,l,m,p,x,assign);
+        else
+            pool[v].rc=modify(pool[u].rc,m+1,r,p,x,assign);
         pull(v);
         return v;
     }
 
-    T query(int u, int l, int r, int ql, int qr) const {
-        if (!u || qr < l || r < ql) return T{};
-        if (ql <= l && r <= qr) return pool[u].sum;
-
-        int m = (l + r) >> 1;
-        return query(pool[u].lc, l, m, ql, qr) +
-               query(pool[u].rc, m + 1, r, ql, qr);
+    T query(int u,int l,int r,int ql,int qr)const{
+        if(!u||qr<l||r<ql)return id();
+        if(ql<=l&&r<=qr)return pool[u].val;
+        int m=(l+r)>>1;
+        return op(query(pool[u].lc,l,m,ql,qr),
+                  query(pool[u].rc,m+1,r,ql,qr));
     }
 
     template<class F>
-    int walk(int u, int l, int r, T& acc, F& pred) const {
-        if (l == r) return l;
+    int first(int u,int l,int r,int ql,T&s,F&f)const{
+        if(r<ql)return 0;
+        if(ql<=l){
+            T nxt=op(s,pool[u].val);
+            if(!f(nxt)){
+                s=nxt;
+                return 0;
+            }
+            if(l==r)return l;
+        }
+        int m=(l+r)>>1;
 
-        int m = (l + r) >> 1;
-        int lc = pool[u].lc;
-        T next = acc + pool[lc].sum;
-
-        if (pred(next))
-            return walk(lc, l, m, acc, pred);
-
-        acc = next;
-        return walk(pool[u].rc, m + 1, r, acc, pred);
+        int p=first(pool[u].lc,l,m,ql,s,f);
+        if(p)return p;
+        return first(pool[u].rc,m+1,r,ql,s,f);
     }
+
+    template<class F>
+    int last(int u,int l,int r,int qr,T&s,F&f)const{
+        if(qr<l)return 0;
+        if(r<=qr){
+            T nxt=op(pool[u].val,s);
+            if(!f(nxt)){
+                s=nxt;
+                return 0;
+            }
+            if(l==r)return l;
+        }
+        int m=(l+r)>>1;
+        int p=last(pool[u].rc,m+1,r,qr,s,f);
+        if(p)return p;
+        return last(pool[u].lc,l,m,qr,s,f);
+    }
+};
+template<int SZ>
+using PSegtreeSum=PersistentSegtree<ll,MonoidAdd::id,MonoidAdd::op,SZ>;
+template<int SZ>
+using PSegtreeMin=PersistentSegtree<ll,MonoidMin::id,MonoidMin::op,SZ>;
+template<int SZ>
+using PSegtreeMax=PersistentSegtree<ll,MonoidMax::id,MonoidMax::op,SZ>;
+
+template <typename T>
+struct CoordCompress {
+    struct idx{
+        int val;
+        constexpr operator int()const{
+            return val;
+        }
+    };
+    std::vector<T>a;
+    template<class R>
+    CoordCompress(const R&r):a(std::begin(r),std::end(r)){
+        std::sort(a.begin(),a.end());
+        a.erase(std::unique(a.begin(),a.end()),a.end());
+    }
+    CoordCompress(const Vec<T>&v,int l=1,int r=-1):a(v.begin()+l,v.begin()+((r==-1?v.size()-1:r)+1)){
+        std::sort(a.begin(),a.end());
+        a.erase(std::unique(a.begin(),a.end()),a.end());
+    }
+    idx operator[](T x)const{
+        return {int(std::lower_bound(a.begin(),a.end(),x)-a.begin())+1};
+    }
+    T operator()(idx i)const{
+        return a[i.val-1];
+    }
+    int size()const{return a.size();}
 };
 
 template <typename T>

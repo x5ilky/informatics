@@ -5,7 +5,12 @@ source = "1.cpp"
 uuid = "0a1af021-8662-41ad-a333-3a270653babb"
 name = "123 Triangle"
 url = "https://orac2.info/problem/1915/"
-tags = []
-status = "unattempted"
+tags = ["implementation/ad-hoc", "math", "math/modular-arithmetic"]
+status = "solved"
 created_at = 2026-12-14
 review = false
+method = "independent"
+
+[problems.1.difficulty]
+initial = 2300
+source = "manual"
