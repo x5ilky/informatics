@@ -1,0 +1,17 @@
+version = 1
+
+[problems.l]
+source = "l.cpp"
+uuid = "5e85a121-2fa8-47c3-80fe-0210ec3b27e1"
+name = "Lamington Line"
+url = "https://orac2.info/problem/1927/"
+tags = ["dp", "implementation", "math"]
+status = "solved"
+created_at = 2026-12-26
+review = false
+method = "independent"
+solution = ".solutions/l.md"
+
+[problems.l.difficulty]
+initial = 1900
+source = "manual"

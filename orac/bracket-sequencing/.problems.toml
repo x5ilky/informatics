@@ -1,0 +1,16 @@
+version = 1
+
+[problems.b]
+source = "b.cpp"
+uuid = "2979f40e-2764-44ec-abc9-420929c5e77d"
+name = "Bracket Sequencing"
+url = "https://orac2.info/problem/1541/"
+tags = ["greedy"]
+status = "solved"
+created_at = 2026-12-24
+review = false
+method = "independent"
+
+[problems.b.difficulty]
+initial = 1600
+source = "manual"

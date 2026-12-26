@@ -1,0 +1,11 @@
+version = 1
+
+[problems.p]
+source = "p.cpp"
+uuid = "30914703-bed0-430a-bac0-cd1791ffe86b"
+name = "Pivot"
+url = "https://orac2.info/problem/1768/"
+tags = []
+status = "unattempted"
+created_at = 2026-12-26
+review = false

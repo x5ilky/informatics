@@ -1,0 +1,16 @@
+version = 1
+
+[problems.s]
+source = "s.cpp"
+uuid = "a2dd1063-3a60-4631-bce4-731edc057c5c"
+name = "Shopping in atcoder store"
+url = "https://orac2.info/problem/1776/"
+tags = ["dp", "dp/divide-and-conquer", "implementation", "sorting"]
+status = "solved"
+created_at = 2026-12-26
+review = false
+method = "independent"
+
+[problems.s.difficulty]
+initial = 1800
+source = "manual"

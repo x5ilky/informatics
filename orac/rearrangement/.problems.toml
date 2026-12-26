@@ -1,0 +1,11 @@
+version = 1
+
+[problems.r]
+source = "r.cpp"
+uuid = "f5d419a2-f730-4972-9187-83b905cd7b9a"
+name = "Rearrangement"
+url = "https://orac2.info/problem/1401/"
+tags = []
+status = "unattempted"
+created_at = 2026-12-24
+review = false

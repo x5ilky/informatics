@@ -1,0 +1,16 @@
+version = 1
+
+[problems.i]
+source = "i.cpp"
+uuid = "fe0b7930-60f5-430c-9fbd-b94c2fabaefe"
+name = "Increasing sequence"
+url = "https://orac2.info/problem/1368/"
+tags = ["implementation/ad-hoc"]
+status = "solved"
+created_at = 2026-12-26
+review = false
+method = "editorial"
+
+[problems.i.difficulty]
+initial = 2000
+source = "manual"

@@ -64,13 +64,12 @@ struct Vec : std::vector<T> {
     void fn(const T&v,int i=1){ \
         fn(v,i,this->sz()-1); \
     }
-    _wrap_ret_it(find);
-    _wrap_ret_it(lower_bound);
-    _wrap_ret_it(upper_bound);
-    _wrap_ret_void(reverse);
-    _wrap_ret_void(sort);
-    _wrap_ret_range(fill);
-
+    _wrap_ret_it(find)
+    _wrap_ret_it(lower_bound)
+    _wrap_ret_it(upper_bound)
+    _wrap_ret_void(reverse)
+    _wrap_ret_void(sort)
+    _wrap_ret_range(fill)
 
     Vec(const std::vector<T>&V) {
         this->reserve(V.size()+1);

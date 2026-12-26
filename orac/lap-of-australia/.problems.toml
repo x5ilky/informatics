@@ -1,0 +1,16 @@
+version = 1
+
+[problems.l]
+source = "l.cpp"
+uuid = "b69c72ca-17b8-44e2-ba59-61a3077d8c9a"
+name = "Lap of Australia"
+url = "https://orac2.info/problem/1929/"
+tags = ["dp", "search/binary-search", "sorting"]
+status = "solved"
+created_at = 2026-12-26
+review = false
+method = "independent"
+
+[problems.l.difficulty]
+initial = 1600
+source = "manual"

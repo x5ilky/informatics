@@ -5,10 +5,11 @@ source = "p.cpp"
 name = "Pay or receive"
 platform = "orac"
 tags = ["data-structures", "data-structures/dsu", "graph", "graph/connected-components", "unfinished"]
-status = "attempted"
+status = "solved"
 registered_at = 2026-12-13
 review = false
 uuid = "d8e6fa2e-e3c7-4a6f-b153-6911eecd505f"
+method = "hinted"
 
 [problems.p.difficulty]
 initial = 1500

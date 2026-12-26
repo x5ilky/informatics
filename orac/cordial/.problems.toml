@@ -1,0 +1,16 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+uuid = "64f113ce-fc79-4f72-95b5-4553b5a126fd"
+name = "Cordial"
+url = "https://orac2.info/problem/1928/"
+tags = ["math"]
+status = "solved"
+created_at = 2026-12-26
+review = false
+method = "independent"
+
+[problems.c.difficulty]
+initial = 1500
+source = "manual"

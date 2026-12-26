@@ -1,0 +1,11 @@
+version = 1
+
+[problems.a]
+source = "a.cpp"
+uuid = "fc50672b-f9e2-4e55-92ef-ca7dcb40a660"
+name = "Atcoder Jumper"
+url = "https://orac2.info/problem/1440/"
+tags = []
+status = "unattempted"
+created_at = 2026-12-24
+review = false

@@ -1,0 +1,16 @@
+version = 1
+
+[problems.p]
+source = "p.cpp"
+uuid = "1121e868-01f0-45d8-8cf4-cf0cf960cbc0"
+name = "Power Up"
+url = "https://orac2.info/problem/1441/"
+tags = ["counting", "dp", "math", "math/modular-arithmetic"]
+status = "solved"
+created_at = 2026-12-24
+review = false
+method = "independent"
+
+[problems.p.difficulty]
+initial = 1700
+source = "manual"

@@ -1,0 +1,16 @@
+version = 1
+
+[problems.c]
+source = "c.cpp"
+uuid = "5f7c1171-b099-4e9d-99ab-e1f4a4fd9fe1"
+name = "Components"
+url = "https://orac2.info/problem/1825/"
+tags = ["counting", "dp", "dp/tree", "tree"]
+status = "solved"
+created_at = 2026-12-26
+review = false
+method = "independent"
+
+[problems.c.difficulty]
+initial = 2100
+source = "manual"
